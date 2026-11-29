@@ -1,12 +1,390 @@
 [
   {
-    "titulo": "El Caule reúne en León a especialistas de toda España para formar en técnica CPRE",
-    "link": "https://www.heraldodeleon.es/leon/caule-reune-leon-especialistas-toda-espana-formar-tecnica-cpre/20261129182805120397.html",
-    "desc": "El Complejo Asistencial Universitario de León celebró los días 25 y 26 de noviembre las primeras jornadas nacionales dedicadas a este procedimiento endoscópico para tratar enfermedades biliares y…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/29/2026112918260868197.jpg",
+    "titulo": "El PP estrena a Silvia Franco en el Senado por León y mantiene a Antonio Silván y Asunción Mayo",
+    "link": "https://www.heraldodeleon.es/leon/pp-estrena-silvia-franco-senado-leon-mantiene-antonio-silvan-asuncion-mayo/20261130001856120455.html",
+    "desc": "El socialista Salvador Vidal revalida su escaño y continuará representando a la provincia leonesa en la Cámara Alta",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/30/2026113000182843642.jpg",
     "tipo": "noticia",
-    "pub": 1795973285,
+    "pub": 1795994336,
     "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "El PSOE asume el retroceso nacional y promete una oposición «con humildad y decencia»",
+    "link": "https://www.elbierzodigital.com/el-psoe-asume-el-retroceso-nacional-y-promete-una-oposicion-con-humildad-y-decencia/",
+    "desc": "Javier Alfonso Cendón y Lorena Valle reconocen una noche «triste» por el resultado general, aunque destacan que mantienen sus dos diputados y un senador en la provincia y ponen en valor el respaldo…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/11/el-psoe-asume-el-retroceso-nacional-y-promete-una-oposicion-con-humildad-y-decencia-el-bierzo-digital.jpeg",
+    "tipo": "noticia",
+    "pub": 1795994334,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "Feijóo celebra la victoria del PP y promete gobernar sin revancha",
+    "link": "https://www.heraldodeleon.es/actualidad/nacional/feijoo-celebra-victoria-pp-promete-gobernar-revancha/20261130001245120453.html",
+    "desc": "El líder popular reivindica el resultado electoral como una oportunidad para superar la división política y agradece el respaldo recibido, además de felicitar a Santiago Abascal por el crecimiento…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/30/2026113000115729790.jpg",
+    "tipo": "noticia",
+    "pub": 1795993965,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "\"Solamente un Vox fuerte ha conseguido echar a Pedro Sánchez\", celebra Pollán",
+    "link": "https://www.heraldodeleon.es/leon/solamente-vox-fuerte-ha-conseguido-echar-pedro-sanchez-celebra-pollan-mejor-resultado-historico-castilla-leon/20261130000950120451.html",
+    "desc": "Advierte que, al igual que ha ocurrido en la Comunidad, la formación \"no será un florero\" y \"peleará por las políticas que han apoyado un porcentaje muy elevado de españoles\"",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/30/2026113000075398498.jpg",
+    "tipo": "noticia",
+    "pub": 1795993790,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "El vuelco electoral abre la puerta a un Gobierno de PP y la ultraderecha",
+    "link": "https://www.lanuevacronica.com/actualidad/vuelco-electoral-abre-puerta-gobierno-pp-ultraderecha_207524_102.html",
+    "desc": "La derecha consigue en una jornada histórica de movilización ciudadana la mayoría necesaria para poner fin a ocho años de un PSOE que ahora afronta una profunda crisis de identidad",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/27/93/6/pp-leon-2000x1200.jpeg",
+    "tipo": "noticia",
+    "pub": 1795993647,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "El PSOE leonés encaja otra noche de derrota frente al PP pese a mejorar resultados",
+    "link": "https://www.lanuevacronica.com/actualidad/psoe-leones-resiste-pulso-con-vox-se-aferra-sus-dos-escanos_207520_102.html",
+    "desc": "Los socialistas vuelven a ser segunda fuerza en la provincia, pero mantienen los dos diputados que ya tenían, mientras Vox queda sin representación",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/27/91/4/psoe-leon.jpeg",
+    "tipo": "noticia",
+    "pub": 1795993569,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La participación en León alcanza el 79,22%, 14 puntos más que en las elecciones de 2023",
+    "link": "https://www.heraldodeleon.es/leon/participacion-leon-alcanza-7922-14-puntos-mas-que-elecciones-2023/20261130000135120449.html",
+    "desc": "La provincia registra un notable aumento de la movilización electoral, mientras Castilla y León alcanza una participación histórica del 80,96%, la más alta del actual periodo democrático",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/29/2026112913193877553.jpg",
+    "tipo": "noticia",
+    "pub": 1795993295,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "El PP y el PSOE se reparten los cuatro escaños de la provincia de León",
+    "link": "https://www.lanuevacronica.com/actualidad/pp-psoe-se-reparten-cuatro-escanos-provincia-leon_207523_102.html",
+    "desc": "Los populares ganaron las elecciones a escala provincial, imponiéndose en unos 150 municipios y con un 39,49 por ciento del total de los votos",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/27/87/2/eleccionesleon.jpeg",
+    "tipo": "noticia",
+    "pub": 1795993156,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "El PP arrasa en Ávila con un 45% de los votos: retiene los dos diputados y el PSOE conserva su escaño",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/avila/20261129/pp-arrasa-avila-votos-retiene-diputados-psoe-conserva-escano/1003744477246_0.html",
+    "desc": "Los populares ganan con claridad y los socialistas consiguen un diputado con el 29,29 % de los votos, en una jornada marcada por una alta participación del 81,78 %. Más noticias : DIRECTO | Última…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11413748.jpg?p=w:1706/h:960&h=DAFp9MOZ",
+    "tipo": "noticia",
+    "pub": 1795993103,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "Ana Redondo, en una noche “triste y dura” para el PSOE: “Intentaremos que la involución sea lo más liviana posible”",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/valladolid/20261129/ana-redondo-noche-triste-dura-psoe-intentaremos-involucion-liviana-posible/1003744477099_0.html",
+    "desc": "Ha reconocido la victoria “indiscutible” del PP y ha agradecido a los que “han confiado en el programa” de los socialistas. Más información: DIRECTO | Constituidas el 100% de las mesas en Castilla y…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11413753.jpg?p=c:3897:2194:nowe:104:238/w:1706/h:960&h=tTjvLfsK",
+    "tipo": "noticia",
+    "pub": 1795992786,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "La alianza del PSOE con Frente Amplio no funciona en el Senado en Castilla y León: el resultado de 2023 queda inalterado",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/20261129/alianza-psoe-frente-amplio-no-funciona-senado-castilla-leon-resultado-queda-inalterado/1003744477243_0.html",
+    "desc": "El PP mantiene su hegemonía con 27 senadores, frente a los nueve socialistas, mientras Vox se queda sin representación. Más información: Castilla y León replica el resultado nacional del 29-N: el PP…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11413749.jpg?p=c:3999:2251:nowe:0:0/w:1706/h:960&h=n5cAwzZ_",
+    "tipo": "noticia",
+    "pub": 1795992723,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "Cendón: \"El PSOE estará con su gente y defenderá León desde la oposición\"",
+    "link": "https://www.heraldodeleon.es/leon/cendon-psoe-estara-gente-defendera-leon-oposicion/20261129235129120448.html",
+    "desc": "El secretario general del PSOE de León asume la victoria del PP y el retroceso socialista a nivel nacional, aunque destaca que los socialistas superan los 100.000 votos en la provincia y mantienen…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/29/2026112923492315244.jpg",
+    "tipo": "noticia",
+    "pub": 1795992689,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "El PP celebra su victoria en León y reivindica el «cambio necesario» para España",
+    "link": "https://www.elbierzodigital.com/el-pp-celebra-su-victoria-en-leon-y-reivindica-el-cambio-necesario-para-espana/",
+    "desc": "La sede del Partido Popular en Ponferrada vivió una noche electoral marcada por la celebración y la euforia tras los resultados obtenidos por la formación en la provincia de León. Silvia Franco ,…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/11/el-pp-celebra-su-victoria-en-leon-y-reivindica-el-cambio-necesario-para-espana-el-bierzo-digital.jpeg",
+    "tipo": "noticia",
+    "pub": 1795992572,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "Sánchez encaja la derrota y pide a la izquierda que \"no se rinda\" ante Feijóo",
+    "link": "https://www.heraldodeleon.es/actualidad/nacional/sanchez-encaja-derrota-pide-izquierda-que-rinda-feijoo/20261129234518120446.html",
+    "desc": "El líder socialista reconoce que es una \"noche triste\" para España, acepta el resultado electoral y promete utilizar todas las herramientas de la Constitución para defender los avances sociales.",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/29/2026112923391433609.jpg",
+    "tipo": "noticia",
+    "pub": 1795992318,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "El PP gana con claridad en Soria, el PSOE mejora sus resultados y Soria ¡Ya! pierde más de la mitad de sus votos",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/soria/20261129/pp-gana-claridad-soria-psoe-mejora-resultados-pierde-mitad-votos/1003744477233_0.html",
+    "desc": "Tomás Cabezón (PP) y Luis Rey (PSOE) revalidan sus escaños en el Congreso, mientras que Vox desbanca a la formación soriana como tercera fuerza política. Más información: Castilla y León replica el…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11413743.jpg?p=w:1706/h:960&h=dslWQD9A",
+    "tipo": "noticia",
+    "pub": 1795991824,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "El PP se consolida como primera fuerza en León, pero repite el empate a dos escaños con el PSOE",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/leon/20261129/pp-consolida-primera-fuerza-leon-repite-empate-escanos-psoe/1003744477169_0.html",
+    "desc": "Los populares Ester Muñoz y Ricardo Gavilanes y los socialistas Javier Cendón y Lorena Valle serán los representantes de la provincia en el Congreso. Más información: Castilla y León replica el…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11413742.jpg?p=c:4000:2250:nowe:0:0/w:1706/h:960&h=BhX--izm",
+    "tipo": "noticia",
+    "pub": 1795991794,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "Abascal celebra los 52 diputados de Vox: \"Misión cumplida, le hemos echado\"",
+    "link": "https://www.heraldodeleon.es/actualidad/nacional/abascal-celebra-52-diputados-vox-mision-cumplida-hemos-echado/20261129233235120444.html",
+    "desc": "El dirigente de Vox festeja el resultado electoral y atribuye la derrota de Pedro Sánchez a la movilización conjunta de los votantes. Los simpatizantes congregados en la sede del partido corearon…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/29/2026112923311522816.jpg",
+    "tipo": "noticia",
+    "pub": 1795991555,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Valladolid, tierra de Óscar Puente: el PP gana, el PSOE resiste la embestida y Vox crece",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/valladolid/20261129/valladolid-tierra-oscar-puente-pp-gana-psoe-resiste-embestida-vox-crece/1003744477224_0.html",
+    "desc": "Los populares conquistan dos escaños, al igual que el PSOE y Vox se quedan en uno. Más información : El PP gana las elecciones en Salamanca, pero pierde un diputado en favor de Vox",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11413740.jpg?p=c:3602:2024:nowe:200:93/w:1706/h:960&h=CR7u8fRX",
+    "tipo": "noticia",
+    "pub": 1795991451,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "El PP gana las elecciones en Salamanca, pero pierde un diputado en favor de Vox",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/salamanca/20261129/pp-gana-elecciones-salamanca-pierde-diputado-favor-vox/1003744477207_0.html",
+    "desc": "Carmen Seguín y José Antonio Bermúdez de Castro obtienen los dos escaños populares, David Serrada conserva el del PSOE y Laura Magdalena recupera la representación de Vox en el Congreso. Más…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11413736.jpg?p=c:2656:1495:nowe:0:997/w:1706/h:960&h=MpdCC9uQ",
+    "tipo": "noticia",
+    "pub": 1795991145,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "El PP también mantiene el control del Senado",
+    "link": "https://www.elbierzodigital.com/el-pp-tambien-mantiene-el-control-del-senado/",
+    "desc": "Con el 77 % de los votos escrutados, el Partido Popular va camino de mantener también el control del Senado. Los 'populares' lograrían 126 senadores de los 209 que se reparten en estas elecciones y…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2022/12/Pleno-Senado.jpg",
+    "tipo": "noticia",
+    "pub": 1795991117,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "El PP se impone en Burgos pero empata a dos diputados con el PSOE y Vox se queda a las puertas del escaño",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/burgos/20261129/pp-impone-burgos-empata-diputados-psoe-vox-queda-puertas-escano/1003744477163_0.html",
+    "desc": "Los populares Ángel Ibáñez y Andrea Ballesteros y los socialistas Esther Peña y Álvaro Morales serán los representantes de la provincia en el Congreso. Más información: Castilla y León replica el…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11413733.jpg?p=c:3999:2250:nowe:0:254/w:1706/h:960&h=IUR42GiD",
+    "tipo": "noticia",
+    "pub": 1795990945,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "Satisfacción en el PP de León tras sumar para hacer a Feijóo presidente de España",
+    "link": "https://www.lanuevacronica.com/actualidad/satisfaccion-en-pp-leon-sumar-hacer-feijoo-presidente-espana_207521_102.html",
+    "desc": "Sin la cabeza de lista, Ester Muñoz, que se encontraba en Madrid, los nuevos senadores y el diputado Gavilanes celebraron el triunfo",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/27/85/4/los-representantes-populares-celebran-el-triunfo-en-leon.jpeg",
+    "tipo": "noticia",
+    "pub": 1795990862,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Trump celebra la derrota de Sánchez: \"Es una noticia magnífica\"",
+    "link": "https://www.heraldodeleon.es/actualidad/nacional/trump-celebra-derrota-sanchez-es-noticia-magnifica/20261129231841120442.html",
+    "desc": "El presidente de Estados Unidos aplaude el resultado de las elecciones generales españolas y critica duramente la gestión del líder socialista. Las discrepancias sobre el gasto militar y los…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/04/05/2025040514521724905.jpg",
+    "tipo": "noticia",
+    "pub": 1795990721,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "El PP gana las elecciones en Segovia y se repite el reparto de escaños: dos diputados para los populares y uno para el PSOE",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/segovia/20261129/pp-gana-elecciones-segovia-repite-reparto-escanos-diputados-populares-psoe/1003744477187_0.html",
+    "desc": "El PP supera el 43 % de los votos y los socialistas revalidan su escaño con más del 31 %, en una jornada marcada por una alta participación del 82 %. Más noticias : Castilla y León replica el…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11413718.jpg?p=w:1706/h:960&h=nkPl6VEO",
+    "tipo": "noticia",
+    "pub": 1795990200,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "El PP gana en Burgos con más del 40% de los votos y dos diputados y el PSOE retiene sus dos escaños",
+    "link": "https://www.eldiario.es/castilla-y-leon/politica/pp-gana-burgos-40-votos-diputados-psoe-retiene-escanos_1_13703363.html",
+    "desc": "Los socialistas han conseguido mantener sus dos representantes en el Congreso frente al avance de Vox, que se queda a menos de 800 papeletas de arrebatarles el último escaño El PSOE resiste el…",
+    "img": "https://static.eldiario.es/clip/33e864dd-e57a-4353-a1c2-7f6ab0acc8de_16-9-discover-aspect-ratio_default_0.jpg",
+    "tipo": "noticia",
+    "pub": 1795989797,
+    "fuente": "eldiario.es · CyL"
+  },
+  {
+    "titulo": "Sin cambios en Valladolid: PP y PSOE mantienen sus dos diputados cada uno y Vox sigue con uno",
+    "link": "https://www.eldiario.es/castilla-y-leon/politica/cambios-valladolid-pp-psoe-mantienen-diputados-vox-sigue_1_13703367.html",
+    "desc": "Los resultados son muy similares a los de 2023 aunque el Partido Popular ha subido 2,85 puntos, el Partido Socialista se mantiene con un aumento de 0,07 y el partido de Santiago Abascal con 0,92 El…",
+    "img": "https://static.eldiario.es/clip/e73476d7-a794-4be4-a230-61ca7f880964_16-9-discover-aspect-ratio_default_0.jpg",
+    "tipo": "noticia",
+    "pub": 1795989754,
+    "fuente": "eldiario.es · CyL"
+  },
+  {
+    "titulo": "El PP revalida su hegemonía en Zamora con dos diputados y Vox crece sin lograr representación",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/zamora/20261129/pp-revalida-hegemonia-zamora-diputados-vox-crece-sin-lograr-representacion/1003744477164_0.html",
+    "desc": "Montse Chimeno y Fernando Martínez-Maíllo obtienen escaño en el Congreso, mientras que el socialista Antidio Fagúndez conservaría el suyo, con el 96,1% del voto escrutado. Más información: Castilla…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11413731.jpg?p=w:1706/h:960&h=SnNAR3u1",
+    "tipo": "noticia",
+    "pub": 1795988842,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "Castilla y León replica el resultado nacional del 29-N: el PP gana, el PSOE resiste y Vox repunta levemente",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/20261129/castilla-leon-replica-resultado-nacional-pp-gana-psoe-resiste-vox-repunta-levemente/1003744477046_0.html",
+    "desc": "Los populares bajan de 18 a 17 diputados, los socialistas mantienen 12 y Vox sube de uno a dos en un territorio que sigue siendo bastión de la derecha. Más información: Castilla y León, bastión del…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11413784.jpg?p=w:1706/h:960&h=6YFpE7oT",
+    "tipo": "noticia",
+    "pub": 1795988473,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "Los pueblos de León que se quedaron sin ganador: mismos votos para PSOE y PP",
+    "link": "https://www.lanuevacronica.com/actualidad/pueblo-leon-se-quedo-sin-ganador-mismas-papeletas-psoe-pp_207519_102.html",
+    "desc": "Socialistas y populares obtienen el mismo resultado, el 41,51 %, en un municipio donde en 2023 el PSOE ganó por una sola papeleta",
+    "img": "https://www.lanuevacronica.com/uploads/s1/34/14/34/3/pendones-y-panderetas-en-calzada-del-coto-martin-munoz.jpeg",
+    "tipo": "noticia",
+    "pub": 1795988254,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "El 'paracaidista leonés' José García Paramio logra un escaño en el Senado por Tenerife",
+    "link": "https://www.heraldodeleon.es/leon/paracaidista-leones-jose-garcia-paramio-logra-escano-senado-tenerife/20261129223041120439.html",
+    "desc": "El ingeniero nacido en Gordoncillo obtiene representación en la Cámara Alta a través de la candidatura del PP, fruto del acuerdo electoral con Vox. María Inés Vera Goya también consigue entrar en el…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/29/2026112922283232152.jpg",
+    "tipo": "noticia",
+    "pub": 1795987841,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Ni un solo voto para la izquierda en el municipio más pequeño de León",
+    "link": "https://www.lanuevacronica.com/actualidad/ni-solo-voto-izquierda-en-municipio-mas-pequeno-leon_207513_102.html",
+    "desc": "Las 20 papeletas emitidas en Escobar de Campos se reparten entre el PP, con 16, y Vox, con cuatro, mientras que el PSOE pierde los tres apoyos que logró en 2023",
+    "img": "https://www.lanuevacronica.com/uploads/s1/14/79/08/escobar-de-campos-leon.jpeg",
+    "tipo": "noticia",
+    "pub": 1795986549,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Empate en León (PP 2-2 PSOE) y decepción local para Vox (sin representación)",
+    "link": "https://www.heraldodeleon.es/leon/empate-leon-pp-2-2-psoe-decepcion-local-vox-representacion/20261129215338120432.html",
+    "desc": "La formación de Santiago Abascal protagoniza un importante avance en el conjunto nacional, aunque no consigue trasladar ese crecimiento a la provincia leonesa | Pablo Calvo Liste se queda sin…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/29/2026112922035625252.jpg",
+    "tipo": "noticia",
+    "pub": 1795985618,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "El PSOE resiste el envite de las derechas en Castilla y León y mantiene su número de escaños",
+    "link": "https://www.eldiario.es/castilla-y-leon/politica/psoe-resiste-envite-derechas-castilla-leon-mantiene-numero-escanos-55-escrutado_1_13703221.html",
+    "desc": "Vox solo araña un escaño al Partido Popular en Salamanca y queda muy lejos de los seis que alcanzó en 2019 en la Comunidad Elecciones 2026 en Castilla y León: el mapa de los resultados de las…",
+    "img": "https://static.eldiario.es/clip/15634e0c-68bf-44b2-8321-780f3bd5ac3a_16-9-discover-aspect-ratio_default_0.jpg",
+    "tipo": "noticia",
+    "pub": 1795985363,
+    "fuente": "eldiario.es · CyL"
+  },
+  {
+    "titulo": "La localidad leonesa en la que Vox se ha llevado el triunfo en las elecciones generales",
+    "link": "https://www.lanuevacronica.com/actualidad/localidad-leonesa-en-vox-se-ha-llevado-triunfo-en-elecciones-generales_207512_102.html",
+    "desc": "La formación de Santiago Abascal suma 76 papeletas frente a las 75 de los populares en una localidad donde la participación roza el 77 %",
+    "img": "https://www.lanuevacronica.com/uploads/s1/33/00/31/6/feria-ganadera-de-santa-maria-de-ordas-2026-10.jpeg",
+    "tipo": "noticia",
+    "pub": 1795985298,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "España vota por el cambio: El PP gana las elecciones y podrá gobernar en mayoría con Vox",
+    "link": "https://www.elbierzodigital.com/resultados-elecciones-generales-2026/",
+    "desc": "El Partido Popular ha ganado las elecciones generales en España logrando el 32 % de los votos y 132 diputados. La gran subida de Vox, que suma el 16 % de los escrutinios y 52 diputados permitirá al…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/11/el-pp-gana-las-elecciones-y-podra-gobernar-en-mayoria-con-vox-el-bierzo-digital.jpeg",
+    "tipo": "noticia",
+    "pub": 1795982958,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "El PP mantiene su dominio en Castilla y León con el 43 % de los votos y 17 diputados",
+    "link": "https://www.elbierzodigital.com/resultados-elecciones-generales-2026-castilla-leon/",
+    "desc": "El Partido Popular vuelve a imponerse en las elecciones generales en Castilla y León y mantiene su hegemonía política en la Comunidad con 17 diputados y alrededor del 43 % de los votos. Los…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/11/el-pp-mantiene-sus-17-diputados-en-castilla-y-leon-el-psoe-sube-a-12-y-vox-se-queda-con-dos-el-bierzo-digital-1.jpeg",
+    "tipo": "noticia",
+    "pub": 1795982630,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "PP y PSOE igualan a dos diputados en León y los ‘populares’ se llevan tres senadores por uno socialista",
+    "link": "https://www.elbierzodigital.com/empate-pp_psoe-a-dos-diputados-con-el-21525-escrutado/",
+    "desc": "Con el 98 % de los votos contabilizados , el PP se impone en León y se mantiene el reparto de escaños entre PP y PSOE , con dos diputados para cada formación, el mismo resultado obtenido en los…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/11/se-mantiene-el-empate-pp-psoe-a-dos-diputados-en-leon-con-el-9118-escrutado-el-bierzo-digital.jpeg",
+    "tipo": "noticia",
+    "pub": 1795982485,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "El PSOE se mantiene como fuerza más votada en Ponferrada y el Bierzo",
+    "link": "https://www.elbierzodigital.com/resultados-elecciones-generales-2026-ponferrada-bierzo/",
+    "desc": "Con el cien por cien del voto escrutado, el PSOE se mantiene como fuerza más votada en Ponferrada, alcanzando el 44,41 % de los votos emitidos (17.743) , mientras que el PP se queda con el 36,31 % y…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/11/el-psoe-se-mantiene-como-fuerza-mas-votada-en-ponferrada-el-bierzo-digital.jpeg",
+    "tipo": "noticia",
+    "pub": 1795982413,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "Tres generaciones de artistas se dan cita en La Comunal de Val de San Lorenzo",
+    "link": "https://www.heraldodeleon.es/cultura/tres-generaciones-artistas-dan-cita-comunal-val-san-lorenzo/20261129205426120416.html",
+    "desc": "La exposición \"Tres Generaciones\" reúne obras de Joaquín Sáenz Molina, Joaquín Sáenz Simón y Marta Sáenz Rojo, tres miembros de una misma familia unidos por su pasión por el dibujo y la pintura | La…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/29/2026112920532879052.jpg",
+    "tipo": "noticia",
+    "pub": 1795982066,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "ProMonumenta reivindica los oficios tradicionales para salvar el patrimonio de León",
+    "link": "https://www.heraldodeleon.es/leon/promonumenta-celebra-dia-internacional-patrimonio-mesa-redonda-oficios-tradicionales/20261129204421120413.html",
+    "desc": "Una mesa redonda con especialistas en distintos oficios tradicionales se celebrará este lunes, a partir de las 19:30 horas, en el salón de actos del Ayuntamiento de León, para reivindicar su…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/29/2026112920433731180.jpg",
+    "tipo": "noticia",
+    "pub": 1795981461,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Herido un hombre de 55 años tras ser atropellado por un turismo en León capital",
+    "link": "https://www.heraldodeleon.es/leon/herido-hombre-55-anos-ser-atropellado-turismo-nocedo/20261129203324120411.html",
+    "desc": "El accidente se ha producido a la altura del número 67 de la avenida Nocedo de León. El 112 recibió el aviso a las 19.56 horas y movilizó a la Policía Local, la Policía Nacional y a Emergencias…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/12/21/2025122123191867110.jpg",
+    "tipo": "noticia",
+    "pub": 1795980804,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "'Paseo conmigo mismo': dibujar por dibujar",
+    "link": "https://www.heraldodeleon.es/cultura/paseo-mismo-dibujar-dibujar/20261129202451120410.html",
+    "desc": "A estas alturas de la vida, Carlos Giménez (Madrid, 1941) nada tiene que demostrar. Esa es una de las confesiones, por otra parte obvias, que se cuelan en la introducción de su último libro, ‘Paseo…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/29/2026112920210651350.jpg",
+    "tipo": "noticia",
+    "pub": 1795980291,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Elecciones 2026 en Castilla y León: el mapa de los resultados de las generales, municipio a municipio",
+    "link": "https://www.eldiario.es/castilla-y-leon/elecciones-2026-castilla-leon-mapa-resultados-generales-municipio-municipio_1_13695413.html",
+    "desc": "Consulta los mapas y gráficos con los resultados de las elecciones generales 2026 en Castilla y León: el voto a cada partido, quién es el más votado, los que suben y bajan respecto a 2023 o el…",
+    "img": "https://static.eldiario.es/clip/8105f548-4794-426f-9882-de97a8173a80_16-9-discover-aspect-ratio_default_0.jpg",
+    "tipo": "noticia",
+    "pub": 1795980267,
+    "fuente": "eldiario.es · CyL"
   },
   {
     "titulo": "Sigue en directo el recuento de votos con La Nueva Crónica municipio a municipio",
@@ -14,80 +392,35 @@
     "desc": "Consulta en directo los resultados nacionales y en la provincia de León a través de nuestro gráfico y mapa interactivo",
     "img": "https://www.lanuevacronica.com/uploads/s1/36/27/18/6/la-jornada-electoral-de-este-29-n-en-imagenes-15.jpeg",
     "tipo": "noticia",
-    "pub": 1795972864,
+    "pub": 1795979635,
     "fuente": "La Nueva Crónica"
   },
   {
-    "titulo": "Castilla y León bate récord con el 68% de participación a las 18 horas, trece puntos más que en 2023",
-    "link": "https://www.eldiario.es/castilla-y-leon/politica/participacion-castilla-leon-sube-68-seis-tarde_1_13703094.html",
-    "desc": "Valladolid y Segovia superan el 70% de participación este 29 de noviembre dos horas antes del cierre de los colegios electorales ¿Cómo ha votado tu municipio desde el inicio de la democracia? La…",
-    "img": "https://static.eldiario.es/clip/d5cce9b1-7499-4719-8fa8-a5fb2cdb65bf_16-9-discover-aspect-ratio_default_0.jpg",
+    "titulo": "Resultados de Castilla y León en las elecciones generales 2026",
+    "link": "https://www.20minutos.es/castilla-y-leon/resultados-castilla-leon-las-elecciones-generales-2026_7063857_0.html",
+    "desc": "Castilla y León elige 31 diputados al Congreso en las elecciones generales del 29 de noviembre de 2026, repartidos entre sus nueve provincias.",
+    "img": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/20/6b007a28ce1b72-34012021.jpeg",
     "tipo": "noticia",
-    "pub": 1795972389,
-    "fuente": "eldiario.es · CyL"
+    "pub": 1795979431,
+    "fuente": "20minutos CyL"
   },
   {
-    "titulo": "La participación en León se dispara hasta el 66,3% a las 18:00 horas, doce puntos más que en 2023",
-    "link": "https://www.lanuevacronica.com/actualidad/participacion-en-leon-se-dispara-hasta-663-18-00-horas-doce-puntos-mas-en-2023_207503_102.html",
-    "desc": "A las seis de la tarde la provincia ya supera la participación final de las generales de 2023, aunque se queda casi dos puntos por debajo de la media de España, del 68,02%",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/26/90/5/la-jornada-electoral-de-este-29-n-en-imagenes-19.jpeg",
+    "titulo": "El Embutidos Pajariel 6,25 conquista Laracha con una victoria por 59-71",
+    "link": "https://www.elbierzodigital.com/el-embutidos-pajariel-conquista-laracha-con-una-victoria-por-59-71/",
+    "desc": "El Embutidos Pajariel continúa creciendo y lo confirmó con una importante victoria a domicilio frente al CB Laracha (59-71). El equipo berciano cerró noviembre de la mejor manera posible, con un…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/11/el-embutidos-pajariel-conquista-laracha-con-una-victoria-por-59-71-y-confirma-su-progresion-el-bierzo-digital-e1795979247644.jpg",
     "tipo": "noticia",
-    "pub": 1795972256,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Margarita Robles celebra los datos de participación electoral: \"La gente es consciente de que nos jugamos mucho\"",
-    "link": "https://www.lanuevacronica.com/actualidad/margarita-robles-celebra-datos-participacion-electoral-gente-es-consciente-nos-jugamos-mucho_207502_102.html",
-    "desc": "La leonesa, hasta ahora ministra de Defensa, espera que \"nadie se quede en su casa\"",
-    "img": "https://www.lanuevacronica.com/uploads/s1/30/15/50/3/margarita-robles-ministra-de-defensa-en-su-visita-a-astorga.jpeg",
-    "tipo": "noticia",
-    "pub": 1795971095,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "La leonesa Noelia García Rodríguez publica 'El arte de la respiración tántrica'",
-    "link": "https://www.heraldodeleon.es/cultura/leonesa-noelia-garcia-rodriguez-publica-arte-respiracion-tantrica/20261129174636120394.html",
-    "desc": "La autora leonesa, profesora titulada de yoga y meditación con formación en España e India, presenta un libro centrado en la respiración consciente, la filosofía tántrica y el conocimiento personal,…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/29/2026112917451933119.jpg",
-    "tipo": "noticia",
-    "pub": 1795970796,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "\"Por aquí no vino nadie\": Un viaje por el León más despoblado en la jornada electoral",
-    "link": "https://www.lanuevacronica.com/actualidad/por-aqui-no-vino-nadie-viaje-por-leon-mas-despoblado-en-jornada-electoral_207501_102.html",
-    "desc": "Lejos de los grandes mítines, las banderas y los carteles, muchos pueblos de la provincia prácticamente despoblados también viven su particular jornada electoral",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/27/60/3/golpejar-donde-solo-una-casa-echa-humo-en-la-jornada-electoral.jpeg",
-    "tipo": "noticia",
-    "pub": 1795970237,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Herido un hombre de unos 70 años tras salirse de la vía en Cuadros",
-    "link": "https://www.heraldodeleon.es/alfoz/cuadros/herido-hombre-70-anos-salirse-via-cuadros/20261129173410120392.html",
-    "desc": "El accidente se ha producido en el kilómetro 15 de la carretera CL-623. El 112 recibió el aviso a las 15.16 horas y movilizó a la Guardia Civil de Tráfico y a Emergencias Sanitarias-Sacyl",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/09/20/2025092018564357151.jpg",
-    "tipo": "noticia",
-    "pub": 1795970050,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Denuncian que una concejala del PP en Ponferrada intentó cambiar las papeletas de un votante",
-    "link": "https://www.lanuevacronica.com/actualidad/denuncian-concejala-pp-en-ponferrada-intento-cambiar-papeletas-votante_207500_102.html",
-    "desc": "El PSOE asegura que Ivelisse Martínez abrió los sobres que el ciudadano iba a depositar en las urnas e intentó cambiar las papeletas, ante lo que este se fue del colegio sin votar",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/27/54/2/jornada-electoral-en-ponferrada.jpeg",
-    "tipo": "noticia",
-    "pub": 1795968299,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Dragonte vuelve a llamar a filas a los amantes del atletismo en su XXIII edición",
-    "link": "https://www.elbierzodigital.com/dragonte-vuelve-a-llamar-a-filas-a-los-amantes-del-atletismo-en-su-xxiii-edicion/",
-    "desc": "La Dragoman volvió a convertir este domingo a Villafranca del Bierzo y Dragonte en punto de encuentro para los amantes del atletismo y las carreras de montaña. La vigésima tercera edición de la…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/11/fotogaleria-dragoman-2026-el-bierzo-digital-e1795967211555.jpeg",
-    "tipo": "noticia",
-    "pub": 1795967054,
+    "pub": 1795979201,
     "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "El Caule reúne en León a especialistas de toda España para formar en técnica CPRE",
+    "link": "https://www.heraldodeleon.es/leon/caule-reune-leon-especialistas-toda-espana-formar-tecnica-cpre/20261129182805120397.html",
+    "desc": "El Complejo Asistencial Universitario de León celebró los días 25 y 26 de noviembre las primeras jornadas nacionales dedicadas a este procedimiento endoscópico para tratar enfermedades biliares y…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/29/2026112918260868197.jpg",
+    "tipo": "noticia",
+    "pub": 1795973285,
+    "fuente": "Heraldo de León · León"
   },
   {
     "titulo": "Tres mesas electorales de Castilla y León amplían el horario de votación por distintas incidencias",
@@ -99,85 +432,13 @@
     "fuente": "20minutos CyL"
   },
   {
-    "titulo": "La participación en Castilla y León alcanza el 44,81% a las 14 horas, un 3,44% más que en 2023",
-    "link": "https://www.elbierzodigital.com/la-participacion-en-castilla-y-leon-alcanza-el-4481-un-344-mas-que-en-2023/",
-    "desc": "La participación en las elecciones generales de este domingo, 29 de noviembre , alcanza el 44,81% en Castilla y León a las 14.00 horas, según los datos comunicados por el 99,99% de las mesas . Esta…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/11/la-participacion-en-castilla-y-leon-alcanza-el-4481-un-344-mas-que-en-2023-el-bierzo-digital.jpeg",
-    "tipo": "noticia",
-    "pub": 1795960851,
-    "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "Televisión y Radio María en las Concepcionistas de León y el \"deseo\" de un Gobierno \"que respete la vida\"",
-    "link": "https://www.lanuevacronica.com/actualidad/television-radio-maria-en-concepcionistas-leon-deseo-gobierno-que-respete-vida_207496_102.html",
-    "desc": "La mitad de las hermanas que residen en el convento de clausura ejercen su derecho a voto en una jornada que viven \"como un día más\"",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/27/27/3/whatsapp-image-2026-11-29-at-10-25-58.jpeg",
-    "tipo": "noticia",
-    "pub": 1795960843,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Llegan nuevas urnas a un colegio de León al llenarse las existentes por la alta participación",
-    "link": "https://www.lanuevacronica.com/actualidad/llegan-nuevas-urnas-colegio-leon-llenarse-existentes-por-alta-participacion_207499_102.html",
-    "desc": "La participación de más de 10.500 leoneses a las 14:00 horas de este domingo frente a las pasadas elecciones de 2023 deriva en algunas alteraciones en el desarrollo de la jornada",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/27/52/7/centro-civico-leon-oeste-30321.jpeg",
-    "tipo": "noticia",
-    "pub": 1795960804,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "La participación se dispara a las 14 horas en León hasta el 42,74%",
-    "link": "https://www.lanuevacronica.com/actualidad/participacion-se-dispara-14-horas-en-leon-hasta-428_207497_102.html",
-    "desc": "Este porcentaje es 3,2 puntos superior al registrado en 2023, lo que se traduce en que han acudido a las urnas durante la mañana 10.000 leoneses más que en los últimos comicios generales",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/27/43/9/la-jornada-electoral-de-este-29-n-en-leon-en-imagenes-3.jpeg",
-    "tipo": "noticia",
-    "pub": 1795960649,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "El aumento de votantes en León deja largas colas en los colegios electorales",
-    "link": "https://www.lanuevacronica.com/actualidad/aumento-participacion-deja-largas-colas-en-colegios-electorales-leon_207498_102.html",
-    "desc": "Divina Pastora o el Cervantes en León, y el San José de Calasanz en La Bañeza, son algunos de los centros que han registrado mayores colas que en los anteriores comicios electorales",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/27/50/9/whatsapp-image-2026-11-29-at-13-56-47.jpeg",
-    "tipo": "noticia",
-    "pub": 1795960630,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "Una urna se llena en El Crucero y obliga a su traslado y posterior reposición",
     "link": "https://www.heraldodeleon.es/leon/urna-llena-crucero-obliga-traslado-reposicion/20261129145320120391.html",
     "desc": "La incidencia se ha registrado durante la mañana electoral en el centro cívico leonés, mientras la participación provincial alcanza el 42,74% a las 14.00 horas, 3,20 puntos más que en las generales…",
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/29/2026112914501868987.jpg",
     "tipo": "noticia",
     "pub": 1795960400,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Denuncia de \"conducta antidemocrática y delito electoral\" en Ponferrada",
-    "link": "https://www.heraldodeleon.es/el-bierzo/denuncia-conducta-antidemocratica-presunto-delito-electoral-ponferrada/20261129144138120389.html",
-    "desc": "El PSOE denuncia que una concejala del PP en el Ayuntamiento de Ponferrada intervino en el derecho al voto de un ciudadano | Aseguran que Ivelisse Martínez abrió los sobres que el ciudadano iba a…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/29/2026112913194376433.jpg",
-    "tipo": "noticia",
-    "pub": 1795959698,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "La Cataplasma: 'La chaquetona'",
-    "link": "https://www.lanuevacronica.com/extras/la-cataplasma/cataplasma-chaquetona_207495_102.html",
-    "desc": "Fulgencio Fernández se asoma a una ventana en la que tendrán cabida los personajes que nunca llegaron a pensar que sus historias le podían llegar a interesar a alguien",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/27/25/5/frame-29cataplasma.jpeg",
-    "tipo": "noticia",
-    "pub": 1795959554,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "El Baloncesto Ponferrada se hunde en Toledo y encaja una derrota contundente (102-83)",
-    "link": "https://www.elbierzodigital.com/el-baloncesto-ponferrada-se-hunde-en-toledo-y-encaja-una-derrota-contundente-102-83/",
-    "desc": "El Clínica Ponferrada SDP sufrió este domingo un duro revés en su visita al pabellón Javier Lozano, donde cayó por 102-83 frente al Toledo en el encuentro correspondiente a la novena jornada del…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/04/clinica-ponferrada-sdp-albacete-playoff-2026-el-bierzo-digital-34-e1795959369677.jpeg",
-    "tipo": "noticia",
-    "pub": 1795959390,
-    "fuente": "El Bierzo Digital"
+    "fuente": "Heraldo de León · León"
   },
   {
     "titulo": "Un día histórico con una participación histórica en la provincia de León",
@@ -186,52 +447,7 @@
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/29/2026112914340159337.jpg",
     "tipo": "noticia",
     "pub": 1795959346,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Sancedo y Vega de Espinareda ofrecen cursos gratuitos de IA y competencias digitales",
-    "link": "https://www.elbierzodigital.com/sancedo-y-vega-de-espinareda-ofrecen-cursos-gratuitos-de-inteligencia-artificial-y-competencias-digitales/",
-    "desc": "Los vecinos de Sancedo y Vega de Espinareda tendrán la oportunidad de iniciarse en la inteligencia artificial y mejorar sus conocimientos digitales a través de un programa de formación gratuita…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/11/sancedo-y-vega-de-espinareda-ofrecen-cursos-gratuitos-de-inteligencia-artificial-y-competencias-digitales-el-bierzo-digital.jpg",
-    "tipo": "noticia",
-    "pub": 1795957439,
-    "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "Mismos goles en los últimos cuatro que en los 10 primeros",
-    "link": "https://www.lanuevacronica.com/deportes/mismos-goles-en-ultimos-cuatro-en-10-primeros_207476_102.html",
-    "desc": "La Deportiva acumula seis goles en noviembre, los mismos que en los primeros 10 partidos de la temporada, pero ha encajado 9 de sus 11 tantos en las segundas partes",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/14/07/9/la-ponferradina-dejo-atras-su-peor-momento-remontando-ante-el-extremadura-en-el-toralin-quinito-80.jpeg",
-    "tipo": "noticia",
-    "pub": 1795957200,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Una persona intenta votar sin estar en el censo en un pueblo de León",
-    "link": "https://www.lanuevacronica.com/actualidad/persona-intenta-votar-sin-estar-en-censo-en-pueblo-leon_207494_102.html",
-    "desc": "Entre las incidencias de la jornada, destaca también que un partido político se ha quejado a la Junta Electoral por el cambio de sede del colegio de Villar de Mazarife",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/27/23/9/votaciones-elecciones-generales-leon.jpeg",
-    "tipo": "noticia",
-    "pub": 1795956813,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "León acumula más de 500 casos de sida desde el inicio de la epidemia en los años 80",
-    "link": "https://www.lanuevacronica.com/actualidad/leon-acumula-mas-500-casos-sida-inicio-epidemia-en-anos-80_207493_102.html",
-    "desc": "La provincia es la tercera de la comunidad con más casos registrados desde 1982, con medio millar, aunque su tasa de incidencia acumulada se sitúa por debajo de la media autonómica",
-    "img": "https://www.lanuevacronica.com/uploads/s1/30/83/15/0/vih-leon-sida.jpeg",
-    "tipo": "noticia",
-    "pub": 1795956072,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Fernández Mañueco apela a la participación en un día \"histórico\": \"He votado pensando en lo mejor para España\"",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/20261129/fernandez-manueco-apela-participacion-dia-historico-votado-pensando-mejor-espana/1003744476680_0.html",
-    "desc": "El líder autonómico del PP anima a los castellanos y leoneses a acudir a las urnas \"en libertad\" y pensando en el futuro del país. Más información: DIRECTO | Constituidas el 100% de las mesas en…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11413393.jpg?p=c:3346:1881:nowe:5:226/w:1706/h:960&h=QwEsqOLs",
-    "tipo": "noticia",
-    "pub": 1795956007,
-    "fuente": "El Español · CyL"
+    "fuente": "Heraldo de León · León"
   },
   {
     "titulo": "Incibe ayuda a una asociación a la que trataron de estafar con la presunta donación de un piano",
@@ -240,25 +456,7 @@
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/07/20/2025072013084452108.jpg",
     "tipo": "noticia",
     "pub": 1795955849,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Un colegio electoral de León retrasa su apertura porque no estaba el vocal ni sus suplentes",
-    "link": "https://www.lanuevacronica.com/actualidad/colegio-electoral-leon-retrasa-su-apertura-porque-no-estaba-vocal-ni-suplentes_207491_102.html",
-    "desc": "Ha ocurrido en una mesa del edificio de Ordoño II del Ayuntamiento de la capital y su plaza tuvo que ser cubierta con el suplente del otro vocal",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/27/16/8/la-jornada-electoral-de-este-29-n-en-imagenes-14.jpeg",
-    "tipo": "noticia",
-    "pub": 1795955394,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Los líderes políticos de Castilla y León piden movilización y reivindican la importancia del voto",
-    "link": "https://www.eldiario.es/castilla-y-leon/politica/lideres-politicos-castilla-leon-piden-movilizacion-reivindican-importancia-voto_1_13702670.html",
-    "desc": "El presidente de la Junta llama a votar “en libertad”, mientras el PSOE pide un resultado contundente y Vox presenta las elecciones como una oportunidad para recuperar el rumbo político Elecciones…",
-    "img": "https://static.eldiario.es/clip/f6f1a86f-6b7a-4d0c-bc4d-c3502eee0222_16-9-discover-aspect-ratio_default_0.jpg",
-    "tipo": "noticia",
-    "pub": 1795955322,
-    "fuente": "eldiario.es · CyL"
+    "fuente": "Heraldo de León · León"
   },
   {
     "titulo": "Ellos ya han votado",
@@ -267,7 +465,7 @@
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/29/2026112913252973313.jpg",
     "tipo": "noticia",
     "pub": 1795955169,
-    "fuente": "Heraldo de León"
+    "fuente": "Heraldo de León · León"
   },
   {
     "titulo": "Laura Fernández, Rubén Fernández y Marina Sastre (Frente Amplio) votan en León",
@@ -276,25 +474,7 @@
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/29/2026112913105074748.jpg",
     "tipo": "noticia",
     "pub": 1795954383,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "El Bembibre H.C. suma su segunda victoria consecutiva tras imponerse por 1-4 al Raxoi en Santiago",
-    "link": "https://www.elbierzodigital.com/el-bembibre-h-c-suma-su-segunda-victoria-consecutiva-tras-imponerse-por-1-4-al-raxoi-en-santiago/",
-    "desc": "El Bembibre H.C. continúa avanzando en la OK Liga Iberdrola . El conjunto berciano logró este sábado su segunda victoria consecutiva tras imponerse por 1-4 al C.H. Raxoi en Santiago de Compostela ,…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/11/el-bembibre-h-c-suma-su-segunda-victoria-consecutiva-tras-imponerse-por-1-4-al-raxoi-en-santiago-el-bierzo-digital.jpg",
-    "tipo": "noticia",
-    "pub": 1795954143,
-    "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "Las urnas cobran pulso en una jornada sin grandes incidencias en León",
-    "link": "https://www.lanuevacronica.com/actualidad/urnas-cobran-pulso-en-jornada-sin-grandes-incidencias-en-leon_207492_102.html",
-    "desc": "La lluvia de primera hora de la mañana da paso a un sol espléndido mientras aumenta la afluencia de votantes a los colegios electorales de la provincia",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/27/22/1/frame-259votantes.jpeg",
-    "tipo": "noticia",
-    "pub": 1795954142,
-    "fuente": "La Nueva Crónica"
+    "fuente": "Heraldo de León · León"
   },
   {
     "titulo": "Dos intervenciones de Bomberos y una acción heroica en una madrugada de sucesos",
@@ -303,106 +483,16 @@
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/29/2026112913040636954.jpg",
     "tipo": "noticia",
     "pub": 1795953889,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Carlos Martínez pide una alta movilización en las urnas para \"defender los derechos colectivos de la Constitución\"",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/20261129/carlos-martinez-pide-alta-movilizacion-urnas-defender-derechos-colectivos-constitucion/1003744476514_0.html",
-    "desc": "El dirigente socialista acude a votar en Soria a las 11:00 horas y pide asumir el resultado de las urnas con el cierre de colegios. Más información : DIRECTO | Constituidas el 100% de las mesas en…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11413346.jpg?p=c:3600:2028:nowe:167:110/w:1706/h:960&h=BNQnAUvj",
-    "tipo": "noticia",
-    "pub": 1795953699,
-    "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "Javier Alfonso Cendón llama a una participación masiva para decidir el futuro de León y España",
-    "link": "https://www.elbierzodigital.com/javier-alfonso-cendon-llama-a-una-participacion-masiva-para-decidir-el-futuro-de-leon-y-espana/",
-    "desc": "El candidato del PSOE de León al Congreso de los Diputados, Javier Alfonso Cendón , ejerció su derecho al voto durante la mañana de este domingo en el Palacio del Conde Luna de la capital leonesa,…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/11/javier-alfonso-cendon-llama-a-una-participacion-masiva-para-decidir-el-futuro-de-leon-y-espana-el-bierzo-digital.jpg",
-    "tipo": "noticia",
-    "pub": 1795953394,
-    "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "Ester Muñoz afronta la jornada electoral «con el trabajo hecho» y a la espera del resultado",
-    "link": "https://www.elbierzodigital.com/ester-munoz-afronta-la-jornada-electoral-con-el-trabajo-hecho-y-a-la-espera-del-resultado/",
-    "desc": "La portavoz del Partido Popular en el Congreso de los Diputados y candidata número uno por León, Ester Muñoz , ejerció este domingo su derecho al voto en Carbajal de la Legua, desde donde animó a…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/11/ester-munoz-afronta-la-jornada-electoral-con-el-trabajo-hecho-y-a-la-espera-del-resultado-el-bierzo-digital.jpg",
-    "tipo": "noticia",
-    "pub": 1795952923,
-    "fuente": "El Bierzo Digital"
+    "fuente": "Heraldo de León · León"
   },
   {
     "titulo": "Pablo Calvo (Vox) pide a los leoneses que voten \"de forma decidida\" por la democracia",
     "link": "https://www.heraldodeleon.es/leon/pablo-calvo-vox-pide-leoneses-que-voten-forma-decidida-que-democracia-libertad-derechos-mantengan/20261129124405120361.html",
     "desc": "El candidato de Vox al Congreso de los Diputados por León confía en que “la capacidad que tenga el Gobierno para poder modificar la voluntad de todos los españoles sea mínima”",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/29/2026112912380673249.jpg",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/29/2026112922035625252.jpg",
     "tipo": "noticia",
     "pub": 1795952645,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "\"Llegamos a este día con el trabajo hecho y a esperar la nota final\", apunta Ester Muñoz",
-    "link": "https://www.heraldodeleon.es/leon/llegamos-dia-trabajo-hecho-tranquilos-esperar-nota-final-apunta-ester-munoz/20261129123440120347.html",
-    "desc": "La portavoz del PP el Congreso y cabeza de lista por León confía en que “miles de españoles” acudan hoy a votar porque “cuanta más participación haya, mejor”",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/29/2026112912312336997.jpg",
-    "tipo": "noticia",
-    "pub": 1795952080,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Cendón confía en que los leoneses decidan \"un futuro de avance y de progreso\"",
-    "link": "https://www.heraldodeleon.es/leon/cendon-confia-que-leoneses-decidan-futuro-avance-progreso-leon-espana/20261129122408120329.html",
-    "desc": "El candidato del PSOE de León al Congreso apela a “una movilización masiva”, convencido de que “cuando mucha gente vota, el Gobierno sale más respaldado”",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/29/2026112912213957652.jpg",
-    "tipo": "noticia",
-    "pub": 1795951448,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Las candidatas bercianas al Congreso y al Senado celebran «la fiesta de la Democracia»",
-    "link": "https://www.elbierzodigital.com/las-candidatas-bercianas-al-congreso-y-al-senado-celebran-la-fiesta-de-la-democracia/",
-    "desc": "Las candidatas bercianas al Congreso y al Senado han acudido este domingo 29 de noviembre a las urnas para ejercer su derecho al voto en una jornada electoral en la que los españoles están llamados…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/11/las-candidatas-bercianas-al-congreso-y-al-senado-celebran-la-fiesta-de-la-democracia-el-bierzo-digital-e1795951365408.jpg",
-    "tipo": "noticia",
-    "pub": 1795951380,
-    "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "Carlos Pollán llama a la participación: \"Es la última oportunidad de los españoles para decidir su futuro\"",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/20261129/carlos-pollan-llama-participacion-masiva-ultima-oportunidad-espanoles-decidir-futuro/1003744476534_0.html",
-    "desc": "El líder de Vox en Castilla y León vota en Carbajal de la Legua e incide en la importancia de \"no quedarse en casa\" en una jornada que considera histórica. Más información : DIRECTO | Constituidas…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11413248.jpg?p=c:1201:675:nowe:0:305/w:1706/h:960&h=gKvI9jc0",
-    "tipo": "noticia",
-    "pub": 1795950105,
-    "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "DIRECTO | La participación en Castilla y León sube al 68% a las 18 horas: 13 puntos más que en las elecciones de 2023",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/20261129/directo-arrancan-elecciones-generales-castilla-leon-mesas-constituidas/1003744476368_10.html",
-    "desc": "Sigue la última hora de los comicios: incidencias, resultados y todo lo que ocurre en la Comunidad.",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11413575.jpg?p=w:1706/h:960&h=n7hvlT8K",
-    "tipo": "noticia",
-    "pub": 1795939726,
-    "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "Más de dos millones de castellanos y leoneses deciden en las urnas el futuro de España entre Sánchez o Feijóo",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/20261129/millones-castellanos-leoneses-deciden-urnas-futuro-espana-sanchez-feijoo/1003744473815_0.html",
-    "desc": "La Comunidad elige 31 diputados en un 29-N marcado por la disputa entre PSOE y PP, el crecimiento de Vox, la fragmentación de la izquierda y la incertidumbre de los últimos escaños. Más información:…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411483.jpg?p=w:1706/h:960&h=iPvELrFo",
-    "tipo": "noticia",
-    "pub": 1795932000,
-    "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "El pueblo más bonito de España con el mejor lechazo, 500 hectáreas de campos de lavanda y un monasterio del siglo XIII",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/burgos/20261129/pueblo-bonito-espana-mejor-lechazo-hectareas-campos-lavanda-monasterio-siglo-xiii-trt/1003744472148_0.html",
-    "desc": "La localidad, cuna de Santo Domingo de Guzmán, forma parte desde 2017 de la asociación de Los Pueblos Más Bonitos de España. Más información: El pueblo más bonito de España con el mejor pulpo y…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/10563196.jpg?p=w:1706/h:960&h=RjLixit5",
-    "tipo": "noticia",
-    "pub": 1795932000,
-    "fuente": "El Español · CyL"
+    "fuente": "Heraldo de León · León"
   },
   {
     "titulo": "4.712",
@@ -511,15 +601,6 @@
     "fuente": "20minutos CyL"
   },
   {
-    "titulo": "El Hospital estrena unas jornadas nacionales sobre la técnica endoscópica CPRE",
-    "link": "https://www.heraldodeleon.es/leon/hospital-estrena-jornadas-nacionales-tecnica-endoscopica-cpre/20261128175611120228.html",
-    "desc": "Las jornadas han reunido a jóvenes especialistas de hospitales de Madrid, Barcelona y Burgos para profundizar en el uso de la colangiopancreatografía retrógrada endoscópica (CPRE), una técnica que…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/28/2026112817470951935.jpg",
-    "tipo": "noticia",
-    "pub": 1795884971,
-    "fuente": "Heraldo de León · León"
-  },
-  {
     "titulo": "Ofrecen 400 euros de recompensa por Lili, una cabra enana desaparecida: \"No es apta para consumo humano\"",
     "link": "https://www.20minutos.es/castilla-y-leon/burgos/ofrecen-euros-recompensa-lili-cabra-enana-desaparecida-no-apta-consumo-humano_7067061_0.html",
     "desc": "Pesa unos 18 kilogramos y desapareció en la zona de la localidad burgalesa de Castañares.",
@@ -527,51 +608,6 @@
     "tipo": "noticia",
     "pub": 1795879643,
     "fuente": "20minutos CyL"
-  },
-  {
-    "titulo": "La cadena que previene la tragedia",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/valladolid/20261128/cadena-previene-tragedia/1003744476142_0.html",
-    "desc": "Educación forma a orientadores, profesores y PSC para detectar conductas autolesivas y suicidas y lograr un mayor y mejor abordaje. Más información: Cada dos días se suicida una persona en Castilla…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11412958.jpg?p=w:1706/h:960&h=OZ0rIOpi",
-    "tipo": "noticia",
-    "pub": 1795878862,
-    "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "Feve confía en una legislatura de \"compromisos serios\" para el regreso del tren a la ciudad",
-    "link": "https://www.heraldodeleon.es/leon/plataforma-feve-confia-legislatura-compromisos-serios-recuperar-tren/20261128142446120215.html",
-    "desc": "El colectivo protagoniza un nuevo corte reivindicativo de carretera frente a la Subdelegación del Gobierno en León",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/28/2026112814124014464.jpg",
-    "tipo": "noticia",
-    "pub": 1795872286,
-    "fuente": "Heraldo de León · León"
-  },
-  {
-    "titulo": "León, entre las provincias con más candidaturas al Congreso, con 13 listas electorales",
-    "link": "https://www.heraldodeleon.es/leon/leon-entre-provincias-mas-candidaturas-congreso-13-listas-electorales/20261128113814120161.html",
-    "desc": "Un total de 17 partidos y confluencias concurren a las elecciones generales del 29 de noviembre en Castilla y León, diez menos que en los comicios de julio de 2023 | Valladolid y León encabezan la…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/28/2026112811374110246.jpg",
-    "tipo": "noticia",
-    "pub": 1795869194,
-    "fuente": "Heraldo de León · León"
-  },
-  {
-    "titulo": "Más de 13.800 leoneses votarán por correo en las elecciones",
-    "link": "https://www.heraldodeleon.es/leon/mas-13800-leoneses-votaran-correo-elecciones-generales-29n/20261128120319120166.html",
-    "desc": "Correos ha admitido 13.836 votos postales en la provincia, la cifra más alta de Castilla y León, en una convocatoria que registra un descenso respecto a las generales de julio de 2023",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/28/2026112812020865857.jpg",
-    "tipo": "noticia",
-    "pub": 1795867399,
-    "fuente": "Heraldo de León · León"
-  },
-  {
-    "titulo": "León suma 425.983 votantes para las elecciones generales, un 0,72% más que en 2023",
-    "link": "https://www.heraldodeleon.es/leon/leon-suma-425983-electores-elecciones-generales-072-mas-que-2023/20261128123428120173.html",
-    "desc": "La provincia cuenta con 55.080 votantes residentes en el extranjero, la cifra más elevada de Castilla y León, y 11.817 jóvenes podrán votar por primera vez. Sin embargo, el censo de residentes en…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/28/2026112812341161276.jpg",
-    "tipo": "noticia",
-    "pub": 1795865668,
-    "fuente": "Heraldo de León · León"
   },
   {
     "titulo": "Herido un joven tras caer de una altura de 7 metros en un centro de residuos de Valladolid",
@@ -590,15 +626,6 @@
     "tipo": "noticia",
     "pub": 1795862241,
     "fuente": "20minutos CyL"
-  },
-  {
-    "titulo": "La jornada de reflexión llega a León con paraguas y cielos grises",
-    "link": "https://www.heraldodeleon.es/leon/jornada-reflexion-llega-leon-paraguas-cielos-grises/20261128103618120154.html",
-    "desc": "La Aemet&nbsp; prevé una jornada de sábado marcada por la nubosidad, temperaturas de entre 5 y 10 grados y posibilidad de lluvia débil durante la tarde",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/04/02/2025040210025040620.jpg",
-    "tipo": "noticia",
-    "pub": 1795858578,
-    "fuente": "Heraldo de León · León"
   },
   {
     "titulo": "Por mí y por todos mis compañeros",
@@ -709,33 +736,6 @@
     "img": "https://static.eldiario.es/clip/33b5f03b-b599-4b34-a111-3603071ee8e2_16-9-discover-aspect-ratio_default_0.jpg",
     "tipo": "noticia",
     "pub": 1795795043,
-    "fuente": "eldiario.es · CyL"
-  },
-  {
-    "titulo": "La Junta de Castilla y León autorizará volver a cazar lobos en zonas con ataques a partir de 2027",
-    "link": "https://www.eldiario.es/castilla-y-leon/el_campo/junta-castilla-leon-autorizara-volver-cazar-lobos-zonas-ataques-partir-2027_1_13699852.html",
-    "desc": "El consejero asegura que se hará en territorios al norte del Duero donde existan daños acreditados y siempre que no se ponga en peligro la conservación de la especie Mañueco permite a Vox cambiar…",
-    "img": "https://static.eldiario.es/clip/89be3bdd-dca9-4bf9-bac7-fe9060320359_16-9-discover-aspect-ratio_default_0.jpg",
-    "tipo": "noticia",
-    "pub": 1795794414,
-    "fuente": "eldiario.es · CyL"
-  },
-  {
-    "titulo": "La Policía interviene objetos peligrosos en el local del detenido por lanzar cócteles molotov a la comisaría de Palencia",
-    "link": "https://www.20minutos.es/castilla-y-leon/palencia/policia-interviene-objetos-peligrosos-local-detenido-por-lanzar-cocteles-molotov-comisaria-palencia_7066818_0.html",
-    "desc": "Los agentes encontraron una pistola de aire comprimido, una espada, un pincho doble, dos hachas y dos garrafas con olor a gasolina entre otros artefactos.",
-    "img": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/27/6b099848a09f25-79400535.jpeg",
-    "tipo": "noticia",
-    "pub": 1795791351,
-    "fuente": "20minutos CyL"
-  },
-  {
-    "titulo": "La Guardia Civil detiene a tres cazadores furtivos en la Reserva de Urbión, Soria",
-    "link": "https://www.eldiario.es/castilla-y-leon/sucesos/guardia-civil-detiene-tres-cazadores-furtivos-reserva-urbion-soria_1_13699567.html",
-    "desc": "El Instituto Armado atribuye a uno de los furtivos también un presunto delito de tenencia ilícita de armas La Guardia Civil detiene a ocho miembros de una familia que explotaba trabajadores rumanos…",
-    "img": "https://static.eldiario.es/clip/1fdc90e1-9d1e-4ede-877a-e8e6997935e2_16-9-discover-aspect-ratio_default_0.jpg",
-    "tipo": "noticia",
-    "pub": 1795787551,
     "fuente": "eldiario.es · CyL"
   },
   {
