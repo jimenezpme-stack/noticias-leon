@@ -1,12 +1,57 @@
 [
   {
-    "titulo": "El Ademar se queda sin premio en un final de infarto ante el Granollers",
-    "link": "https://www.heraldodeleon.es/deportes/ademar/ademar-queda-premio-final-infarto-granollers/20261128210538120288.html",
-    "desc": "Los leoneses caen por la mínima en el Palacio de los Deportes Urbano González Escapa (34-35) después de un partido muy igualado que se resolvió con un penalti en los últimos segundos y una última…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/28/2026112820501119628.jpg",
+    "titulo": "Herido un hombre tras caer con un ala delta y quedar suspendido de un árbol en Segovia",
+    "link": "https://www.20minutos.es/castilla-y-leon/segovia/herido-hombre-caer-ala-delta-quedar-suspendido-arbol-suspendido-segovia_7067139_0.html",
+    "desc": "El hombre ha sufrido lesiones en la espalda y las piernas y ha sido evacuado al Complejo Asistencial de Segovia.",
+    "img": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/06/16/6a311a5ce77977-81090626.jpeg",
     "tipo": "noticia",
-    "pub": 1795896338,
-    "fuente": "Heraldo de León"
+    "pub": 1795902138,
+    "fuente": "20minutos CyL"
+  },
+  {
+    "titulo": "Astorga 1 - Alavés B 1: 'El Astorga rescata un punto sobre la bocina'",
+    "link": "https://www.lanuevacronica.com/deportes/astorga-1-alaves-1-astorga-rescata-punto-sobre-bocina_207479_102.html",
+    "desc": "Un gol de Guti en el 92 permite al equipo maragato empatar con el tercero, el Alavés B, en un partido donde mereció más",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/26/20/3/astorga281126.jpeg",
+    "tipo": "noticia",
+    "pub": 1795902133,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Un coche acaba en la cuneta en un accidente en Toral de los Vados",
+    "link": "https://www.lanuevacronica.com/el-bierzo/coche-acaba-en-cuneta-en-accidente-en-toral-vados_207464_102.html",
+    "desc": "El siniestro se produjo a las 18:03 horas y dejó a una mujer de unos 75 años mareada, por lo que tuvo que ser asistida por Emergencias",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/25/40/8/112-la-nueva-cronica-4-1000x563-4-1000x563-4-1000x563-4-1000x563-4-1000x563.jpeg",
+    "tipo": "noticia",
+    "pub": 1795901199,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Pasión de Linares y el Nazareno recuerdan a León su primavera con homenaje a Raphael",
+    "link": "https://www.lanuevacronica.com/semana-santa/pasion-linares-nazareno-recuerdan-leon-su-primavera-con-homenaje-raphael_207478_102.html",
+    "desc": "Más de 1.200 personas disfrutaron este sábado de un concierto repleto de emociones, estrenos y homenajes que unió ya para siempre a las formaciones de ambas ciudades",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/25/90/6/concierto-nazareno-y-pasion-de-linares-en-leon-2.jpeg",
+    "tipo": "noticia",
+    "pub": 1795900871,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Ademar 34 - Granollers 35: '60 minutos de igualdad y el final habitual'",
+    "link": "https://www.lanuevacronica.com/deportes/ademar-34-granollers-35-60-minutos-igualdad-final-habitual_207477_102.html",
+    "desc": "En un partido donde nadie ganó nunca de más de dos goles, el Ademar empató tras ir 2 abajo y con balón para Granollers a falta de minuto y medio, pero Urdangarín de penalti le sentenció a otra derrota",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/26/16/2/ademar-granollers-12.jpeg",
+    "tipo": "noticia",
+    "pub": 1795900792,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Perico Delgado reivindica la bici eléctrica en el Congreso Silver Economy: \"Con ella, a los 80 vuelven a disfrutar como niños\"",
+    "link": "https://www.20minutos.es/castilla-y-leon/zamora/perico-delgado-sobre-bici-electrica-ella-vuelven-disfrutar-como-ninos_7067133_0.html",
+    "desc": "El exciclista ha participado en el Congreso Silver Economy, dedicado a la economía relacionada con las personas mayores de 55 años y sus necesidades.",
+    "img": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/28/6b0b3fde8ffb81-59873916.jpeg",
+    "tipo": "noticia",
+    "pub": 1795900271,
+    "fuente": "20minutos CyL"
   },
   {
     "titulo": "Herida una mujer al volcar su turismo en la LE-493 en Murias de Paredes",
@@ -14,8 +59,17 @@
     "desc": "La mujer se encontraba herida de una mano y no podía salir del vehículo",
     "img": "https://www.lanuevacronica.com/uploads/s1/36/25/84/7/images.jpeg",
     "tipo": "noticia",
-    "pub": 1795895692,
+    "pub": 1795899208,
     "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "El Ademar se queda sin premio en un final de infarto ante el Granollers",
+    "link": "https://www.heraldodeleon.es/deportes/ademar/ademar-queda-premio-final-infarto-granollers/20261128210538120288.html",
+    "desc": "Los leoneses caen por la mínima en el Palacio de los Deportes Urbano González Escapa (34-35) después de un partido muy igualado que se resolvió con un penalti en los últimos segundos y una última…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/28/2026112822310562473.jpg",
+    "tipo": "noticia",
+    "pub": 1795896338,
+    "fuente": "Heraldo de León"
   },
   {
     "titulo": "España 3-0 Chile: 'La Roja se da un festín en León'",
@@ -88,15 +142,6 @@
     "tipo": "noticia",
     "pub": 1795889753,
     "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Un coche acaba en la cuneta en un accidente en Toral de los Vados",
-    "link": "https://www.lanuevacronica.com/el-bierzo/coche-acaba-en-cuneta-en-accidente-en-toral-vados_207464_102.html",
-    "desc": "El siniestro se produjo a las 18:03 horas y dejó a una mujer de unos 75 años mareada, por lo que tuvo que ser asistida por Emergencias",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/25/40/8/112-la-nueva-cronica-4-1000x563-4-1000x563-4-1000x563-4-1000x563-4-1000x563.jpeg",
-    "tipo": "noticia",
-    "pub": 1795889563,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "El Atlético Bembibre paga caro un mal comienzo y cae ante el Santa Marta (1-3)",
@@ -303,33 +348,6 @@
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/28/2026112813453824595.jpg",
     "tipo": "noticia",
     "pub": 1795870045,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Los leoneses podrán elegir entre 12 papeletas al Congreso este 29-N en León, siete al Senado",
-    "link": "https://www.lanuevacronica.com/actualidad/leoneses-podran-elegir-entre-12-papeletas-congreso-este-29-n-en-leon-siete-senado_207450_102.html",
-    "desc": "En las elecciones generales de este domingo la gran ausencia será UPL, con el leonesismo representado por Alantre y Prepal y con PSOE y Frente Amplio juntos en las listas a la Cámara Alta",
-    "img": "https://www.lanuevacronica.com/uploads/s1/76/78/ical294945.jpeg",
-    "tipo": "noticia",
-    "pub": 1795869521,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "León, entre las provincias con más candidaturas al Congreso, con 13 listas electorales",
-    "link": "https://www.heraldodeleon.es/leon/leon-entre-provincias-mas-candidaturas-congreso-13-listas-electorales/20261128113814120161.html",
-    "desc": "Un total de 17 partidos y confluencias concurren a las elecciones generales del 29 de noviembre en Castilla y León, diez menos que en los comicios de julio de 2023 | Valladolid y León encabezan la…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/28/2026112811374110246.jpg",
-    "tipo": "noticia",
-    "pub": 1795869194,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Un dispositivo de 1.844 efectivos garantizará la seguridad electoral en la provincia",
-    "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/dispositivo-1844-efectivos-garantizara-seguridad-electoral-provincia/20261128133121120204.html",
-    "desc": "La provincia contará con 495 agentes de la Policía Nacional, 1.238 guardias civiles y 111 policías locales para velar por el normal desarrollo de las votaciones en los 404 locales electorales…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/04/02/2026040218572850887.jpg",
-    "tipo": "noticia",
-    "pub": 1795869081,
     "fuente": "Heraldo de León"
   },
   {
@@ -774,15 +792,6 @@
     "fuente": "La Nueva Crónica · Opinión"
   },
   {
-    "titulo": "Halladas doce granadas de mano de origen yugoslavo en el pantano de Ruesga (Palencia)",
-    "link": "https://www.20minutos.es/castilla-y-leon/palencia/halladas-doce-granadas-mano-origen-yugoslavo-pantano-ruesga-palencia_7066030_0.html",
-    "desc": "Los dispositivos fueron encontrados por un grupo de senderistas que se encontraban en las inmediaciones.",
-    "img": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/16/6afb311999b188-68352947.jpeg",
-    "tipo": "noticia",
-    "pub": 1795688419,
-    "fuente": "20minutos CyL"
-  },
-  {
     "titulo": "Yo con Felipe",
     "link": "https://www.elespanol.com/castilla-y-leon/opinion/20261126/felipe/1003744472436_12.html",
     "desc": "\"Espero y deseo que el próximo 29 de noviembre el sanchismo, que no es socialismo, sino oportunismo, comience su definitivo declive para bien de todos\".",
@@ -875,15 +884,6 @@
     "tipo": "opinion",
     "pub": 1795662000,
     "fuente": "La Nueva Crónica · Opinión"
-  },
-  {
-    "titulo": "Detenida una mujer en Zamora cuando se fugaba con sus dos hijos, cuya custodia es del padre",
-    "link": "https://www.20minutos.es/castilla-y-leon/zamora/detenida-una-mujer-zamora-cuando-se-fugaba-con-sus-dos-hijos-cuya-custodia-es-padre_7065701_0.html",
-    "desc": "La mujer y los menores fueron trasladados hasta la cabecera de comandancia para facilitar el bienestar de los menores y de la madre hasta que se hicieron cargo de ellos los Servicios Sociales.",
-    "img": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/16/6afb291f233e93-58039031.jpeg",
-    "tipo": "noticia",
-    "pub": 1795615538,
-    "fuente": "20minutos CyL"
   },
   {
     "titulo": "Las cuatro bofetadas de Morant, un insulto a la inteligencia",
