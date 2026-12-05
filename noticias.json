@@ -1,5 +1,59 @@
 [
   {
+    "titulo": "Los personajes del tío Ful: Angélica, ganadora de concurso de relatos mineros",
+    "link": "https://www.lanuevacronica.com/extras/los-personajes-de-ful/personajes-tio-ful-angelica-ganadora-concurso-relatos-mineros_207896_102.html",
+    "desc": "Le gusta leer y dibujar desde niña y no sabía si también escribir cuando le hablaron de un concurso de relatos mineros, una profesión que tuvieron algunos antepasados suyos",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/38/54/9/frame-05personaje.jpeg",
+    "tipo": "noticia",
+    "pub": 1796439600,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Panxulinas: mucho más que un lugar donde tomar un buen café",
+    "link": "https://www.lanuevacronica.com/lnc-culturas/panxulinas-mucho-mas-lugar-donde-tomar-buen-cafe_207894_102.html",
+    "desc": "El establecimiento de la calle Joaquina de Vedruna ofrece cafés de especialidad acompañados de su seña de identidad, la tarta de queso, pero también mucho más y para todos los gustos",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/38/44/5/a-las-tartas-de-queso-caracteristicas-del-panxulinas-se-suman-tambien-varias-propuestas-saladas-l-n-c.jpeg",
+    "tipo": "noticia",
+    "pub": 1796439600,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Tres artistas que regresan a la galería leonesa Alemi",
+    "link": "https://www.lanuevacronica.com/lnc-culturas/tres-artistas-regresan-galeria-leonesa-alemi_207893_102.html",
+    "desc": "Pura Ramos, Eva González y Adriana Exeni presentan sus más recientes creaciones en la galería Alemi de la capital provincial, donde podrán verse hasta el 18 de diciembre",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/38/35/8/las-tres-artistas-junto-a-la-responsable-de-la-galeria-alemi-vicente-garcia.jpeg",
+    "tipo": "noticia",
+    "pub": 1796439600,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Una feria de 'Sustos antes de la Navidad' en León",
+    "link": "https://www.lanuevacronica.com/lnc-culturas/feria-sustos-antes-navidad-en-leon_207891_102.html",
+    "desc": "La actividad organizada desde la ULE tendrá lugar el 9 de diciembre y reunirá a universitarios y escolares del Ceip La Palomera en torno a clásicos del terrir y propuestas de animación a la lectura",
+    "img": "https://www.lanuevacronica.com/uploads/s1/11/49/71/educacionule-20-11-20.jpeg",
+    "tipo": "noticia",
+    "pub": 1796439600,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "¿Cuantos habitantes ha ganado o perdido tu pueblo en el último año? ¿Y en una década?",
+    "link": "https://www.lanuevacronica.com/actualidad/cuantos-habitantes-ha-ganado-perdido-tu-pueblo-en-ultimo-ano-y-en-decada_207874_102.html",
+    "desc": "León comenzó 2026 con 448.630 habitantes y 88 municipios sumaron vecinos, multiplicando por más de cuatro veces el número de los que lo hicieron en el ejercicio inmediatamente anterior",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/37/24/3/pueblosleon.jpeg",
+    "tipo": "noticia",
+    "pub": 1796439600,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Las cucerías de Cantón",
+    "link": "https://www.lanuevacronica.com/actualidad/cucerias-canton_207864_102.html",
+    "desc": "El humorista gráfico Rubén Cantón lanza una nueva pregunta sobre curiosidades de la provincia de León",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/37/01/5/05-12-2026-las-cucerias-de-canton.jpeg",
+    "tipo": "noticia",
+    "pub": 1796439600,
+    "fuente": "La Nueva Crónica"
+  },
+  {
     "titulo": "Muere una mujer y otras cinco personas resultan heridas, entre ellas tres menores, en un accidente en Torrecaballeros",
     "link": "https://www.20minutos.es/castilla-y-leon/segovia/muere-una-mujer-otras-cinco-personas-resultan-heridas-entre-ellas-tres-menores-un-accidente-torrecaballeros_7070073_0.html",
     "desc": "Entre los cinco heridos, trasladados al Hospital de Segovia, se encuentran dos menores de diez años y una niña de siete.",
@@ -198,51 +252,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Cultural - Racing de Ferrol: 'Que la mejor noticia llegue desde el césped'",
-    "link": "https://www.lanuevacronica.com/deportes/cultural-racing-ferrol-mejor-noticia-llegue-cesped_207878_102.html",
-    "desc": "La Cultural afronta, tras la dimisión de Asier Goiria, su partido ante el Racing de Ferrol este sábado (18:45 horas), que llega con solo una victoria en los últimos seis partidos y la duda de…",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/15/06/9/cultural-zamora-15.jpeg",
-    "tipo": "noticia",
-    "pub": 1796405106,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "El Caule reconoce la labor de sus 30 voluntarios en los hospitales de León",
-    "link": "https://www.heraldodeleon.es/leon/caule-reconoce-labor-30-voluntarios-hospitales-leon/20261204181639121243.html",
-    "desc": "El complejo asistencial conmemora el Día Mundial del Voluntariado con una iniciativa informativa para dar a conocer los servicios de acompañamiento y apoyo que presta este equipo en sus tres centros…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/04/2026120418154195351.jpg",
-    "tipo": "noticia",
-    "pub": 1796404599,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Ciuden llena diciembre de cultura, cine y visitas al patrimonio industrial",
-    "link": "https://www.heraldodeleon.es/el-bierzo/ciuden-llena-diciembre-cultura-cine-visitas-patrimonio-industrial-bierzo/20261204180940121241.html",
-    "desc": "La Térmica Cultural y La Fábrica de Luz amplían sus horarios durante el puente de diciembre y preparan una agenda con talleres, exposiciones y encuentros con Oliver Laxe, Noemí Sabugal y Benjamín…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/04/2026120418070847573.jpg",
-    "tipo": "noticia",
-    "pub": 1796404180,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "El CIFP Virgen del Buen Suceso de La Robla conecta a sus estudiantes con el tejido empresarial leonés",
-    "link": "https://www.lanuevacronica.com/actualidad/cifp-virgen-buen-suceso-robla-conecta-sus-estudiantes-con-tejido-empresarial-leones_207876_102.html",
-    "desc": "Celebró una jornada de empleabilidad, junto a la Fundación Empresa Familiar de Castilla y León y Gi Group, que permitió a 60 alumnos participar en talleres y conocer de primera mano las…",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/37/28/0/sesenta-estudiantes-participaron-en-una-jornada-de-empleabilidad-l-n-c.jpeg",
-    "tipo": "noticia",
-    "pub": 1796403900,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "León desaprovecha cuatro años después el reconocimiento mundial del SIPAM de la FAO",
-    "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/leon-desaprovecha-cuatro-anos-despues-reconocimiento-mundial-sipam-fao/20261204180043121239.html",
-    "desc": "Juan Prieto, uno de los impulsores de la distinción para Montañas de León, alerta de la falta de iniciativas para convertir este patrimonio agrícola en oportunidades económicas, turísticas y…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/04/2026120417591397070.jpg",
-    "tipo": "noticia",
-    "pub": 1796403643,
-    "fuente": "Heraldo de León"
-  },
-  {
     "titulo": "Torre del Bierzo celebra Santa Bárbara",
     "link": "https://www.elbierzodigital.com/torre-del-bierzo-celebra-santa-barbara/",
     "desc": "Las minas ya no están, pero las tradiciones se mantienen y este viernes, 4 de diciembre, Torre del Bierzo volvió a rendir honores a Santa Bárbara , patrona de los mineros. Un año más, la imagen de…",
@@ -259,15 +268,6 @@
     "tipo": "noticia",
     "pub": 1796403145,
     "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "Sergi López regresa al Bergidum con el inclasificable universo de 'Non solum'",
-    "link": "https://www.heraldodeleon.es/cultura/sergi-lopez-regresa-bergidum-inclasificable-universo-non-solum/20261204175002121237.html",
-    "desc": "El actor catalán ofrecerá dos funciones los días 11 y 12 de diciembre en Ponferrada con un espectáculo que acumula más de 900 representaciones y en el que se transforma en una multitud de personajes",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/04/2026120417485929676.jpg",
-    "tipo": "noticia",
-    "pub": 1796403002,
-    "fuente": "Heraldo de León"
   },
   {
     "titulo": "La miel del Bierzo se hace sitio en el belén de Félix Rodríguez",
@@ -521,15 +521,6 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/06/54/5/foto-turrado-cronica-nueva.jpeg"
   },
   {
-    "titulo": "La viñeta de Cantón",
-    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_207821_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1796353200,
-    "fuente": "La Nueva Crónica · Opinión"
-  },
-  {
     "titulo": "Un mercado sin prioridad nacional",
     "link": "https://www.lanuevacronica.com/opinion/la-negrilla/mercado-sin-prioridad-nacional_207819_102.html",
     "desc": "",
@@ -542,6 +533,15 @@
   {
     "titulo": "Mucho más allá de las etiquetas",
     "link": "https://www.lanuevacronica.com/opinion/el-editorial/mucho-mas-alla-etiquetas_207820_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1796353200,
+    "fuente": "La Nueva Crónica · Opinión"
+  },
+  {
+    "titulo": "La viñeta de Cantón",
+    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_207821_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
@@ -623,17 +623,6 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/24/22/87/5/alfonso-martinez-color.jpeg"
   },
   {
-    "titulo": "“El poder no es un privilegio, sino un deber”",
-    "link": "https://www.lanuevacronica.com/opinion/el-poder-no-es-privilegio-sino-deber_207749_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1796269500,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Secundino Llorente",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/33/07/37/3/secundino.jpeg"
-  },
-  {
     "titulo": "Las elecciones generales en León",
     "link": "https://www.lanuevacronica.com/opinion/elecciones-generales-en-leon_207743_102.html",
     "desc": "",
@@ -643,6 +632,17 @@
     "fuente": "La Nueva Crónica · Opinión",
     "autor": "Javier Callado",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/26/49/50/9/javier-callado-2025.jpeg"
+  },
+  {
+    "titulo": "“El poder no es un privilegio, sino un deber”",
+    "link": "https://www.lanuevacronica.com/opinion/el-poder-no-es-privilegio-sino-deber_207749_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1796269500,
+    "fuente": "La Nueva Crónica · Opinión",
+    "autor": "Secundino Llorente",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/33/07/37/3/secundino.jpeg"
   },
   {
     "titulo": "Vida indigna de ser vivida",
@@ -667,15 +667,6 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/26/12/19/2/imagen-alvaro-alonso-copia.jpeg"
   },
   {
-    "titulo": "La fragilidad del empleo en León",
-    "link": "https://www.lanuevacronica.com/opinion/el-editorial/fragilidad-empleo-en-leon_207746_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1796266800,
-    "fuente": "La Nueva Crónica · Opinión"
-  },
-  {
     "titulo": "El efecto dominó en el PSOE",
     "link": "https://www.lanuevacronica.com/opinion/la-negrilla/efecto-domino-en-psoe_207747_102.html",
     "desc": "",
@@ -688,6 +679,15 @@
   {
     "titulo": "La viñeta de Cantón",
     "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_207744_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1796266800,
+    "fuente": "La Nueva Crónica · Opinión"
+  },
+  {
+    "titulo": "La fragilidad del empleo en León",
+    "link": "https://www.lanuevacronica.com/opinion/el-editorial/fragilidad-empleo-en-leon_207746_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
