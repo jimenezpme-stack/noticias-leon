@@ -1,5 +1,132 @@
 [
   {
+    "titulo": "Los recuerdos",
+    "link": "https://www.lanuevacronica.com/opinion/recuerdos_207976_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1796615400,
+    "fuente": "La Nueva Crónica",
+    "autor": "María de los Ángeles Diez",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/31/29/88/3/angeles.jpeg"
+  },
+  {
+    "titulo": "Bierzo borrado",
+    "link": "https://www.lanuevacronica.com/el-bierzo/bierzo-borrado_207827_102.html",
+    "desc": "Hay mañanas en que la niebla borra El Bierzo y nos descubre otra manera de mirarlo",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/36/30/1/la-sublime-belleza-del-bierzo.jpeg",
+    "tipo": "noticia",
+    "pub": 1796615100,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Martínez no quiere correr la misma suerte que Sánchez",
+    "link": "https://www.lanuevacronica.com/opinion/martinez-no-quiere-correr-misma-suerte-sanchez_207975_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1796614200,
+    "fuente": "La Nueva Crónica",
+    "autor": "Jorge Brugos",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/50/81/4/jorge-brugos.jpeg"
+  },
+  {
+    "titulo": "Solo de nieve",
+    "link": "https://www.lanuevacronica.com/opinion/solo-nieve_207974_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1796613600,
+    "fuente": "La Nueva Crónica",
+    "autor": "José Antonio Llamas",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/56/7/jose-antonio-llamasb.jpeg"
+  },
+  {
+    "titulo": "El PSOE pone sobre la mesa los compromisos Morala asumió y dejó sin cumplir hace casi tres años",
+    "link": "https://www.lanuevacronica.com/el-bierzo/psoe-pone-sobre-mesa-compromisos-morala-asumio-dejo-sin-cumplir-hace-casi-tres-anos_207908_102.html",
+    "desc": "Los socialistas recuerdan el acuerdo firmado en febrero de 2024 para facilitar la aprobación de los presupuestos y enumeran actuaciones fundamentales del mismo aún sin resolver en Ponferrada y sus…",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/38/77/7/las-obras-en-el-muro-de-bouzas-no-respondieron-a-lo-pactado.jpeg",
+    "tipo": "noticia",
+    "pub": 1796613600,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Una semana después, entre la niebla",
+    "link": "https://www.lanuevacronica.com/opinion/semana-despues-entre-niebla_207979_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1796613300,
+    "fuente": "La Nueva Crónica",
+    "autor": "José Miguel Giráldez",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/45/41/jose-miguel-giraldezb.jpeg"
+  },
+  {
+    "titulo": "Lecturas",
+    "link": "https://www.lanuevacronica.com/opinion/lecturas_207973_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1796613000,
+    "fuente": "La Nueva Crónica",
+    "autor": "Alfredo E. Fuertes",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/00/33/2/alfredo-fuertes-3.jpeg"
+  },
+  {
+    "titulo": "La viñeta de Cantón",
+    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_207978_102.html",
+    "desc": "",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/43/05/8/07-12-2026-canton.jpeg",
+    "tipo": "opinion",
+    "pub": 1796612400,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "El reto de seguir 'reclutando' donantes",
+    "link": "https://www.lanuevacronica.com/opinion/el-editorial/reto-seguir-reclutando-donantes_207977_102.html",
+    "desc": "Más de 9.500 leoneses donan sangre, en un volumen que prueba la solidaridad y el compromiso de la provincia. No obstante, el margen de mejora es amplio, situándose aún por debajo de la recomendación…",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1796612400,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Casa Luisón descubre su fachada",
+    "link": "https://www.lanuevacronica.com/actualidad/casa-luison-descubre-su-fachada_207967_102.html",
+    "desc": "El edificio turístico avanza mientras el Ayuntamiento de León busca fórmulas para expropiarlo pese a haber concedido ya la licencia",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/42/55/4/whatsapp-image-2026-12-06-at-11-24-27.jpeg",
+    "tipo": "noticia",
+    "pub": 1796612400,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Los 'sí, quiero' repuntan en León",
+    "link": "https://www.lanuevacronica.com/actualidad/si-quiero-repuntan-en-leon_206937_102.html",
+    "desc": "Seis de cada siete bodas que se celebran en la provincia son civiles y septiembre se ha convertido en el mes más demandado por los leoneses que se unen en matrimonio",
+    "img": "https://www.lanuevacronica.com/uploads/s1/30/81/58/3/descensobodas.jpeg",
+    "tipo": "noticia",
+    "pub": 1796612400,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Los restaurantes y fincas de León ya tienen repleta su agenda de bodas para 2027",
+    "link": "https://www.lanuevacronica.com/actualidad/restaurantes-fincas-leon-ya-tienen-repleta-su-agenda-bodas-2027_206938_102.html",
+    "desc": "El sector de los eventos nupciales reconoce la subida de precios en los últimos años y su desestacionalización a la primavera y el otoño",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/10/17/0/bodasleon.jpeg",
+    "tipo": "noticia",
+    "pub": 1796612400,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La pequeña Pulchra Leonina que regresa al origen de sus raíces leonesas",
+    "link": "https://www.lanuevacronica.com/actualidad/pequena-pulchra-leonina-regresa-origen-sus-raices-leonesas_207341_102.html",
+    "desc": "La maqueta de la Catedral de León que José María Alfageme heredó de su padre encontrará su nuevo hogar en el Museo del Botijo de Toral de los Guzmanes, el pueblo en el que vivieron sus bisabuelos y…",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/21/52/0/la-pequena-pulchra-leonina-que-regresa-al-origen-de-sus-raices-leonesas-en-toral-de-los-guzmanes.jpeg",
+    "tipo": "noticia",
+    "pub": 1796612400,
+    "fuente": "La Nueva Crónica"
+  },
+  {
     "titulo": "Un coche circula en sentido contrario por la A-6 en Valladolid y provoca un accidente con cinco heridos",
     "link": "https://www.20minutos.es/castilla-y-leon/valladolid/coche-circula-sentido-contrario-a6-valladolid-provoca-accidente-heridos_7070416_0.html",
     "desc": "Se desconoce el estado de los heridos y las circunstancias por las que el conductor iba en contrasentido.",
@@ -24,15 +151,6 @@
     "img": "https://www.lanuevacronica.com/uploads/s1/35/07/48/2/apertura-de-un-nuevo-supermercado-de-gadis-en-navatejera-2.jpeg",
     "tipo": "noticia",
     "pub": 1796585532,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Nafti: \"Casi todo el mundo se ha esforzado\"",
-    "link": "https://www.lanuevacronica.com/deportes/nafti-casi-todo-mundo-se-ha-esforzado_207971_102.html",
-    "desc": "Al técnico de la Ponferradina le \"sabe a poco\" el empate ante el Logroñés, cree que \"generamos situaciones suficiente para ganar\" y reconoce que \"el partido ha sido demasiado largo para ciertos…",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/42/61/2/ponferradina-logrones-36.jpeg",
-    "tipo": "noticia",
-    "pub": 1796584525,
     "fuente": "La Nueva Crónica"
   },
   {
@@ -63,15 +181,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Pedro Benito vuelve a caer",
-    "link": "https://www.lanuevacronica.com/deportes/pedro-benito-vuelve-caer_207965_102.html",
-    "desc": "El delantero de la Cultural, que ya se perdió cuatro partidos entre octubre y noviembre, sufrió una nueva lesión muscular entrenando que le impidió participar ante el Racing y apunta a dejarle KO…",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/15/30/5/cultural-zamora-28.jpeg",
-    "tipo": "noticia",
-    "pub": 1796582131,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "Tablas en la niebla",
     "link": "https://www.heraldodeleon.es/deportes/ponferradinasd/tablas-en-la-niebla/20261206191057121517.html",
     "desc": "La Ponferradina no supo cerrar el partido tras adelantarse de penalti en la primera parte y&nbsp;Miguel Marí empató a siete minutos del final",
@@ -79,24 +188,6 @@
     "tipo": "noticia",
     "pub": 1796580657,
     "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Suárez-Quiñones reivindica el papel de los jóvenes en la defensa de la Constitución",
-    "link": "https://www.lanuevacronica.com/actualidad/suarez-quinones-reivindica-papel-jovenes-en-defensa-constitucion_207968_102.html",
-    "desc": "Nuevas Generaciones instaló una carpa informativa en la plaza de Botines con motivo del Día de la Constitución",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/42/97/2/constitucion-3.jpeg",
-    "tipo": "noticia",
-    "pub": 1796579896,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Los pendones leoneses ponen el broche a la Feria de Productos de León en Bilbao",
-    "link": "https://www.lanuevacronica.com/actualidad/pendones-leoneses-ponen-broche-feria-productos-leon-en-bilbao_207966_102.html",
-    "desc": "Una veintena de pendones leoneses recorrieron este domingo el paseo del Campo de Volantín, en una feria que ha reunido a 23 productores de la provincia durante el puente",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/42/53/4/pendones-bilbao-2.jpeg",
-    "tipo": "noticia",
-    "pub": 1796578833,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "Nafti: «Es una lástima dejar escapar los dos puntos porque casi todo el mundo se ha esforzado»»",
@@ -126,15 +217,6 @@
     "fuente": "El Bierzo Digital"
   },
   {
-    "titulo": "EslaVida mantiene la presión contra la planta de biogás de Vidanes, en León",
-    "link": "https://www.lanuevacronica.com/actualidad/eslavida-mantiene-presion-contra-planta-biogas-vidanes-en-leon_207963_102.html",
-    "desc": "La asociación celebró una nueva asamblea para abordar la personación de la Junta Vecinal en el proceso judicial y anunció nuevas concentraciones de protesta",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/42/51/8/biogas.jpeg",
-    "tipo": "noticia",
-    "pub": 1796573727,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "Los barrios toman la palabra en Salamanca: del voluntariado a la mesa de vecinos y colectivos en el Victoria Adrados",
     "link": "https://www.elespanol.com/castilla-y-leon/region/salamanca/20261206/barrios-toman-palabra-salamanca-voluntariado-mesa-vecinos-colectivos-victoria-adrados/1003744485777_0.html",
     "desc": "El 9 de diciembre a las 17:30 horas en Victoria Adrados con experiencias de Tormes EB y Lucía de Medrano y una mesa con colectivos vecinales y juveniles. Más información: Carolina Herrero y Beast…",
@@ -144,24 +226,6 @@
     "fuente": "El Español · CyL"
   },
   {
-    "titulo": "La Pola pone sabor y música a sus tradiciones",
-    "link": "https://www.lanuevacronica.com/actualidad/pola-pone-sabor-musica-sus-tradiciones_207962_102.html",
-    "desc": "El Mercado Tradicional «Ángel González Juárez» reunió a artesanos, productores agroalimentarios y visitantes en torno a los oficios de antaño y los sabores de la tierra",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/41/90/3/el-mercado-reunio-artesania-productos-agroalimentarios-y-oficios-tradicionales-en-una-jornada-con-musica-y-sabor-a-invierno-e-nino-1.jpeg",
-    "tipo": "noticia",
-    "pub": 1796569500,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "La cataplasma: las promesas electorales",
-    "link": "https://www.lanuevacronica.com/extras/la-cataplasma/cataplasma-promesas-electorales_207950_102.html",
-    "desc": "Fulgencio Fernández se asoma a una ventana en la que tendrán cabida los personajes que nunca llegaron a pensar que sus historias le podían llegar a interesar a alguien",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/41/31/8/frame-06cataplasma.jpeg",
-    "tipo": "noticia",
-    "pub": 1796567400,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "EN DIRECTO | Ponferradina-UD Logroñés",
     "link": "https://www.elbierzodigital.com/directo-ponferradina-logrones-2627/",
     "desc": "Sigue en directo el Ponferradina-UD Logroñés de la decimoquinta jornada de liga en el grupo 1 de Primera RFEF. El partido comienza a las 16.00 horas en El Toralín. La entrada EN DIRECTO |…",
@@ -169,15 +233,6 @@
     "tipo": "noticia",
     "pub": 1796565655,
     "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "La Exposición Felina Internacional vuelve a San Andrés con 150 gatos",
-    "link": "https://www.lanuevacronica.com/actualidad/exposicion-felina-internacional-vuelve-san-andres-con-150-gatos_207960_102.html",
-    "desc": "El Pabellón Camino de Santiago acogerá los días 12 y 13 de diciembre ejemplares de distintas razas que serán evaluados por jueces internacionales",
-    "img": "https://www.lanuevacronica.com/uploads/s1/31/02/11/6/un-fin-de-semana-de-lo-mas-felino-en-san-andres-del-rabanedo.jpeg",
-    "tipo": "noticia",
-    "pub": 1796561411,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "León conquista Bilbao y tienta a Santander",
@@ -207,15 +262,6 @@
     "fuente": "El Español · CyL"
   },
   {
-    "titulo": "\"Yo a la mula le daba cariño y a ella solo le faltaba hablar\"",
-    "link": "https://www.lanuevacronica.com/lnc-culturas/yo-mula-daba-carino-ella-solo-faltaba-hablar_207959_102.html",
-    "desc": "Luciano Patiño, 93 años y minero, de prodigiosa memoria y lucidez, es una verdadera enciclopedia del trabajo de minero que ejerció durante 33 años, en diferentes oficios pero con un recuerdo…",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/41/66/4/mineria-retrato-6-def.jpeg",
-    "tipo": "noticia",
-    "pub": 1796559931,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "Junco y Buchi buscan hogar",
     "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/junco-buchi-buscan-nuevo-hogar/20261206131857121501.html",
     "desc": "Los dueños de un caballo y un burro zamorano-leonés a los que ya no pueden seguir cuidando buscan familias de adopción para los animales con la condición de que no sean usados para montar ni trabajar",
@@ -234,15 +280,6 @@
     "fuente": "El Bierzo Digital"
   },
   {
-    "titulo": "Oier: \"Es el principio, queda mucho por remar\"",
-    "link": "https://www.lanuevacronica.com/deportes/oier-es-principio-queda-mucho-por-remar_207957_102.html",
-    "desc": "El lateral izquierdo de la Cultural señala que \"la plantilla nos sentimos responsables de la salida de Goiria, depositó mucha confianza en muchos de nosotros y esta victoria ha sido en gran parte…",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/40/72/8/cultural-racing-de-ferrol-13.jpeg",
-    "tipo": "noticia",
-    "pub": 1796558844,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "Malestar vecinal por la personación de Vidanes en el contencioso contra la Junta por el biogás",
     "link": "https://www.heraldodeleon.es/comarcas/malestar-vecinal-personacion-junta-vecinal-vidanes-contencioso-biogas/20261206130235121499.html",
     "desc": "La Asociación EslaVida pide a la junta vecinal&nbsp;que aclare su participación en la acción judicial contra la Junta, cuyos&nbsp;trámites siguen adelante y continúan los trabajos en la querella que…",
@@ -250,15 +287,6 @@
     "tipo": "noticia",
     "pub": 1796558555,
     "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Villar del Yermo estrena biblioteca con el impulso de sus vecinos",
-    "link": "https://www.lanuevacronica.com/lnc-culturas/villar-yermo-estrena-biblioteca-con-impulso-sus-vecinos_207956_102.html",
-    "desc": "La nueva instalación ya ha puesto en marcha el préstamo de libros y busca acercar la lectura a personas de todas las edades",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/41/59/9/villar-del-yermo-estrena-biblioteca-8.jpeg",
-    "tipo": "noticia",
-    "pub": 1796558471,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "Una investigación de la ULE revela \"lagunas\" de los jóvenes con el Franquismo",
@@ -270,13 +298,49 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Casi 600 interrupciones voluntarias del embarazo al año en la provincia de León",
-    "link": "https://www.lanuevacronica.com/actualidad/casi-600-interrupciones-voluntarias-embarazo-ano-en-provincia-leon_207955_102.html",
-    "desc": "La cifra descendió un 5,5% en 2025, frente al incremento registrado en el conjunto de Castilla y León, donde se superaron las 3.200 intervenciones",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/41/38/6/whatsapp-image-2026-12-06-at-12-38-36.jpeg",
+    "titulo": "Almanza se llena de luz",
+    "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/almanza-llena-luz/20261206122920121496.html",
+    "desc": "La localidad leonesa luce estas fiestas un espectacular alumbrado navideño de más de 150.000 leds, con un gran cascanueces de casi ocho metros como principal novedad este año",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/05/2026120518321744118.jpg",
     "tipo": "noticia",
-    "pub": 1796557248,
-    "fuente": "La Nueva Crónica"
+    "pub": 1796556560,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "IU exige a la Junta una rectificación en las ayudas \"discriminatorias\" al campo",
+    "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/iu-exige-junta-rectificacion-discriminatorias-ayudas-campo/20261206121231121495.html",
+    "desc": "Critican que la Consejería de Agricultura excluya de los 31,16 millones de euros a buena parte de las producciones agrícolas fundamentales para la provincia&nbsp;",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/05/30/2026053011400379292.jpg",
+    "tipo": "noticia",
+    "pub": 1796555551,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "‘La Odisea que Homero nunca escribió’",
+    "link": "https://www.heraldodeleon.es/cultura/odisea-que-homero-nunca-escribio/20261206120258121494.html",
+    "desc": "No hay tantos libros que sobrevivan a su tiempo y al tiempo. Para los que sí lo hacen, hemos acuñado la hermosa palabra de \"clásicos\"; son libros de primer orden que, aunque aparentemente pasen de…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/06/2026120612015977087.jpg",
+    "tipo": "noticia",
+    "pub": 1796554978,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "UPL reivindica el \"derecho constitucional\" de la autonomía leonesa",
+    "link": "https://www.heraldodeleon.es/leon/upl-reivindica-derecho-constitucional-autonomia-region-leonesa/20261206115144121491.html",
+    "desc": "Alicia Gallego&nbsp;recordó este domingo&nbsp;que los artículos 2 y 143 de la Constitución habilitan la creación de una comunidad autónoma integrada por las actuales provincias de León, Zamora y…",
+    "img": "https://i.ytimg.com/vi/g8un59pIzWE/hq2.jpg",
+    "tipo": "noticia",
+    "pub": 1796554304,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Un último baile junto a Brighton 64 y Los Negativos",
+    "link": "https://www.heraldodeleon.es/cultura/escena-mod-despide-purple-brighton-64-negativos/20261206113419121489.html",
+    "desc": "Las dos grandes bandas catalanas referentes del género fueron las protagonistas indiscutibles de la jornada del sábado en el festival leonés",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/06/2026120611080087201.jpg",
+    "tipo": "noticia",
+    "pub": 1796553259,
+    "fuente": "Heraldo de León"
   },
   {
     "titulo": "La Junta concede 746.229 euros en ayudas de comedor a 1.524 menores de 0 a 3 años en el curso 2025-2026",
@@ -304,6 +368,15 @@
     "tipo": "noticia",
     "pub": 1796551128,
     "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "El Bembibre HC pone una manita en su debut en Europa",
+    "link": "https://www.heraldodeleon.es/deportes/mas-deporte/bembibre-hc-pone-manita-europa/20261206105822121466.html",
+    "desc": "Los octavos de final de la WSE Women Cup deparó un duelo inédito y totalmente dominado por las bercianas, que montaron una fiesta a costa del equipo germano",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/06/2026120610564458077.jpg",
+    "tipo": "noticia",
+    "pub": 1796551102,
+    "fuente": "Heraldo de León"
   },
   {
     "titulo": "San Andrés de Montejos ilumina su Navidad",
@@ -822,80 +895,6 @@
     "tipo": "noticia",
     "pub": 1796298973,
     "fuente": "20minutos CyL"
-  },
-  {
-    "titulo": "Y sobre campaña una",
-    "link": "https://www.lanuevacronica.com/opinion/sobre-campana_207745_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1796270400,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Alfonso Martínez",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/24/22/87/5/alfonso-martinez-color.jpeg"
-  },
-  {
-    "titulo": "Las elecciones generales en León",
-    "link": "https://www.lanuevacronica.com/opinion/elecciones-generales-en-leon_207743_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1796269500,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Javier Callado",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/26/49/50/9/javier-callado-2025.jpeg"
-  },
-  {
-    "titulo": "“El poder no es un privilegio, sino un deber”",
-    "link": "https://www.lanuevacronica.com/opinion/el-poder-no-es-privilegio-sino-deber_207749_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1796269500,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Secundino Llorente",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/33/07/37/3/secundino.jpeg"
-  },
-  {
-    "titulo": "Vida indigna de ser vivida",
-    "link": "https://www.lanuevacronica.com/opinion/vida-indigna-ser-vivida_207748_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1796269200,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Vicente de Barrio",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/77/vicente-barriob.jpeg"
-  },
-  {
-    "titulo": "Notas en bruto de 8 años irredimibles",
-    "link": "https://www.lanuevacronica.com/opinion/notas-en-bruto-8-anos-irredimibles_207742_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1796268900,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Álvaro Alonso",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/26/12/19/2/imagen-alvaro-alonso-copia.jpeg"
-  },
-  {
-    "titulo": "El efecto dominó en el PSOE",
-    "link": "https://www.lanuevacronica.com/opinion/la-negrilla/efecto-domino-en-psoe_207747_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1796266800,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "La Negrilla"
-  },
-  {
-    "titulo": "La viñeta de Cantón",
-    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_207744_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1796266800,
-    "fuente": "La Nueva Crónica · Opinión"
   },
   {
     "titulo": "Los trabajadores del 112 de Castilla y León vuelven a la huelga para frenar la eliminación de descansos y contratos indefinidos",
