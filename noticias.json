@@ -1,5 +1,212 @@
 [
   {
+    "titulo": "La sentencia de la carta de ajuste",
+    "link": "https://www.lanuevacronica.com/opinion/sentencia-carta-ajuste_208015_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1796702400,
+    "fuente": "La Nueva Crónica",
+    "autor": "Mar Iglesias",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/09/75/4/mar-iglesias03-08-23.jpeg"
+  },
+  {
+    "titulo": "Día la Constitución",
+    "link": "https://www.lanuevacronica.com/opinion/dia-constitucion_208014_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1796700600,
+    "fuente": "La Nueva Crónica",
+    "autor": "Maximino Cañón",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/24/26/86/4/imagen-maximino-canon-png.png"
+  },
+  {
+    "titulo": "Donde fuego hubo, brasa queda",
+    "link": "https://www.lanuevacronica.com/opinion/donde-fuego-hubo-brasa-queda_208012_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1796700000,
+    "fuente": "La Nueva Crónica",
+    "autor": "Cristina Vega",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/13/84/8/cristina-vega-2.jpeg"
+  },
+  {
+    "titulo": "Líneas rojas",
+    "link": "https://www.lanuevacronica.com/opinion/lineas-rojas_208011_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1796699400,
+    "fuente": "La Nueva Crónica",
+    "autor": "Máximo Álvarez Rodríguez",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/59/4/maximob.jpeg"
+  },
+  {
+    "titulo": "El país que despertó",
+    "link": "https://www.lanuevacronica.com/opinion/tribuna-de-opinion/pais-desperto_208013_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1796699100,
+    "fuente": "La Nueva Crónica",
+    "autor": "Juan Javier Sánchez"
+  },
+  {
+    "titulo": "La viñeta de Cantón",
+    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_208017_102.html",
+    "desc": "",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/44/52/1/08-12-2026-canton.jpeg",
+    "tipo": "opinion",
+    "pub": 1796698800,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "León se sigue abriendo a nuevas formas de viajar",
+    "link": "https://www.lanuevacronica.com/opinion/el-editorial/leon-se-sigue-abriendo-nuevas-formas-viajar_208016_102.html",
+    "desc": "Aumenta el número de intercambios vacacionales de casas en la provincia, que continúa adaptándose a modelos de alojamiento novedosos para no quedarse atrás en el circuito turístico global",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1796698800,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Los leoneses firmaron el año pasado 19.000 contratos en otras provincias",
+    "link": "https://www.lanuevacronica.com/actualidad/leoneses-firmaron-ano-pasado-19000-contratos-en-otras-provincias_208005_102.html",
+    "desc": "El dato contrasta con los poco más de 14.000 de los trabajadores que llegaron desde otros puntos del país",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/44/15/7/imagen-chatgpt-image-7-sept-2026-13-18-20.png",
+    "tipo": "noticia",
+    "pub": 1796698800,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "León se queda estancada en el mapa de la riqueza nacional",
+    "link": "https://www.lanuevacronica.com/actualidad/leon-se-queda-estancada-en-mapa-riqueza-nacional_203235_102.html",
+    "desc": "El PIB por habitante de la provincia permanece once puntos por debajo de la media de España y seis por debajo de Castilla y León",
+    "img": "https://www.lanuevacronica.com/uploads/s1/28/10/77/0/patatas-hijolusa.jpeg",
+    "tipo": "noticia",
+    "pub": 1796698800,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Mingo y la Cultural, episodio II",
+    "link": "https://www.lanuevacronica.com/deportes/mingo-cultural-episodio-ii_208010_102.html",
+    "desc": "Con el delantero apuntando a salir del Oviedo en Navidad, se repetirá la situación del verano con el interés del equipo culturalista... y de prácticamente todos los 'gallos' de Primera Federación",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/44/49/1/mingooviedo.jpeg",
+    "tipo": "noticia",
+    "pub": 1796674810,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Un hombre fallece y una mujer resulta herida en el incendio de una vivienda en León capital",
+    "link": "https://www.heraldodeleon.es/leon/dos-personas-intoxicadas-quemaduras-incendio-vivienda-leon-capital/20261207210327121650.html",
+    "desc": "La afectada, de 75 años, sufrió intoxicación por humo y quemaduras y fue trasladada en ambulancia al Complejo Asistencial Universitario de León",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/05/25/2026052514055262478.jpg",
+    "tipo": "noticia",
+    "pub": 1796673807,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "El Ademar debate el futuro de Puertas",
+    "link": "https://www.lanuevacronica.com/deportes/ademar-debate-futuro-puertas_208008_102.html",
+    "desc": "El equipo ademarista valora tanto un cambio de entrenador en el parón invernal como un menos probable cese inmediato o en caso de derrota en Valladolid, pero quiere que el leonés siga vinculado al…",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/44/47/3/puertasademarpuentegenil.jpeg",
+    "tipo": "noticia",
+    "pub": 1796672728,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La Cofradía del Pendón de Baeza renueva una tradición centenaria con las Madres Concepcionistas de León",
+    "link": "https://www.lanuevacronica.com/actualidad/cofradia-pendon-baeza-renueva-tradicion-centenaria-con-madres-concepcionistas-leon_208007_102.html",
+    "desc": "La cofradía leonesa entrega un donativo al convento y mantiene una tradición que se remonta a 1663 con motivo de la festividad de la Inmaculada",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/44/45/4/donacion-concepciones-7-12-2026.jpeg",
+    "tipo": "noticia",
+    "pub": 1796667283,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "El teniente de alcalde de Bembibre acusa al portavoz del PP de acudir a los plenos por 60 euros, pese a cobrar él un 639% más",
+    "link": "https://www.lanuevacronica.com/el-bierzo/teniente-alcalde-bembibre-acusa-portavoz-pp-acudir-plenos-por-60-euros-pese-cobrar-639-mas_207986_102.html",
+    "desc": "Jorge Blanco responde a las acusaciones de Sigifredo Benavides con las nóminas de noviembre, que reflejan 1.330 euros en cobros por asistencias para el leonesista frente a los 180 del popular",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/43/33/5/sigifredoblanco.jpeg",
+    "tipo": "noticia",
+    "pub": 1796666938,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Un fuego en una chimenea moviliza a los Bomberos de León en Santas Martas",
+    "link": "https://www.lanuevacronica.com/actualidad/fuego-en-chimenea-moviliza-bomberos-leon-en-santas-martas_208006_102.html",
+    "desc": "La intervención se ha saldado con escasos daños materiales y no se han comunicado consecuencias de mayor gravedad",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/44/40/7/hy9fkcnwgaacgwi.jpeg",
+    "tipo": "noticia",
+    "pub": 1796666105,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "El incendio de un coche en Lombillo moviliza a bomberos y policía",
+    "link": "https://www.elbierzodigital.com/el-incendio-de-un-coche-en-lombillo-moviliza-a-bomberos-y-policia/",
+    "desc": "El incendio de un coche en Lombillo de los Barrios movilizó este lunes a efectivos de los Bomberos y la Policía Municipal de Ponferrada, que se trasladaron a esta localidad tras recibir el aviso…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2023/09/WhatsApp-Image-2023-09-08-at-20.14.34.jpeg",
+    "tipo": "noticia",
+    "pub": 1796665061,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "Divain recurrirá la sentencia del Tribunal de Marcas y rechaza la reclamación de los grandes grupos de lujo: \"Vender más barato no desprestigia a nadie\"",
+    "link": "https://www.heraldodeleon.es/economia/divain-recurrira-sentencia-tribunal-marcas-rechaza-millonaria-reclamacion-grandes-grupos-lujo-vender-mas-barato-desprestigia-naide/20261207182902121649.html",
+    "desc": "La empresa de perfumes de equivalencia con sede en San Justo de la Vega explica que el juez ha&nbsp;desestimado todas las acciones de competencia desleal, se niega a declarar ilícito el modelo de…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/07/2026120718281614954.webp",
+    "tipo": "noticia",
+    "pub": 1796664542,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Polémica en Marne por la ubicación de la depuradora a menos de 400 metros del pueblo",
+    "link": "https://www.lanuevacronica.com/actualidad/polemica-en-marne-por-ubicacion-depuradora-menos-400-metros-pueblo_208003_102.html",
+    "desc": "Los vecinos de la localidad cuestionan las condiciones técnicas y ambientales del proyecto y reclaman estudiar otro emplazamiento más alejado de las viviendas y del río Porma",
+    "img": "https://www.lanuevacronica.com/uploads/s1/32/62/63/0/el-rio-porma-es-el-eje-fluvial-que-vertebra-este-territorio-de-marcada-vocacion-truchera.jpeg",
+    "tipo": "noticia",
+    "pub": 1796662815,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Nueva jornada | Juega 'El quinteto' con el BF León",
+    "link": "https://www.heraldodeleon.es/deportes/baloncesto/nueva-jornada-juega-quinteto-bf-leon/20261207175353121647.html",
+    "desc": "El periódico, patrocinador del primer equipo, te invita a participar un juego para que los aficionados formen su propio equipo con la plantilla del BF León de la LF Challenge y participen en la…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/10/06/2026100608434329518.webp",
+    "tipo": "noticia",
+    "pub": 1796662433,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Un joven resulta herido en una colisión entre dos turismos en Villaquilambre",
+    "link": "https://www.heraldodeleon.es/alfoz/villaquilambre/joven-25-anos-resulta-herido-colision-entre-dos-turismos-villaquilambre/20261207173825121646.html",
+    "desc": "El accidente se ha producido a las 14:11 horas a la altura del número 1 de la calle Valdivia y ha requerido asistencia sanitaria para uno de los implicados",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/09/09/2025090914120844267.jpg",
+    "tipo": "noticia",
+    "pub": 1796661505,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Centristas cuestiona las cuentas pese a la amortización de 13,9 millones de deuda",
+    "link": "https://www.heraldodeleon.es/alfoz/san-andres-rabanedo/centristas-cuestiona-cuentas-san-andres-pese-amortizacion-139-millones-deuda/20261207173157121645.html",
+    "desc": "Juan Carlos Fernández reclama transparencia sobre los casi tres millones de euros que presuntamente exige la Diputación por el tratamiento de residuos y las obligaciones pendientes con proveedores",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/07/2026120717304992471.jpg",
+    "tipo": "noticia",
+    "pub": 1796661117,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Eutherpe reúne en León a tres jóvenes pianistas italianos con proyección internacional",
+    "link": "https://www.heraldodeleon.es/cultura/eutherpe-reune-leon-tres-jovenes-pianistas-italianos-proyeccion-internacional/20261207170620121643.html",
+    "desc": "Andrea Moscatelli, Gianluca Porielli y Gianluca Papale ofrecerán dos recitales los días 11 y 12 de diciembre, a partir de las 19.30 horas, con obras de Schumann, Chopin, Rachmaninov y Schubert",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/07/2026120717045199167.webp",
+    "tipo": "noticia",
+    "pub": 1796659580,
+    "fuente": "Heraldo de León"
+  },
+  {
     "titulo": "Del éxito de ‘Carolina Purpurina’ a París: Isabel Plantinet da el salto a la novela juvenil con solo 12 años",
     "link": "https://www.elespanol.com/castilla-y-leon/region/valladolid/20261207/exito-carolina-purpurina-paris-isabel-plantinet-da-salto-novela-juvenil-solo-anos/1003744486469_0.html",
     "desc": "La joven escritora vallisoletana pone en marcha una historia de amor, misterio y superación inspirada en vivencias familiares y con un vínculo inesperado con Valladolid. Más información: Alba…",
@@ -45,15 +252,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Mikel Iribas, el 'superviviente' en la secretaría técnica de la Cultural",
-    "link": "https://www.lanuevacronica.com/deportes/mikel-iribas-superviviente-en-secretaria-tecnica-cultural_207994_102.html",
-    "desc": "Tras la salida de Goiria y Markitz sólo sigue en el club el exjugador vasco, que fue director deportivo del Fuenlabrada y durante cinco temporadas fue compañero en Mirandés y Alcorcón de Antonio…",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/43/85/3/iribasjugador.jpeg",
-    "tipo": "noticia",
-    "pub": 1796647592,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "La indeleble huella de Luis Helguero en Santa Luisa",
     "link": "https://www.heraldodeleon.es/cultura/huella-luis-helguero-santa-luisa/20261207134620121596.html",
     "desc": "La Diputación rinde homenaje al acuarelista en un encuentro con su familia que ha&nbsp;regresado a la capital leonesa para agradecer personalmente los cuidados, la atención y el cariño que recibió…",
@@ -61,15 +259,6 @@
     "tipo": "noticia",
     "pub": 1796647580,
     "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "León exporta casi 21.600 toneladas de productos agroalimentarios a cerca de un centenar de países",
-    "link": "https://www.lanuevacronica.com/actualidad/leon-exporta-casi-21600-toneladas-productos-agroalimentarios-cerca-centenar-paises_207999_102.html",
-    "desc": "El volumen certificado hasta noviembre desciende respecto al año anterior por las restricciones comerciales derivadas de la peste porcina africana",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/43/83/1/whatsapp-image-2026-12-07-at-12-08-06.jpeg",
-    "tipo": "noticia",
-    "pub": 1796647552,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "León convoca un nuevo 'Lunes sin sol' en recuerdo de Irene",
@@ -81,15 +270,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Un viaje al pasado con la Feria de Antigüedades de Astorga",
-    "link": "https://www.lanuevacronica.com/actualidad/viaje-pasado-con-feria-antiguedades-astorga_207998_102.html",
-    "desc": "Discos de vinilo, juguetes, monedas, muebles y objetos de otras épocas protagonizan la séptima edición de la feria en el pabellón de Rectivía",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/43/76/7/la-feria-de-antigueedades-de-astorga-en-imagenes-5.jpeg",
-    "tipo": "noticia",
-    "pub": 1796646716,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "Gavilanes de Órbigo une convivencia y naturaleza en una jornada vecinal",
     "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/gavilanes-orbigo-une-convivencia-naturaleza-tradicion-jornada-vecinal/20261207133143121589.html",
     "desc": "La plantación de árboles, un cocido popular, talleres infantiles y la colocación del tradicional Ramo Leonés protagonizaron una celebración organizada por la Junta Vecinal para fomentar la…",
@@ -97,24 +277,6 @@
     "tipo": "noticia",
     "pub": 1796646703,
     "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Matachana procesiona este martes a su virgen de La Milagrosa en una tradicional cita recuperada tras el hallazgo de una carta",
-    "link": "https://www.lanuevacronica.com/el-bierzo/matachana-procesiona-este-martes-su-virgen-milagrosa-en-tradicional-cita-recuperada-hallazgo-carta_207996_102.html",
-    "desc": "Los vecinos elaborarán arcos de flores y se cantará el ramo a partir de la una de la tarde",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/43/43/0/matachana-milagrosa-4-1000x563.jpeg",
-    "tipo": "noticia",
-    "pub": 1796646652,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Arde una instalación avícola en La Milla del Río, en Carrizo de la Ribera",
-    "link": "https://www.lanuevacronica.com/actualidad/arde-instalacion-avicola-en-milla-rio-en-carrizo-ribera_207997_102.html",
-    "desc": "El fuego provocó cuantiosos daños materiales durante la mañana de este lunes, aunque los bomberos lograron salvar equipos eléctricos que daban servicio a otra nave",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/43/44/5/whatsapp-image-2026-12-07-at-13-22-21.jpeg",
-    "tipo": "noticia",
-    "pub": 1796646219,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "Un incendio calcina una explotación avícola en La Milla causando graves daños",
@@ -135,15 +297,6 @@
     "fuente": "El Bierzo Digital"
   },
   {
-    "titulo": "La nieve se resiste a llegar a las estaciones de esquí de León",
-    "link": "https://www.lanuevacronica.com/actualidad/nieve-se-resiste-llegar-estaciones-esqui-leon_207995_102.html",
-    "desc": "San Isidro y Leitariegos siguen cerradas por falta de nieve mientras los aficionados esperan las primeras nevadas que permitan estrenar la temporada",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/43/41/4/whatsapp-image-2026-12-07-at-12-43-00.jpeg",
-    "tipo": "noticia",
-    "pub": 1796645065,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "María Alonso Eiroa recibe el Premio de Poesía Joven Victoriano Crémer este jueves",
     "link": "https://www.heraldodeleon.es/cultura/maria-alonso-eiroa-recibe-premio-poesia-joven-victoriano-cremer-10-diciembre/20261207130409121584.html",
     "desc": "La entrega del galardón tendrá lugar el 10 de diciembre, a las 19:30 horas, en el Palacio del Conde Luna de León, donde se reconocerá la obra 'Sostener la pregunta', premiada con 3.000 euros y su…",
@@ -153,60 +306,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "La Oficina de Extranjería de León recibió 705 solicitudes de media al mes este año, el 80% favorables",
-    "link": "https://www.heraldodeleon.es/leon/oficina-extranjeria-leon-recibio-705-solicitudes-media-mes-ano-mas-80-fueron-favorables/20261207130055121583.html",
-    "desc": "La provincia de León cierra el año con 34.776 personas extranjeras, un 15 por ciento más que en 2025, que representan el 7,7% del total de habitantes de León",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/05/19/2025051914290311129.jpg",
-    "tipo": "noticia",
-    "pub": 1796644855,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "La exportación de productos cárnicos leoneses se contrae pero se triplica la de lácteos",
-    "link": "https://www.heraldodeleon.es/economia/exportacion-productos-carnicos-leoneses-contrae-triplica-lacteos/20261207125144121582.html",
-    "desc": "León certifica durante este año la exportación de 21.597 toneladas de productos agroalimentarios a mercados internacionales",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/07/2026120712500136755.jpg",
-    "tipo": "noticia",
-    "pub": 1796644304,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Matachana revive su tradición más arraigada con la procesión de la Virgen de La Milagrosa",
-    "link": "https://www.heraldodeleon.es/el-bierzo/matachana-revive-tradicion-mas-arraigada-procesion-virgen-milagrosa/20261207124757121580.html",
-    "desc": "La localidad de Castropodame recupera cada 8 de diciembre una celebración centenaria que volvió a las calles hace cinco años tras el hallazgo de una antigua carta",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/11/25/2025112510490488181.jpg",
-    "tipo": "noticia",
-    "pub": 1796644077,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "¿Cambiar de casa por Navidad?: Se duplican los intercambios vacacionales en León",
-    "link": "https://www.lanuevacronica.com/actualidad/cambiar-casa-por-navidad-se-duplican-intercambios-vacacionales-en-leon_207992_102.html",
-    "desc": "Para este puente festivo y la época navideña están previstas más de 200 pernoctaciones en la provincia bajo este modelo de alojamiento",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/43/38/4/intercambiocasas.jpeg",
-    "tipo": "noticia",
-    "pub": 1796643763,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Las lavanderas",
-    "link": "https://www.lanuevacronica.com/a-la-contra-2/lavanderas_207993_102.html",
-    "desc": "La última de La Nueva Crónica",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/43/39/9/lavanderas-san-martin.jpeg",
-    "tipo": "noticia",
-    "pub": 1796643101,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Una profesora de la ULE recibe un premio nacional por investigar cómo reducir el uso de antibióticos",
-    "link": "https://www.lanuevacronica.com/actualidad/profesora-ule-recibe-premio-nacional-por-investigar-como-reducir-uso-antibioticos_207991_102.html",
-    "desc": "Alba Marcos Delgado lidera el proyecto Raprim, que estudia la utilidad de las pruebas rápidas para evitar prescripciones innecesarias en Atención Primaria",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/43/36/6/whatsapp-image-2026-12-07-at-12-17-30.jpeg",
-    "tipo": "noticia",
-    "pub": 1796642339,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "Castilla y León concede 585 ayudas por más de 125.000 euros a residentes en el exterior: la mayoría en Cuba",
     "link": "https://www.elespanol.com/castilla-y-leon/region/20261207/castilla-leon-concede-ayudas-euros-residentes-exterior-mayoria-cuba/1003744486190_0.html",
     "desc": "La cuantía general es de 214,46 euros por beneficiario y el programa alcanza a 763 personas si se incluyen a sus descendientes. Más información: Concedidos más de 1 M€ en ayudas para que 300…",
@@ -214,24 +313,6 @@
     "tipo": "noticia",
     "pub": 1796641921,
     "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "El año que ETA reventó el día de la Constitución",
-    "link": "https://www.lanuevacronica.com/lnc-culturas/ano-eta-revento-dia-constitucion_207990_102.html",
-    "desc": "El 6 de diciembre de 2004, día de la Constitución, un artefacto de escasa protencia colocado por ETA en la céntrica cafetería Las Lleras 38 sembró la preocupación y la indignación entre los leoneses",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/43/31/5/imagen-01-lleras-vert.png",
-    "tipo": "noticia",
-    "pub": 1796641804,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "El vandalismo que no cesa: otros dos contenedores arden de madrugada en San Andrés",
-    "link": "https://www.heraldodeleon.es/alfoz/san-andres-rabanedo/nueva-quema-vandalica-contenedores-calle-luz-san-andres/20261207115905121571.html",
-    "desc": "Bomberos y Policía Local tuvieron que intervenir para extinguir las llamas de un contenedor de papel y otro de plásticos en la calle La Luz",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/07/2026120711551024441.jpg",
-    "tipo": "noticia",
-    "pub": 1796641145,
-    "fuente": "Heraldo de León"
   },
   {
     "titulo": "La Plataforma Social de Castilla y León denuncia que PP y Vox pretenden retrasar hasta 2028 la Ley de Residencias",
@@ -358,15 +439,6 @@
     "tipo": "noticia",
     "pub": 1796631947,
     "fuente": "Heraldo de León · León"
-  },
-  {
-    "titulo": "Bembibre reúne a 28 arqueros en el primer Trofeo de Santa Bárbara de tiro con arco",
-    "link": "https://www.elbierzodigital.com/bembibre-reune-a-28-arqueros-en-el-primer-trofeo-de-santa-barbara-de-tiro-con-arco/",
-    "desc": "El Club Arqueros Susarros de Bembibre celebró este domingo el I Trofeo de Santa Bárbara de tiro con arco, una competición que reunió a 28 participantes de diferentes clubes en el pabellón Patarita.…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/bembibre-reune-a-28-arqueros-en-el-primer-trofeo-de-santa-barbara-de-tiro-con-arco-el-bierzo-digital.jpeg",
-    "tipo": "noticia",
-    "pub": 1796631785,
-    "fuente": "El Bierzo Digital"
   },
   {
     "titulo": "El 'divorciado' regresa a la Catedral",
@@ -760,78 +832,6 @@
     "tipo": "noticia",
     "pub": 1796374288,
     "fuente": "eldiario.es · CyL"
-  },
-  {
-    "titulo": "Obra de ingeniería",
-    "link": "https://www.lanuevacronica.com/opinion/obra-ingenieria_207818_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1796356800,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Jesús Coca Aguilera",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/09/70/3/jesus-coca-03-08-23.jpeg"
-  },
-  {
-    "titulo": "Año Santo Compostelano",
-    "link": "https://www.lanuevacronica.com/opinion/ano-santo-compostelano_207817_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1796355000,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "José Álvarez Guerra",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/31/7/jose-alvarez-guerrab.jpeg"
-  },
-  {
-    "titulo": "Empleos con fecha de caducidad",
-    "link": "https://www.lanuevacronica.com/opinion/empleos-con-fecha-caducidad_207816_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1796354400,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Juan Pablo García Valadés",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/84/05/5/juan-pablo-garcia-valades-3.jpeg"
-  },
-  {
-    "titulo": "Cartas a mano",
-    "link": "https://www.lanuevacronica.com/opinion/cartas-mano_207815_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1796353800,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "José Antonio Turrado",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/06/54/5/foto-turrado-cronica-nueva.jpeg"
-  },
-  {
-    "titulo": "Mucho más allá de las etiquetas",
-    "link": "https://www.lanuevacronica.com/opinion/el-editorial/mucho-mas-alla-etiquetas_207820_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1796353200,
-    "fuente": "La Nueva Crónica · Opinión"
-  },
-  {
-    "titulo": "La viñeta de Cantón",
-    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_207821_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1796353200,
-    "fuente": "La Nueva Crónica · Opinión"
-  },
-  {
-    "titulo": "Un mercado sin prioridad nacional",
-    "link": "https://www.lanuevacronica.com/opinion/la-negrilla/mercado-sin-prioridad-nacional_207819_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1796353200,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "La Negrilla"
   },
   {
     "titulo": "Muere un hombre después de ser atropellado por un camión en la localidad burgalesa de Barbadillo del Mercado",
