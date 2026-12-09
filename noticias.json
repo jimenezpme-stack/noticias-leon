@@ -1,5 +1,185 @@
 [
   {
+    "titulo": "Diez pases y nueve protagonistas para un gol",
+    "link": "https://www.lanuevacronica.com/deportes/diez-pases-nueve-protagonistas-gol_208048_102.html",
+    "desc": "El segundo tanto de la Cultural frente al Racing fue el que llegó tras una jugada más larga de la temporada, naciendo desde el mano a mano que detiene Parera y tocándola todos los jugadores salvo…",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/40/85/4/cultural-racing-de-ferrol-20.jpeg",
+    "tipo": "noticia",
+    "pub": 1796770386,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "El BF León tira de carácter para asaltar Castellón y firmar un triunfo de oro",
+    "link": "https://www.heraldodeleon.es/deportes/baloncesto/bf-leon-tira-caracter-asaltar-castellon-firmar-triunfo-oro/20261208210653121753.html",
+    "desc": "Las leonesas no consiguieron marcar su ritmo de juego ante el NBF Castelló | Mar Ferreras se echó el equipo a la espalda y Fatou se creció en los minutos finales&nbsp;",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/08/2026120821062130973.jpg",
+    "tipo": "noticia",
+    "pub": 1796760413,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Crémenes y Riaño alzan la voz contra los proyectos que amenazan la montaña leonesa",
+    "link": "https://www.lanuevacronica.com/actualidad/cremenes-riano-alzan-voz-contra-proyectos-amenazan-montana-leonesa_208051_102.html",
+    "desc": "La Fundación para la Defensa del Territorio y EslaVida celebraron este lunes dos encuentros informativos para alertar sobre el impacto de las iniciativas mineras, energéticas y turísticas previstas…",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/45/47/9/whatsapp-image-2026-12-08-at-20-47-55.jpeg",
+    "tipo": "noticia",
+    "pub": 1796759324,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Un pino de Castilla y León se convierte en mástil para recordar la primera vuelta al mundo",
+    "link": "https://www.lanuevacronica.com/actualidad/pino-castilla-leon-se-convierte-en-mastil-recordar-primera-vuelta-mundo_208049_102.html",
+    "desc": "El árbol, procedente de los montes burgaleses de Quintanar de la Sierra, ha llegado a Sanlúcar tras un recorrido que recupera las antiguas rutas de transporte de madera hacia el mar",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/45/44/3/whatsapp-image-2026-12-08-at-20-28-55.jpeg",
+    "tipo": "noticia",
+    "pub": 1796758275,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Fallece un montañero de 79 años tras despeñarse en las Ubiñas",
+    "link": "https://www.lanuevacronica.com/actualidad/fallece-montanero-79-anos-despenarse-en-ubinas_208047_102.html",
+    "desc": "El Greim de Sabero recuperó el cuerpo después de que otros montañeros alertaran del accidente al 112",
+    "img": "https://www.lanuevacronica.com/uploads/s1/10/98/80/babia-17-7-20.jpeg",
+    "tipo": "noticia",
+    "pub": 1796757467,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "El Melsungen 'tienta' a Wasiak",
+    "link": "https://www.lanuevacronica.com/deportes/melsungen-tienta-wasiak_208030_102.html",
+    "desc": "El equipo alemán, séptimo en la Bundesliga y que juega 'Champions', se interesa de cara al mercado invernal por el lateral polaco del Ademar, con contrato hasta 2028 y que ha explotado esta temporada",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/26/12/6/ademar-granollers-10.jpeg",
+    "tipo": "noticia",
+    "pub": 1796754351,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Hugo García, de secundario a imprescindible",
+    "link": "https://www.lanuevacronica.com/deportes/hugo-garcia-olvidado-imprescindible_208042_102.html",
+    "desc": "El extremo de la Cultural, que sólo jugó 85 minutos en los siete primeros partidos de liga, ha sido titular en siete de los ocho últimos y se ha convertido en el atacante más desequilibrante de los…",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/40/81/8/cultural-racing-de-ferrol-18.jpeg",
+    "tipo": "noticia",
+    "pub": 1796754318,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La matanza del cerdo pierde peso en los pueblos de León",
+    "link": "https://www.lanuevacronica.com/actualidad/matanza-cerdo-pierde-peso-en-pueblos-leon_208038_102.html",
+    "desc": "La Junta refuerza la vigilancia sanitaria de los sacrificios domiciliarios con 28 veterinarios autorizados para analizar la carne y prevenir enfermedades como la triquinosis",
+    "img": "https://www.lanuevacronica.com/uploads/s1/76/31/3/puebla-lillo-matanza-15-11-18.jpeg",
+    "tipo": "noticia",
+    "pub": 1796754303,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La Bañeza celebra la exaltación del cerdo con el tradicional reparto de chichas",
+    "link": "https://www.lanuevacronica.com/actualidad/baneza-celebra-exaltacion-cerdo-con-tradicional-reparto-chichas_208044_102.html",
+    "desc": "La Cofradía de San Antonio Abad reunió a vecinos en una jornada de convivencia amenizada por la música de Bañezaina",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/45/37/3/exaltacio-n-del-cerdo.jpeg",
+    "tipo": "noticia",
+    "pub": 1796754279,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "El Reino siempre canta gol",
+    "link": "https://www.lanuevacronica.com/deportes/reino-siempre-canta-gol_208039_102.html",
+    "desc": "La Cultural alcanza los 26 partidos seguidos marcando en casa en Primera RFEF, a uno del récord de la categoría, y ya es el máximo goleador como local del Grupo y el cuarto con más puntos",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/40/74/6/cultural-racing-de-ferrol-14.jpeg",
+    "tipo": "noticia",
+    "pub": 1796753736,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Villaquilambre se ilumina por Navidad",
+    "link": "https://www.lanuevacronica.com/actualidad/villaquilambre-se-ilumina-por-navidad_208041_102.html",
+    "desc": "El municipio leonés arranca las fiestas navideñas con el tradicional encendido de luces y abre un mes con más de medio centenar de actividades",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/45/35/5/el-encendido-de-la-navidad-en-villaquilambre-en-imagenes-3.jpeg",
+    "tipo": "noticia",
+    "pub": 1796753667,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La lucha contra los fosfatos y los proyectos 'tóxicos' llega a Riaño y Crémenes",
+    "link": "https://www.heraldodeleon.es/comarcas/plataforma-defensa-territorio-esla-vida-llevan-lucha-fosfatos-cremenes-riano/20261208190415121751.html",
+    "desc": "La Fundación para la Defensa del Territorio y la Asociación EslaVida informaron este lunes a vecinos de las localidades leonesas sobre el avance de estos proyectos y realizaron protestas",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/08/2026120818571457772.jpg",
+    "tipo": "noticia",
+    "pub": 1796753055,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Cuatro heridos, entre ellos dos niñas, al volcar una autocaravana en Zamora",
+    "link": "https://www.20minutos.es/castilla-y-leon/zamora/cuatro-heridos-entre-ellos-dos-ninas-volcar-una-autocaravana-zamora_7070879_0.html",
+    "desc": "La Guardia Civil apunta al reventón de una rueda como probable causa.",
+    "img": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/10/08/6ac762a84da9a2-47852186.jpeg",
+    "tipo": "noticia",
+    "pub": 1796752409,
+    "fuente": "20minutos CyL"
+  },
+  {
+    "titulo": "Cultural - Valladolid: 'La Cultural quiere repetir la historia'",
+    "link": "https://www.lanuevacronica.com/deportes/cultural-valladolid-cultural-quiere-repetir-historia_208034_102.html",
+    "desc": "El conjunto culturalista busca dar la sorpresa este miércoles ante un Valladolid que el año pasado ya cayó en León siendo líder y que llega con el leonés Jaime Llamas como MVP y lanzado tras 6…",
+    "img": "https://www.lanuevacronica.com/uploads/s1/35/05/55/6/mejiacultural.jpeg",
+    "tipo": "noticia",
+    "pub": 1796752310,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Matachana revive su tradicional procesión de La Milagrosa, recuperada tras hallar una antigua carta",
+    "link": "https://www.elbierzodigital.com/matachana-revive-su-tradicional-procesion-de-la-milagrosa-recuperada-tras-hallar-una-antigua-carta/",
+    "desc": "La localidad de Matachana , perteneciente al municipio de Castropodame, volvió a vestirse de fiesta este martes, 8 de diciembre , para celebrar la tradicional procesión de La Milagrosa , una cita…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-08-183102-el-bierzo-digital.jpg",
+    "tipo": "noticia",
+    "pub": 1796751661,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "Olegario Ramón recibe insultos y un «ya te veo mañana hgp» en vísperas del juicio por su agresión",
+    "link": "https://www.lanuevacronica.com/el-bierzo/olegario-ramon-recibe-insultos-ya-te-veo-manana-hgp-en-visperas-juicio-por-su-agresion_208040_102.html",
+    "desc": "El presidente del Consejo Comarcal ha remitido a su abogado los comentarios publicados en Facebook por un perfil que también le advierte de que no quiere verle por Ponferrada",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/45/21/7/olegraio-2.jpeg",
+    "tipo": "noticia",
+    "pub": 1796751332,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La Milagrosa vuelve a Matachana",
+    "link": "https://www.heraldodeleon.es/el-bierzo/milagrosa-vuelve-matachana/20261208182856121743.html",
+    "desc": "La localidad berciana procesionó este martes&nbsp;a su virgen de La Milagrosa en una tradicional cita recuperada por los vecinos tras el hallazgo de una carta en la que se describía el cortejo, las…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/08/2026120818175759533.jpg",
+    "tipo": "noticia",
+    "pub": 1796750936,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "El Bembibre Cycling Team ficha a Santiago Basso y proyecta a Gonçalo Amaral hacia el profesionalismo",
+    "link": "https://www.elbierzodigital.com/el-bembibre-cycling-team-ficha-a-santiago-basso-y-proyecta-a-goncalo-amaral-hacia-el-profesionalismo/",
+    "desc": "El T echnosylva Rower Bembibre Cycling Team continúa dando forma a su proyecto deportivo para la temporada 2027 con movimientos en su plantilla que reflejan sus dos grandes apuestas: incorporar…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/el-bembibre-cycling-team-ficha-al-italiano-santiago-basso-y-proyecta-a-goncalo-amaral-hacia-el-profesionalismo-el-bierzo-digital.jpg",
+    "tipo": "noticia",
+    "pub": 1796750568,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "Cacabelos celebra su mercado campesino con productos locales y actividades",
+    "link": "https://www.elbierzodigital.com/cacabelos-celebra-su-mercado-campesino-con-productos-locales-y-actividades/",
+    "desc": "La Plaza Mayor de Cacabelos acogerá el próximo domingo, 13 de diciembre, una nueva edición del Mercado Campesino, una iniciativa organizada por La Olla del Bierzo y la Asociación de Agricultura…",
+    "img": null,
+    "tipo": "noticia",
+    "pub": 1796748708,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "Fustecma NBF Castelló - Mipelletymas BFL | 59-62 | Victoria, muy trabajada, de un BFL tocado por las lesiones",
+    "link": "https://www.heraldodeleon.es/deportes/baloncesto/fustecma-nbf-castello/20261208174958121673.html",
+    "desc": "Mipelletymas Baloncesto Femenino León visita la cancha de un rival directo, el NBF Castelló. Un partido improtante para distanciarse de los puestos en los que precisamente se ecnuentran las de…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/05/30/2026053023165357365.jpg",
+    "tipo": "noticia",
+    "pub": 1796748598,
+    "fuente": "Heraldo de León"
+  },
+  {
     "titulo": "El Bierzo se viste de Navidad entre nieblas y espera unos días de frío y estabilidad",
     "link": "https://www.elbierzodigital.com/el-bierzo-se-viste-de-navidad-entre-nieblas-y-espera-unos-dias-de-frio-y-estabilidad/",
     "desc": "El Bierzo parece estos primeros días de diciembre sacado de un cuento de Navidad, con sus calles iluminadas y las luces difuminadas por la niebla, en una estampa que por momentos recuerda a las…",
@@ -52,15 +232,6 @@
     "tipo": "noticia",
     "pub": 1796734980,
     "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "La agresión a Olegario Ramón vuelve a juicio para determinar si hubo atentado contra la autoridad",
-    "link": "https://www.lanuevacronica.com/el-bierzo/agresion-olegario-ramon-vuelve-juicio-determinar-si-hubo-atentado-contra-autoridad_207895_102.html",
-    "desc": "La Audiencia Provincial repite la vista por el ataque sufrido en 2024, después de que el TSJ anulara parcialmente la primera sentencia por no valorar suficientemente si los agresores conocían la…",
-    "img": "https://www.lanuevacronica.com/uploads/s1/34/01/70/3/olegario-patada-18-800x1032.jpeg",
-    "tipo": "noticia",
-    "pub": 1796734901,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "Sara García, una astronauta en el Museo del Prado",
@@ -135,42 +306,6 @@
     "fuente": "El Bierzo Digital"
   },
   {
-    "titulo": "La astronauta leonesa Sara García Alonso lleva la exploración espacial al Museo del Prado",
-    "link": "https://www.lanuevacronica.com/actualidad/astronauta-leonesa-sara-garcia-alonso-lleva-exploracion-espacial-museo-prado_208032_102.html",
-    "desc": "La investigadora, primera mujer española seleccionada para la reserva de astronautas de la ESA, participa en un vídeo en el que relaciona una histórica pintura de Antonio Carnicero con los retos de…",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/44/99/5/sara-alonso.jpeg",
-    "tipo": "noticia",
-    "pub": 1796732273,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Un aguinaldo con 370 años de historia",
-    "link": "https://www.lanuevacronica.com/actualidad/aguinaldo-con-370-anos-historia_208033_102.html",
-    "desc": "La corporación municipal renueva su compromiso con las monjas concepcionistas y entrega el tradicional donativo en el marco de la festividad de la Inmaculada",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/45/00/7/leon-renueva-su-tradicion-por-el-dia-de-la-inmaculada-9.jpeg",
-    "tipo": "noticia",
-    "pub": 1796732078,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "El Melsungen 'tienta' a Wasiak",
-    "link": "https://www.lanuevacronica.com/deportes/melsungen-tienta-wasiak_208030_102.html",
-    "desc": "El equipo alemán, séptimo en la Bundesliga y que juega 'Champions', se interesa de cara al mercado invernal por el lateral polaco del Ademar, con contrato hasta 2028 y que ha explotado esta temporada",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/26/12/6/ademar-granollers-10.jpeg",
-    "tipo": "noticia",
-    "pub": 1796731964,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Un subinspector de la Policía Local de La Bañeza recibe la Medalla de Plata al Mérito",
-    "link": "https://www.lanuevacronica.com/actualidad/subinspector-policia-local-baneza-recibe-medalla-plata-merito_208031_102.html",
-    "desc": "Salvador Rivera Soto fue distinguido en un acto celebrado en Valladolid por su trayectoria profesional, dedicación y compromiso con el servicio público",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/44/97/5/medalla-polici-a-local.jpeg",
-    "tipo": "noticia",
-    "pub": 1796731590,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "Salamanca recuerda a Carmen Martín Gaite en el 101 aniversario de su nacimiento con teatro y música",
     "link": "https://www.elespanol.com/castilla-y-leon/region/salamanca/20261208/salamanca-recuerda-carmen-martin-gaite-aniversario-nacimiento-teatro-musica/1003744486903_0.html",
     "desc": "El Ayuntamiento además deposita flores en la escultura de la escritora en la Plaza de los Bandos este 8 de diciembre. Más noticias : Los nuevos puntos limpios móviles conquistan Salamanca: casi…",
@@ -178,114 +313,6 @@
     "tipo": "noticia",
     "pub": 1796731072,
     "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "370 años con las Concepcionistas",
-    "link": "https://www.heraldodeleon.es/leon/leon-cumple-concepcionistas/20261208125422121692.html",
-    "desc": "La ciudad mantiene viva su tradición de la Inmaculada Concepción con la visita al convento de las Madres Concepcionistas para realizar un donativo&nbsp;en una cita que se repite de forma…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/08/2026120812320359639.jpg",
-    "tipo": "noticia",
-    "pub": 1796730862,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Sahagún convierte sus barrios en un recorrido lleno de magia con su nueva 'Ruta Navideña'",
-    "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/sahagun-convierte-barrios-recorrido-lleno-magia-nueva-ruta-navidena/20261208125145121691.html",
-    "desc": "La iniciativa \"Ruta Navideña de los Barrios\", impulsada gracias a la participación vecinal, reúne siete espacios decorados por distintos puntos del municipio e invita a vecinos y visitantes a…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/08/2026120812505934900.jpg",
-    "tipo": "noticia",
-    "pub": 1796730705,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Percan, el jugador más decisivo de Segunda",
-    "link": "https://www.lanuevacronica.com/deportes/percan-jugador-mas-decisivo-segunda_208029_102.html",
-    "desc": "El delantero leonés del Córdoba lidera la categoría en la suma de goles y asistencias / Ya igualó su mejor cifra de tantos, de hace cuatro años con la Cultural, y está a sólo uno del 'pichichi'",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/44/87/5/percancordobaceuta.jpeg",
-    "tipo": "noticia",
-    "pub": 1796730263,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Más de 1.800 vacantes de empleo para la campaña de Navidad en León",
-    "link": "https://www.lanuevacronica.com/actualidad/mas-1800-vacantes-empleo-campana-navidad-en-leon_208028_102.html",
-    "desc": "Este volumen únicamente sería más elevado a nivel autonómico en Valladolid",
-    "img": "https://www.lanuevacronica.com/uploads/s1/14/45/32/compras-11-10-22.jpeg",
-    "tipo": "noticia",
-    "pub": 1796729452,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Javier Gonzalo presenta en León su novela histórica 'La última espina'",
-    "link": "https://www.heraldodeleon.es/cultura/javier-gonzalo-presenta-leon-novela-historica-ultima-espina/20261208123020121681.html",
-    "desc": "El acto tendrá lugar el 17 de diciembre, a las 19:00 horas, en el Salón de Alfonso V del Ayuntamiento de León",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/08/2026120812294760348.jpg",
-    "tipo": "noticia",
-    "pub": 1796729420,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Isadora Duncan acerca nuevas oportunidades de emprendimiento en León",
-    "link": "https://www.heraldodeleon.es/leon/isadora-duncan-organiza-taller-impulsar-autoempleo-relevo-generacional/20261208120616121679.html",
-    "desc": "La sesión online, que se celebrará el próximo 14 de diciembre con la colaboración de TRADECYL, dará a conocer nuevas oportunidades profesionales a través del emprendimiento y la continuidad de…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/08/2026120812011641276.jpg",
-    "tipo": "noticia",
-    "pub": 1796727976,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "28 veterinarios vigilarán las tradicionales matanzas domiciliarias leonesas",
-    "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/junta-vigilara-tradicionales-matanzas-domiciliarias-provincia-28-veterinarios/20261208120521121678.html",
-    "desc": "En la pasada campaña se reconocieron 1.199 cerdos sacrificados en domicilios particulares en toda la provincia, un 15,32 % menos que en la anterior",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/01/27/2026012710321546537.jpg",
-    "tipo": "noticia",
-    "pub": 1796727921,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "¿Cuánto tiempo tienen que ahorrar los leoneses para dar la entrada de un piso?",
-    "link": "https://www.lanuevacronica.com/actualidad/cuanto-tiempo-tienen-ahorrar-leoneses-dar-entrada-piso_208027_102.html",
-    "desc": "Un estudio apunta a que la provincia se encuentra entre las diez con un montante más bajo de todo el país",
-    "img": "https://www.lanuevacronica.com/uploads/s1/35/71/29/2/leon-vivienda-fondos-buitre.jpeg",
-    "tipo": "noticia",
-    "pub": 1796727476,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Prieto Picado, la música leonesa de los nómadas",
-    "link": "https://www.lanuevacronica.com/lnc-culturas/prieto-picado-musica-leonesa-nomadas_208026_102.html",
-    "desc": "El emergente grupo leonés de dificil encasillamiento en un género al uso, vive un momento dulce con novedades a la vista, un tercer single el viernes, el disco 'La arrancadera' antes de Navidad y el…",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/44/71/9/prieto-picudo.jpeg",
-    "tipo": "noticia",
-    "pub": 1796727280,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "La Fundación Jesús Pereda de CCOO presenta el libro '1976. Las huelgas de la Transición'",
-    "link": "https://www.heraldodeleon.es/leon/fundacion-jesus-pereda-ccoo-presenta-libro-1976-huelgas-transicion/20261208115108121676.html",
-    "desc": "La presentación tendrá lugar este jueves, 10 de diciembre, a las 18.30 horas, en la librería Sputnik de León, con la participación del coeditor de la obra, José Babiano, y las historiadoras Ana…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/08/2026120811461427596.jpg",
-    "tipo": "noticia",
-    "pub": 1796727068,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "El TSJ ordena a la Audiencia de León repetir el juicio por la agresión a Olegario Ramón",
-    "link": "https://www.heraldodeleon.es/el-bierzo/tsj-ordena-audiencia-leon-repetir-juicio-agresion-olegario-ramon/20261208114547121674.html",
-    "desc": "El tribunal considera que no se ha justificado correctamente la absolución del acusado de un presunto delito de atentado contra la autoridad y este miércoles volverá a la sala provincial&nbsp;|…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/04/07/2025040713231678959.jpg",
-    "tipo": "noticia",
-    "pub": 1796726747,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "La Audiencia Provincial vuelve a juzgar la agresión a Olegario Ramón",
-    "link": "https://www.elbierzodigital.com/la-audiencia-provincial-vuelve-a-juzgar-la-agresion-a-olegario-ramon/",
-    "desc": "La Audiencia Provincial de León celebrará este miércoles, 9 de diciembre , a partir de las 12:00 horas , un nuevo juicio por la agresión que sufrió el presidente del Consejo Comarcal del Bierzo y…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2025/12/la-audiencia-provincial-juzga-el-dia-9-al-hombre-que-agredio-a-olegario-ramon-el-bierzo-digital.jpg",
-    "tipo": "noticia",
-    "pub": 1796726643,
-    "fuente": "El Bierzo Digital"
   },
   {
     "titulo": "Una silla todoterreno de una rueda acerca la Sierra de Guadarrama a personas con movilidad reducida",
@@ -297,15 +324,6 @@
     "fuente": "El Español · CyL"
   },
   {
-    "titulo": "El Bierzo Digital organiza un foro-coloquio sobre el Museo Sacro de la Encina",
-    "link": "https://www.elbierzodigital.com/el-bierzo-digital-organiza-un-foro-coloquio-sobre-el-museo-sacro-de-la-encina/",
-    "desc": "El patrimonio artístico y religioso que durante siglos ha custodiado la Basílica de Nuestra Señora de la Encina será el protagonista del foro-coloquio que El Bierzo Digital organiza este miércoles,…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/07/la-encina-abre-las-puertas-a-su-museo-y-mirador-el-bierzo-digital-16.jpeg",
-    "tipo": "noticia",
-    "pub": 1796725766,
-    "fuente": "El Bierzo Digital"
-  },
-  {
     "titulo": "Julie Crabot, investigadora de la ULE, y el estudio que revela que la salinización afecta a la mitad de los ríos europeos",
     "link": "https://www.elespanol.com/castilla-y-leon/region/leon/20261208/julie-crabot-investigadora-ule-estudio-revela-salinizacion-afecta-mitad-rios-europeos/1003744486834_0.html",
     "desc": "El estudio en el que participa la Universidad de León advierte de que 28 estados tienen cauces que duplican su salinidad natural y pide regular este problema a escala de la UE. Más noticias : Un…",
@@ -315,13 +333,13 @@
     "fuente": "El Español · CyL"
   },
   {
-    "titulo": "La torre de la Encina, un faro de Navidad para descubrir Ponferrada desde las alturas",
-    "link": "https://www.elbierzodigital.com/la-torre-de-la-encina-un-faro-de-navidad-para-descubrir-ponferrada-desde-las-alturas/",
-    "desc": "La torre de la Basílica de la Encina se ha convertido en uno de los grandes atractivos de la iluminación navideña de Ponferrada. Su silueta, iluminada como un auténtico faro de Navidad , destaca en…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2024/11/-el-bierzo-digital-352.jpeg",
+    "titulo": "\"Llevo seis años trabajando con niños con autismo y me apasiona\"",
+    "link": "https://www.heraldodeleon.es/leon/llevo-seis-anos-trabajando-ninos-autismo-apasiona-todo/20261208111536121666.html",
+    "desc": "Natalia Hernández Barreiro, criada en el barrio leonés de Pinilla, se marchó a Madrid en 2017 para conseguir una plaza como maestra y allí ha desarrollado una trayectoria especializada en la…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/08/2026120810343130845.jpg",
     "tipo": "noticia",
-    "pub": 1796723462,
-    "fuente": "El Bierzo Digital"
+    "pub": 1796724936,
+    "fuente": "Heraldo de León · León"
   },
   {
     "titulo": "Un hombre muerto y una mujer herida en el incendio de una vivienda en León capital",
@@ -351,21 +369,21 @@
     "fuente": "Heraldo de León · León"
   },
   {
+    "titulo": "Candeleda convierte su Feria del queso de cabra y del pimentón en imán turístico nacional con 26.000 visitantes",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/avila/20261208/candeleda-convierte-feria-queso-cabra-pimenton-iman-turistico-nacional-visitantes/1003744486788_0.html",
+    "desc": "Los alojamientos rurales del municipio abulense alcanzan el 99 % de ocupación durante el puente de la Constitución. Más noticias: Plácida, la bisabuela de Candeleda que cumple 100 años: volvió de…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11419725.jpg?p=c:1617:909:nowe:0:454/w:1706/h:960&h=dBZKi8-8",
+    "tipo": "noticia",
+    "pub": 1796720821,
+    "fuente": "El Español · CyL"
+  },
+  {
     "titulo": "Laila Pakalnina triunfa con el Águila de Oro: “Me gustan los pájaros y nunca había tenido uno entre mis premios”",
     "link": "https://www.elespanol.com/castilla-y-leon/region/palencia/20261208/laila-pakalnina-triunfa-aguila-oro-gustan-pajaros-nunca-premios/1003744486298_0.html",
     "desc": "La cineasta letona recibió el galardón en el Cine Amor de Aguilar de Campoo, donde comenzó una retrospectiva que reúne doce de sus cortometrajes. Más información : El Aguilar Film Festival premia la…",
     "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11419705.jpg?p=w:1706/h:960&h=DrVyXjmr",
     "tipo": "noticia",
     "pub": 1796718599,
-    "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "Muere un hombre en el incendio de una vivienda en León: hay una mujer herida y trasladada al hospital",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/leon/20261208/muere-hombre-incendio-vivienda-leon-mujer-herida-trasladada-hospital/1003744486749_0.html",
-    "desc": "El suceso tuvo lugar sobre las 20 horas de este lunes en la calle Martín Sarmiento. Más noticias : Un incendio calcina las cubiertas de cuatro viviendas en Arenas de San Pedro",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11419696.jpg?p=w:1706/h:960&h=gyQb328Q",
-    "tipo": "noticia",
-    "pub": 1796717859,
     "fuente": "El Español · CyL"
   },
   {
@@ -440,8 +458,8 @@
     "fuente": "La Nueva Crónica · Opinión"
   },
   {
-    "titulo": "León se sigue abriendo a nuevas formas de viajar",
-    "link": "https://www.lanuevacronica.com/opinion/el-editorial/leon-se-sigue-abriendo-nuevas-formas-viajar_208016_102.html",
+    "titulo": "La viñeta de Cantón",
+    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_208017_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
@@ -449,8 +467,8 @@
     "fuente": "La Nueva Crónica · Opinión"
   },
   {
-    "titulo": "La viñeta de Cantón",
-    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_208017_102.html",
+    "titulo": "León se sigue abriendo a nuevas formas de viajar",
+    "link": "https://www.lanuevacronica.com/opinion/el-editorial/leon-se-sigue-abriendo-nuevas-formas-viajar_208016_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
@@ -491,15 +509,6 @@
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/02/24/2026022409394376730.jpg",
     "tipo": "noticia",
     "pub": 1796632440,
-    "fuente": "Heraldo de León · León"
-  },
-  {
-    "titulo": "Susto en la Plaza Mayor por el desprendimiento de cascotes de una balconada",
-    "link": "https://www.heraldodeleon.es/leon/susto-plaza-mayor-desprendimiento-cascotes-balcon/20261207092547121537.html",
-    "desc": "Los Bomberos de León tuvieron que intervenir para asegurar la zona tras el pequeño derrumbe que obligó a evacuar puntualmente a los inquilinos del inmueble",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/07/2026120709253582598.jpg",
-    "tipo": "noticia",
-    "pub": 1796631947,
     "fuente": "Heraldo de León · León"
   },
   {
@@ -893,15 +902,6 @@
     "img": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/03/6b11529b15a2e7-73566524.jpeg",
     "tipo": "noticia",
     "pub": 1796299902,
-    "fuente": "20minutos CyL"
-  },
-  {
-    "titulo": "El mercadillo navideño de Salamanca, entre los mejores de Europa por el portal 'Best European Destinations'",
-    "link": "https://www.20minutos.es/castilla-y-leon/salamanca/mercadillo-navideno-salamanca-entre-los-mejores-europa-por-portal-best-european-destinations_7069210_0.html",
-    "desc": "Europa alberga más de 11.800 mercados navideños y casi dos millones de personas han votado por su favorito. El de Salamanca ocupa el sexto lugar.",
-    "img": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/03/6b114d71011304-75612215.png",
-    "tipo": "noticia",
-    "pub": 1796298973,
     "fuente": "20minutos CyL"
   },
   {
