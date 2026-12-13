@@ -1,21 +1,263 @@
 [
   {
+    "titulo": "El refugio de Rosendo Mercado: un pueblo de 140 vecinos en un geoparque de la Unesco y con iglesia románica del s. XVII",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/burgos/20261213/refugio-rosendo-mercado-pueblo-vecinos-geoparque-unesco-iglesia-romanica-xvii-trt/1003744489781_0.html",
+    "desc": "Tras su despedida de la música, el cantante combina su vida en Madrid con temporadas de desconexión en esta pequeña localidad burgalesa. Más información: El refugio de Raúl Gómez (43): un pueblo de…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/8740128.jpg?p=w:1706/h:960&h=f-ggxE2L",
+    "tipo": "noticia",
+    "pub": 1797141600,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "El pueblo que tendrá un enorme camping de montaña para 3.000 personas y 25 bungalows: hay un puente romano",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/palencia/20261213/pueblo-enorme-camping-montana-personas-bungalows-puente-romano/1003744489472_0.html",
+    "desc": "La inversión prevista supera los 3,2 millones de euros. Más información: El pueblo de Palencia que abrirá un camping ecológico en la montaña: contará con parking y espacio para bungalows",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11065743.jpg?p=w:1706/h:960&h=Amq5fvLO",
+    "tipo": "noticia",
+    "pub": 1797141600,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "El espejo nacional",
+    "link": "https://www.lanuevacronica.com/opinion/espejo-nacional_208291_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797134400,
+    "fuente": "La Nueva Crónica",
+    "autor": "David Rubio",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/34/51/71/5/david-rubio.png"
+  },
+  {
+    "titulo": "Se necesita Virgen a tiempo completo (según convenio)",
+    "link": "https://www.lanuevacronica.com/opinion/se-necesita-virgen-tiempo-completo-segun-convenio_208295_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797134100,
+    "fuente": "La Nueva Crónica",
+    "autor": "Fulgencio Fernández",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/44/fulgencio-web-1.jpeg"
+  },
+  {
+    "titulo": "El Flechazo",
+    "link": "https://www.lanuevacronica.com/opinion/flechazo_208301_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797133500,
+    "fuente": "La Nueva Crónica",
+    "autor": "Darío Prieto",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/11/22/35/dario-prieto.jpeg"
+  },
+  {
+    "titulo": "El amigo invisible",
+    "link": "https://www.lanuevacronica.com/opinion/amigo-invisible_208299_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797133500,
+    "fuente": "La Nueva Crónica",
+    "autor": "Laly del Blanco Tejerina",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/84/41/3/imagen-159544846.jpeg"
+  },
+  {
+    "titulo": "Ese tránsfuga",
+    "link": "https://www.lanuevacronica.com/opinion/ese-transfuga_208297_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797133500,
+    "fuente": "La Nueva Crónica",
+    "autor": "Javier Cuesta",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/27/34/92/4/imagen-javier-cuesta.jpeg"
+  },
+  {
+    "titulo": "Pueblos amenazados",
+    "link": "https://www.lanuevacronica.com/opinion/pueblos-amenazados_208298_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797133200,
+    "fuente": "La Nueva Crónica",
+    "autor": "Ignacio Sanz"
+  },
+  {
+    "titulo": "Con las luces cortas",
+    "link": "https://www.lanuevacronica.com/opinion/con-luces-cortas_208296_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797133200,
+    "fuente": "La Nueva Crónica",
+    "autor": "Julio Cayón",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/80/1/julio-cayon-webb.jpeg"
+  },
+  {
+    "titulo": "TAC",
+    "link": "https://www.lanuevacronica.com/opinion/tac_208281_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797133200,
+    "fuente": "La Nueva Crónica",
+    "autor": "Luis Grau Lobo",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/7/web-luis-gray.jpeg"
+  },
+  {
+    "titulo": "La Cuenca Carbonífera del Bierzo",
+    "link": "https://www.lanuevacronica.com/el-bierzo/cuenca-carbonifera-bierzo_207757_102.html",
+    "desc": "",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/34/16/5/bierzo-uno.jpeg",
+    "tipo": "noticia",
+    "pub": 1797132300,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "'Elsinore' / 'The Man I Love'",
+    "link": "https://www.lanuevacronica.com/opinion/elsinore-the-man-love_208280_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797132000,
+    "fuente": "La Nueva Crónica",
+    "autor": "Jorge Valle Álvarez",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/32/73/49/2/jorge-valle.jpeg"
+  },
+  {
+    "titulo": "El Ayuntamiento de Sabero cumple sus primeros cien años",
+    "link": "https://www.lanuevacronica.com/actualidad/ayuntamiento-sabero-cumple-sus-primeros-cien-anos_208290_102.html",
+    "desc": "Tribuna de opinión de Juan Carlos Álvarez, alcade de Sabero desde junio del año 2023",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/50/85/1/fotografia-de-la-primera-corporacion-del-ayuntamiento-de-sabero-tomada-el-10-de-enero-de-1927.jpeg",
+    "tipo": "noticia",
+    "pub": 1797130800,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Nicanor Sen: \"Hemos perdido la calle y tenemos que volver a los orígenes del PSOE\"",
+    "link": "https://www.lanuevacronica.com/actualidad/nicanor-sen-hemos-perdido-calle-tenemos-volver-origenes-psoe_208283_102.html",
+    "desc": "Entrevista al delegado del Gobierno en Castilla y León",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/50/15/2/nicanor-sen-delegado-del-gobierno-en-castilla-y-leon.jpeg",
+    "tipo": "noticia",
+    "pub": 1797130800,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La Casa del Belén, la mayor colección privada 'escondida' en La Vaduerna",
+    "link": "https://www.lanuevacronica.com/lnc-culturas/casa-belen-mayor-coleccion-privada-escondida-en-vaduerna_208285_102.html",
+    "desc": "Robledo de la Valduerna alberga una desconocida joya del belenismo, la mayor colección privada del país que han convertido en museo 'abierto todo el año' y gratuito sus creadores, Lurdes Seco Martín…",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/50/57/0/frame-13belen.jpeg",
+    "tipo": "noticia",
+    "pub": 1797130800,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Las cucerías de Cantón",
+    "link": "https://www.lanuevacronica.com/actualidad/cucerias-canton_208237_102.html",
+    "desc": "El humorista gráfico Rubén Cantón responde a la pregunta de este sábado sobre una curiosidad de la provincia de León",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/49/05/2/13-12-2026-las-cucerias-de-canton.jpeg",
+    "tipo": "noticia",
+    "pub": 1797130800,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Baloncesto Ponferrada se impone con autoridad en Tres Cantos y suma su sexta victoria (72-90)",
+    "link": "https://www.elbierzodigital.com/baloncesto-ponferrada-se-impone-con-autoridad-en-tres-cantos-y-suma-su-sexta-victoria-72-90/",
+    "desc": "Baloncesto Ponferrada sigue dando pasos adelante. El conjunto berciano logró este sábado una contundente victoria a domicilio frente al Tres Cantos (72-90) , en el encuentro correspondiente a la…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/baloncesto-ponferrada-se-impone-con-autoridad-en-tres-cantos-y-suma-su-sexta-victoria-72-90-el-bierzo-digital-2.jpg",
+    "tipo": "noticia",
+    "pub": 1797113591,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "Nafti: «Me voy decepcionado porque nos faltan dos puntos»",
+    "link": "https://www.elbierzodigital.com/unionistas-ponferradina-nafti-2627/",
+    "desc": "Mehd Nafti analizó el empate de la Ponferradina ante el Unionistas destacando que \"cuando juegas fuera de casa es normal tener momentos de dificultades, pero en líneas generales Amir apenas ha…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/ponferradina-ud-logrones-26-27-el-bierzo-digital-30.jpeg",
+    "tipo": "noticia",
+    "pub": 1797106891,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "La Deportiva se atasca en Salamanca y deja escapar una ocasión de oro",
+    "link": "https://www.heraldodeleon.es/deportes/ponferradinasd/deportiva-atasca-salamanca-deja-escapar-ocasion-oro/20261212205719122435.html",
+    "desc": "El conjunto de Nafti no consigue derribar el muro de Unionistas en el Reina Sofía pese a disponer de oportunidades para ganar. El punto mantiene a la Ponferradina fuera de la zona de promoción y…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/12/2026121220522629941.jpg",
+    "tipo": "noticia",
+    "pub": 1797105439,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Deportiva y Unionistas firman un empate insuficiente",
+    "link": "https://www.elbierzodigital.com/unionistas-ponferradina-cronica-2627/",
+    "desc": "La Ponferradina y el Unionistas firmaron unas tablas en el Reina Sofía que no sirven a ninguno de los dos equipos en sus aspiraciones, al menos a corto plazo, ya que la Deportiva se quedó sin…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/unionistas-ponferradina-el-bierzo-digital.jpg",
+    "tipo": "noticia",
+    "pub": 1797105020,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "Gatito, gatito",
+    "link": "https://www.heraldodeleon.es/sociedad/gatito-gatito-trobajo-presume-belleza-felina/20261212202734122427.html",
+    "desc": "La Exposición Felina Internacional reúne cerca de 150 ejemplares en el Pabellón Camino de Santiago, donde especialistas de distintos países evalúan las características de los animales y el público…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/12/2026121220235047918.jpg",
+    "tipo": "noticia",
+    "pub": 1797103654,
+    "fuente": "Heraldo de León"
+  },
+  {
     "titulo": "El Joventut castiga en el Palacio a un Mipelletymas BFL tocado por las lesiones",
     "link": "https://www.heraldodeleon.es/deportes/baloncesto/joventut-castiga-palacio-mipelletymas-bfl-tocado-lesiones-leon/20261212192636122381.html",
     "desc": "Las leonesas encajan una contundente derrota ante uno de los aspirantes al ascenso en un partido condicionado por las 24 pérdidas de balón y el escaso acierto ofensivo. Julia Martínez, con 20…",
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/12/2026121219304174731.jpg",
     "tipo": "noticia",
-    "pub": 1797099996,
+    "pub": 1797102576,
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "León recupera el sonido de las madreñas",
-    "link": "https://www.lanuevacronica.com/actualidad/leon-recupera-sonido-madrenas_208288_102.html",
-    "desc": "Con la plaza de Guzmán el Bueno como punto de partida, la música, los bailes y la indumentaria tradicional trasladaron a la capital la esencia de los pueblos de la provincia",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/50/77/4/la-tradicional-madrenada-de-leon-2026-en-imagenes-4.jpeg",
+    "titulo": "León recupera el sonido de sus raíces",
+    "link": "https://www.heraldodeleon.es/leon/leon-recupera-sonido-raices/20261212200829122420.html",
+    "desc": "La madreñada organizada por Calechos de Babia y Luna reunió a decenas de participantes en el centro de la ciudad, en un desfile de música, bailes y vestimenta tradicional que acercó el legado rural…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/12/2026121220054732535.jpg",
     "tipo": "noticia",
-    "pub": 1797099867,
+    "pub": 1797102509,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Fallece a los 78 años Tomás Álvarez, periodista y defensor del patrimonio leonés",
+    "link": "https://www.lanuevacronica.com/actualidad/fallece-78-anos-tomas-alvarez-periodista-defensor-patrimonio-leones_208294_102.html",
+    "desc": "El escritor, con una extensa trayectoria en la Agencia EFE, dedicó sus últimos años a la recuperación del Camino de Künig y a la promoción de la cultura de León",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/51/14/3/imagen-de-tomas-alvarez.jpeg",
+    "tipo": "noticia",
+    "pub": 1797102447,
     "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Fallece Tomás Álvarez, periodista y defensor del patrimonio cultural leonés",
+    "link": "https://www.heraldodeleon.es/comarcas/astorga/fallece-tomas-alvarez-periodista-defensor-patrimonio-cultural-leones/20261212195639122410.html",
+    "desc": "El escritor, nacido en Villamejil en 1948, desarrolló una extensa carrera en la Agencia EFE y dedicó sus últimos años a la cultura, las tradiciones y la recuperación del Camino de Künig.",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/12/2026121219551779713.jpg",
+    "tipo": "noticia",
+    "pub": 1797101799,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "CB Tres Cantos - Clínica Ponferrada | <iframe src=\"https://vadiniaeditorial.es/directos/directo2/solo-marcador.html?v=4\" style=\"border:0;width:9em;height:1.2em;vertical-align:middle;background:transparent;\" scrolling=\"no\" title=\"Marcador en directo\"></iframe>",
+    "link": "https://www.heraldodeleon.es/deportes/baloncesto/cb-tres-cantos-clinica-ponferrada/20261212165208122363.html",
+    "desc": "El Clínica Ponferrada SDP visita este sábado (20.00 horas) la pista del CB Tres Cantos con el objetivo de dar continuidad a su agónica victoria en el derbi provincial ante la Cultural Leonesa…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/09/28/2026092808224731610.jpg",
+    "tipo": "noticia",
+    "pub": 1797101528,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "León se viste de Papá Noel sobre dos ruedas",
+    "link": "https://www.heraldodeleon.es/leon/leon-viste-papa-noel-dos-ruedas/20261212194307122408.html",
+    "desc": "Más de 1.200 motoristas participaron este sábado en la Papanoelada Motera, una convocatoria navideña con carácter solidario que destinó su recaudación a la Asociación de Enfermedades Raras y sin…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/12/2026121219374334920.jpg",
+    "tipo": "noticia",
+    "pub": 1797100987,
+    "fuente": "Heraldo de León"
   },
   {
     "titulo": "Fer Estévez: \"La plantilla cree y hemos sido muy competitivos ante el líder\"",
@@ -36,18 +278,9 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "La solidaridad llena de Navidad el tradicional rastrillo de Manos Unidas en La Bañeza",
-    "link": "https://www.lanuevacronica.com/actualidad/solidaridad-llena-navidad-tradicional-rastrillo-manos-unidas-en-baneza_208287_102.html",
-    "desc": "El mercadillo de la calle Astorga permanecerá abierto hasta este domingo para recaudar fondos destinados a proyectos de cooperación al desarrollo",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/50/70/4/visita-por-parte-del-ayuntamiento-de-la-baneza-al-rastrillo-solidario.jpeg",
-    "tipo": "noticia",
-    "pub": 1797098521,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "Nino Cubelos recibe el reconocimiento a su trayectoria en el fútbol berciano",
     "link": "https://www.elbierzodigital.com/nino-cubelos-recibe-el-reconocimiento-a-toda-una-vida-dedicada-al-futbol-berciano/",
-    "desc": "Nino Cubelos, ha recibido el reconocimiento a la ‘Trayectoria Notable’ del Bierzo que concede la Real Federación de Castilla y León de Fútbol (RFCYLF). La distinción pone en valor su larga…",
+    "desc": "Nino Cubelos, ha recibido el reconocimiento a la ‘Trayectoria Notable’ del Bierzo que concede la Real Federación de Castilla y León de Fútbol (RFCYLF) a técnicos destacados de los distintos ámbitos…",
     "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/nino-cubelos-recibe-el-reconocimiento-a-toda-una-vida-dedicada-al-futbol-berciano-el-bierzo-digital-1-e1797098391702.jpeg",
     "tipo": "noticia",
     "pub": 1797098483,
@@ -61,15 +294,6 @@
     "tipo": "noticia",
     "pub": 1797097684,
     "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "La solidaridad de Papá Noel va sobre ruedas",
-    "link": "https://www.lanuevacronica.com/actualidad/solidaridad-papa-noel-va-sobre-ruedas_208284_102.html",
-    "desc": "León volvió a teñirse de rojo este sábado con motivo de la octava edición de la Papanoelada Motera, una iniciativa que superó los 1.200 participantes y que se ha consolidado como una de las citas…",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/50/22/8/la-papanoelada-motera-de-2026-en-imagenes-4.jpeg",
-    "tipo": "noticia",
-    "pub": 1797094730,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "Fallecen tres vecinos de El Bierzo en un trágico accidente de tráfico en Galicia: decretan dos días de luto",
@@ -90,15 +314,6 @@
     "fuente": "El Bierzo Digital"
   },
   {
-    "titulo": "Fallecen tres vecinos de Camponaraya en un accidente entre un coche y un camión en Ourense",
-    "link": "https://www.lanuevacronica.com/el-bierzo/fallecen-tres-vecinos-camponaraya-en-accidente-entre-coche-camion-en-ourense_208279_102.html",
-    "desc": "El siniestro tuvo lugar en el Alto de Biobra, en la N-120, cuando un vehículo articulado invadió el sentido contrario y chocó frontalmente contra el turismo en el que viajaban cuatro personas",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/49/85/7/acc2.jpeg",
-    "tipo": "noticia",
-    "pub": 1797092598,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "HM Hospitales alerta de una filtración de datos personales y clínicos de pacientes",
     "link": "https://www.heraldodeleon.es/leon/hm-hospitales-alerta-filtracion-datos-personales-clinicos-pacientes/20261212172116122368.html",
     "desc": "El grupo sanitario, dueño en León de las clínicas San Francisco y La Regla, detectó el fallo de seguridad el pasado 4 de diciembre y mantiene abierta una auditoría para calcular el alcance real de…",
@@ -106,15 +321,6 @@
     "tipo": "noticia",
     "pub": 1797092476,
     "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Cerca de 150 gatos conquistan San Andrés en una exposición internacional",
-    "link": "https://www.lanuevacronica.com/actualidad/cerca-150-gatos-conquistan-san-andres-en-exposicion-internacional_208282_102.html",
-    "desc": "El Pabellón Camino de Santiago de Trobajo del Camino acoge durante todo el fin de semana un certamen con ejemplares de distintas razas que compiten ante jueces internacionale",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/50/07/8/exposicion-felina-internacional-de-san-andres-en-imagenes-8.jpeg",
-    "tipo": "noticia",
-    "pub": 1797092466,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "Sen inaugura el Sendero de los Pasos Libres y recuerda: “La lucha contra la violencia de género no entiende de partidos”",
@@ -225,15 +431,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "El Aguilar Film Festival dedica un roble melojo a la fotógrafa Piedad Isla como reconocimiento a su trayectoria",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/palencia/20261212/aguilar-film-festival-dedica-roble-melojo-fotografa-piedad-isla/1003744492409_0.html",
-    "desc": "Retrató, durante décadas, la vida cotidiana de los pueblos de la Montaña Palentina. Más información: De los pueblos palentinos a la gran pantalla: más de 120 personas participan en el Aguilar Film…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11423362.jpg?p=c:1280:721:nowe:0:120/w:1706/h:960&h=lg5D2t1o",
-    "tipo": "noticia",
-    "pub": 1797082513,
-    "fuente": "El Español · CyL"
-  },
-  {
     "titulo": "Alberto Flecha reivindica la identidad leonesa en 'Un dueño para un paisaje'",
     "link": "https://www.heraldodeleon.es/cultura/alberto-flecha-reivindica-identidad-leonesa-dueno-paisaje/20261212142555122317.html",
     "desc": "El escritor presenta el próximo miércoles, 16 de diciembre, a las 19:30 horas en León un libro que reflexiona sobre el territorio, la memoria y el mundo rural desde una perspectiva universal, con…",
@@ -252,15 +449,6 @@
     "fuente": "El Bierzo Digital"
   },
   {
-    "titulo": "Sancedo abre un camino contra la violencia machista con memoria y compromiso",
-    "link": "https://www.heraldodeleon.es/el-bierzo/sancedo-estrena-sendero-visibilizar-lucha-violencia-genero/20261212140918122307.html",
-    "desc": "El 'Sendero de los Pasos Libres', de 2,5 kilómetros, rinde homenaje a doce personas y entidades comprometidas con la erradicación de la violencia machista | El delegado del Gobierno, Nicanor Sen,…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/12/2026121214064244871.jpg",
-    "tipo": "noticia",
-    "pub": 1797080958,
-    "fuente": "Heraldo de León"
-  },
-  {
     "titulo": "Íscar reclama una financiación local “estable” en el Día de la Provincia de Valladolid: “No podemos seguir esperando”",
     "link": "https://www.elespanol.com/castilla-y-leon/region/valladolid/20261212/iscar-reclama-financiacion-local-estable-dia-provincia-valladolid-no-podemos-seguir-esperando/1003744492331_0.html",
     "desc": "El presidente de la Diputación agradece a los alcaldes y alcaldesas su “entrega y compromiso” y recuerda a Lucas Aguado y Victorino Rodríguez. Más información: Conrado Íscar en el Día de la…",
@@ -270,94 +458,13 @@
     "fuente": "El Español · CyL"
   },
   {
-    "titulo": "Sancedo estrena el Sendero de los Pasos Libres como símbolo de la lucha contra la violencia machista",
-    "link": "https://www.lanuevacronica.com/el-bierzo/sancedo-estrena-sendero-pasos-libres-como-simbolo-lucha-contra-violencia-machista_208278_102.html",
-    "desc": "El delegado del Gobierno en Castilla y León, Nicanor Sen, participó en la inauguración de esta iniciativa, que busca mantener viva la sensibilización ciudadana más allá de las fechas conmemorativas",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/49/81/3/whatsapp-image-2026-12-12-at-13-45-07.jpeg",
+    "titulo": "León registra ocho fallecidos en accidentes de tráfico en vías urbanas en 2025",
+    "link": "https://www.heraldodeleon.es/leon/leon-registra-ocho-fallecidos-accidentes-trafico-vias-urbanas-2025/20261212121902122292.html",
+    "desc": "La provincia encabeza la siniestralidad urbana de Castilla y León, que dejó 25 muertos y 227 heridos hospitalizados durante el pasado año",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/07/30/2025073009533041378.jpg",
     "tipo": "noticia",
-    "pub": 1797080256,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Ponferrada completa la historia de su glorieta del Cine con una placa dedicada a José Carralero",
-    "link": "https://www.lanuevacronica.com/el-bierzo/ponferrada-completa-historia-su-glorieta-cine-con-placa-dedicada-jose-carralero_208268_102.html",
-    "desc": "El Ayuntamiento dedicará un espacio público al histórico alcalde Isidro Rueda y desvelará la nueva ubicación del monumento del Mundial de Ciclismo \"entre diciembre y enero\"",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/49/66/3/carralero.jpeg",
-    "tipo": "noticia",
-    "pub": 1797080242,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Agustín Iglesias descorcha en su libro los secretos del vino berciano",
-    "link": "https://www.elbierzodigital.com/agustin-iglesias-descorcha-en-su-libro-los-secretos-del-vino-berciano/",
-    "desc": "El patrimonio vitivinícola del Bierzo cuenta con una nueva publicación dedicada a recopilar su historia, características y evolución. El comunicador enogastronómico y escritor Agustín Iglesias Vela…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/agustin-iglesias-reune-la-historia-y-la-cultura-del-vino-berciano-en-un-libro-de-mas-de-300-paginas-el-bierzo-digital-1.jpg",
-    "tipo": "noticia",
-    "pub": 1797078931,
-    "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "Un incendio causa importantes daños en una vivienda de Barniedo de la Reina",
-    "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/incendio-causa-importantes-danos-vivienda-barniedo-reina/20261212133520122305.html",
-    "desc": "Los bomberos de la Diputación de León movilizaron efectivos de Cistierna y Valencia de Don Juan tras recibir el aviso a las 5:07 horas de este sábado",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/12/2026121213252925177.jpg",
-    "tipo": "noticia",
-    "pub": 1797078920,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Un incendio calcina parte de una vivienda en Boca de Huérgano",
-    "link": "https://www.lanuevacronica.com/actualidad/incendio-calcina-parte-vivienda-en-boca-huergano_208277_102.html",
-    "desc": "Los bomberos de la Diputación de León han intervenido de madrugada en una casa de Barniedo de la Reina, hasta donde se desplazaron dotaciones de Cistierna y Valencia de Don Juan",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/49/78/9/imagen-de-la-intervencion-de-los-bomberos-de-la-diputacion-de-leon-en-el-incenido-que-ha-tenido-lugar-en-boca-de-huergano.jpeg",
-    "tipo": "noticia",
-    "pub": 1797078878,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "La música descubre sus secretos en el Palacio del Conde Luna con Roberto L. Pajares",
-    "link": "https://www.heraldodeleon.es/cultura/musica-descubre-secretos-palacio-conde-luna-roberto-l-pajares/20261212131748122298.html",
-    "desc": "La EMMUDAE organiza este sábado a las 18:30 horas la presentación de \"Leyendas y cotilleos sobre los grandes compositores\", un libro que invita a conocer las anécdotas, los mitos y el lado más…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/12/2026121213170084716.jpg",
-    "tipo": "noticia",
-    "pub": 1797077868,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "El Hospital El Bierzo suma 14 donaciones de sangre en su maratón de diciembre",
-    "link": "https://www.elbierzodigital.com/el-hospital-el-bierzo-suma-14-donaciones-de-sangre-en-su-maraton-de-diciembre/",
-    "desc": "El Hospital El Bierzo ha contabilizado 14 donaciones de sangre en la maratón celebrada este viernes en sus instalaciones, una iniciativa a la que acudieron 16 personas , aunque dos de ellas no…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/el-hospital-el-bierzo-suma-14-donaciones-de-sangre-en-su-maraton-de-diciembre-el-bierzo-digital.jpg",
-    "tipo": "noticia",
-    "pub": 1797077071,
-    "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "Corte de tráfico este lunes en San Andrés por unas obras en el vial de San Juan de Dios",
-    "link": "https://www.lanuevacronica.com/actualidad/corte-trafico-este-lunes-en-san-andres-por-obras-en-vial-san-juan-dios_208276_102.html",
-    "desc": "La pasarela permanecerá cerrado entre las 10:00 y las 16:00 horas por unos trabajos de instalación",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/49/76/7/imagen-de-las-obras-de-instalacion-que-van-a-tener-lugar-en-el-vial-de-san-juan-de-dios-de-san-andres-del-rabanedo.jpeg",
-    "tipo": "noticia",
-    "pub": 1797076610,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "La ULE y la Asociación de Sumilleres impulsan una Microcredencial Universitaria",
-    "link": "https://www.heraldodeleon.es/universidad/ule-asociacion-sumilleres-leon-impulsan-microcredencial-universitaria/20261212124225122295.html",
-    "desc": "La formación, se desarrollará del 18 de enero al 8 de marzo, permitirá profundizar en el conocimiento de territorios, variedades y denominaciones de origen y nuevas tendencias",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/07/25/2025072513433928743.jpg",
-    "tipo": "noticia",
-    "pub": 1797075745,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Las Juventudes Musicales de la ULE ofrecen este domingo dos conciertos de Navidad",
-    "link": "https://www.heraldodeleon.es/universidad/juventudes-musicales-universidad-ofrecen-domingo-dos-conciertos-navidad/20261212123301122294.html",
-    "desc": "Las actuaciones tendrán lugar en el Auditorio Ciudad de León, a las 12:00 y a las 19:00 horas, con la participación de coros, orquesta y bandas de la ULE",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/12/2026121212300784031.jpg",
-    "tipo": "noticia",
-    "pub": 1797075181,
-    "fuente": "Heraldo de León"
+    "pub": 1797074342,
+    "fuente": "Heraldo de León · León"
   },
   {
     "titulo": "Telecomunicaciones tramita 498 estaciones de telefonía móvil en León durante 2026",
@@ -495,15 +602,6 @@
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/11/2026121120064262352.jpg",
     "tipo": "noticia",
     "pub": 1797016265,
-    "fuente": "Heraldo de León · León"
-  },
-  {
-    "titulo": "El viejo ILS castiga de nuevo a los viajeros leoneses y obliga a desviar otro vuelo",
-    "link": "https://www.heraldodeleon.es/leon/viejo-ils-castiga-nuevo-viajeros-leoneses-obliga-desviar-vuelo/20261211195048122226.html",
-    "desc": "La niebla impide aterrizar en La Virgen del Camino a un avión procedente de Barcelona, que termina en Asturias | Es el segundo episodio de estas características en apenas unos días y reaviva las…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/10/03/2025100309330049209.jpg",
-    "tipo": "noticia",
-    "pub": 1797015048,
     "fuente": "Heraldo de León · León"
   },
   {
@@ -739,45 +837,6 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/33/07/37/3/secundino.jpeg"
   },
   {
-    "titulo": "Soliloquios: Esa mirada muda",
-    "link": "https://www.lanuevacronica.com/opinion/soliloquios-esa-mirada-muda_208135_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1796872200,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Álvaro Alonso",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/26/12/19/2/imagen-alvaro-alonso-copia.jpeg"
-  },
-  {
-    "titulo": "La viñeta de Cantón",
-    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_208141_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1796871600,
-    "fuente": "La Nueva Crónica · Opinión"
-  },
-  {
-    "titulo": "Causantes del atasco judicial",
-    "link": "https://www.lanuevacronica.com/opinion/la-negrilla/causantes-atasco-judicial_208139_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1796871600,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "La Negrilla"
-  },
-  {
-    "titulo": "La realidad frente a los prejuicios",
-    "link": "https://www.lanuevacronica.com/opinion/realidad-frente-prejuicios_208140_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1796871600,
-    "fuente": "La Nueva Crónica · Opinión"
-  },
-  {
     "titulo": "El sorteo Euromillones deja un premio de un millón de euros en Ávila",
     "link": "https://www.20minutos.es/castilla-y-leon/avila/sorteo-euromillones-deja-un-premio-un-millon-euros-avila_7071004_0.html",
     "desc": "El bote para el próximo sorteo aumenta a 157 millones de euros.",
@@ -785,61 +844,6 @@
     "tipo": "noticia",
     "pub": 1796806594,
     "fuente": "20minutos CyL"
-  },
-  {
-    "titulo": "Sanchismo sin Sánchez",
-    "link": "https://www.elespanol.com/castilla-y-leon/opinion/20261209/sanchismo-sin-sanchez/1003744487010_12.html",
-    "desc": "\"El sanchismo no ha funcionado como una actualización de la socialdemocracia europea, sino como una ingeniería del poder. En su lugar importó los códigos de la república bolivariana de Venezuela y…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414116.jpg?p=w:1706/h:960&h=xqFXNK6T",
-    "tipo": "opinion",
-    "pub": 1796796000,
-    "fuente": "El Español · CyL",
-    "autor": "José Antonio Lobato",
-    "autorImg": "https://s3.elespanol.com/k/imgp/cms/elespanol/10806892.png?h=WADchMmD"
-  },
-  {
-    "titulo": "Deberes de enero",
-    "link": "https://www.lanuevacronica.com/opinion/deberes-enero_208056_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1796788500,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Javier Fernández",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/26/77/60/5/editweb.jpeg"
-  },
-  {
-    "titulo": "¿Y tú me lo preguntas?",
-    "link": "https://www.lanuevacronica.com/opinion/y-tu-me-preguntas_208055_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1796787600,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Juanmaría G. Campal",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/22/13/52/4/imagen-juan-maria-garcia-campal.jpeg"
-  },
-  {
-    "titulo": "El tamborilero",
-    "link": "https://www.lanuevacronica.com/opinion/tamborilero_208054_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1796787000,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Xuasús González",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/48/xuasusb.jpeg"
-  },
-  {
-    "titulo": "Vacaciones en Adviento",
-    "link": "https://www.lanuevacronica.com/opinion/vacaciones-en-adviento_208053_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1796786400,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Fernando Prada Alonso",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/31/61/21/1/fernando-prada.jpeg"
   },
   {
     "titulo": "Cuatro heridos, entre ellos dos niñas, al volcar una autocaravana en Zamora",

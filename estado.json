@@ -6,16 +6,16 @@
       "ok": true,
       "items": 15,
       "nuevos": 15,
-      "ts": 1797100939,
-      "con_foto": 15
+      "ts": 1797147886,
+      "con_foto": 6
     },
     {
       "fuente": "La Nueva Crónica · Opinión",
       "url": "https://www.lanuevacronica.com/opinion",
       "ok": true,
       "items": 15,
-      "nuevos": 15,
-      "ts": 1797100939,
+      "nuevos": 5,
+      "ts": 1797147886,
       "con_foto": 0
     },
     {
@@ -24,8 +24,8 @@
       "ok": true,
       "items": 30,
       "nuevos": 30,
-      "ts": 1797100939,
-      "con_foto": 28
+      "ts": 1797147886,
+      "con_foto": 29
     },
     {
       "fuente": "Heraldo de León",
@@ -33,7 +33,7 @@
       "ok": true,
       "items": 20,
       "nuevos": 20,
-      "ts": 1797100939,
+      "ts": 1797147886,
       "con_foto": 20
     },
     {
@@ -41,8 +41,8 @@
       "url": "https://www.heraldodeleon.es/rss/leon/",
       "ok": true,
       "items": 20,
-      "nuevos": 16,
-      "ts": 1797100939,
+      "nuevos": 15,
+      "ts": 1797147886,
       "con_foto": 20
     },
     {
@@ -51,7 +51,7 @@
       "ok": true,
       "items": 30,
       "nuevos": 29,
-      "ts": 1797100939,
+      "ts": 1797147886,
       "con_foto": 29
     },
     {
@@ -60,7 +60,7 @@
       "ok": true,
       "items": 28,
       "nuevos": 26,
-      "ts": 1797100939,
+      "ts": 1797147886,
       "con_foto": 26
     },
     {
@@ -69,7 +69,7 @@
       "ok": true,
       "items": 26,
       "nuevos": 6,
-      "ts": 1797100939,
+      "ts": 1797147886,
       "con_foto": 6
     },
     {
@@ -77,67 +77,67 @@
       "url": "https://www.20minutos.es/rss/castilla-y-leon/",
       "ok": true,
       "items": 26,
-      "nuevos": 18,
-      "ts": 1797100939,
-      "con_foto": 24
+      "nuevos": 16,
+      "ts": 1797147886,
+      "con_foto": 22
     },
     {
       "fuente": "León4Sport",
       "url": "https://www.leon4sport.com/feed/",
       "ok": false,
       "error": "https://www.leon4sport.com/feed/ -> <urlopen error [Errno -2] Name or service not known> | https://www.leon4sport.com/rss/ -> <urlopen error [Errno -2] Name or service not known>",
-      "ts": 1797100939
+      "ts": 1797147886
     },
     {
       "fuente": "Pueblo de León",
       "url": "https://www.puebledeleon.es/feed/",
       "ok": false,
       "error": "https://www.puebledeleon.es/feed/ -> <urlopen error [Errno -2] Name or service not known> | https://puebledeleon.es/feed/ -> <urlopen error [Errno -2] Name or service not known>",
-      "ts": 1797100939
+      "ts": 1797147886
     },
     {
       "fuente": "León14 Actualidad",
       "url": "https://www.leon14actualidad.com/feed/",
       "ok": false,
       "error": "https://www.leon14actualidad.com/feed/ -> <urlopen error [Errno -2] Name or service not known> | https://leon14actualidad.com/feed/ -> <urlopen error [Errno -2] Name or service not known>",
-      "ts": 1797100939
+      "ts": 1797147886
     },
     {
       "fuente": "Onda Regional",
       "url": "https://www.ondaregional.es/rss/",
       "ok": false,
       "error": "https://www.ondaregional.es/rss/ -> <urlopen error [Errno -2] Name or service not known> | https://ondaregional.es/feed/ -> <urlopen error [Errno -2] Name or service not known>",
-      "ts": 1797100939
+      "ts": 1797147886
     },
     {
       "fuente": "Televisión CyL",
       "url": "https://www.rtvcyltv.es/rss/",
       "ok": false,
       "error": "https://www.rtvcyltv.es/rss/ -> <urlopen error [Errno -2] Name or service not known> | https://www.rtvcyltv.es/feed/ -> <urlopen error [Errno -2] Name or service not known>",
-      "ts": 1797100939
+      "ts": 1797147886
     },
     {
       "fuente": "Alfarje",
       "url": "https://alfarje.com/feed/",
       "ok": false,
       "error": "https://alfarje.com/feed/ -> <urlopen error timed out> | https://www.alfarje.com/feed/ -> <urlopen error timed out>",
-      "ts": 1797100939
+      "ts": 1797147886
     },
     {
       "fuente": "León Semanal",
       "url": "https://www.leonsemanal.com/feed/",
       "ok": false,
       "error": "https://www.leonsemanal.com/feed/ -> <urlopen error [Errno -2] Name or service not known> | https://leonsemanal.com/feed/ -> <urlopen error [Errno -2] Name or service not known>",
-      "ts": 1797100939
+      "ts": 1797147886
     }
   ],
   "publicadas": 100,
   "reparto": {
-    "La Nueva Crónica · Opinión": 28,
+    "La Nueva Crónica": 15,
+    "La Nueva Crónica · Opinión": 20,
     "El Español · CyL": 8,
-    "Heraldo de León": 17,
-    "La Nueva Crónica": 9,
-    "El Bierzo Digital": 8,
+    "El Bierzo Digital": 9,
+    "Heraldo de León": 18,
     "Heraldo de León · León": 8,
     "eldiario.es · CyL": 8,
     "20minutos León": 6,
