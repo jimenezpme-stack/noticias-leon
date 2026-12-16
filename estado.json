@@ -6,16 +6,16 @@
       "ok": true,
       "items": 15,
       "nuevos": 15,
-      "ts": 1797321521,
-      "con_foto": 6
+      "ts": 1797391962,
+      "con_foto": 12
     },
     {
       "fuente": "La Nueva Crónica · Opinión",
       "url": "https://www.lanuevacronica.com/opinion",
       "ok": true,
       "items": 15,
-      "nuevos": 5,
-      "ts": 1797321521,
+      "nuevos": 11,
+      "ts": 1797391962,
       "con_foto": 0
     },
     {
@@ -24,7 +24,7 @@
       "ok": true,
       "items": 30,
       "nuevos": 30,
-      "ts": 1797321521,
+      "ts": 1797391962,
       "con_foto": 30
     },
     {
@@ -33,7 +33,7 @@
       "ok": true,
       "items": 20,
       "nuevos": 20,
-      "ts": 1797321521,
+      "ts": 1797391962,
       "con_foto": 20
     },
     {
@@ -41,8 +41,8 @@
       "url": "https://www.heraldodeleon.es/rss/leon/",
       "ok": true,
       "items": 20,
-      "nuevos": 14,
-      "ts": 1797321521,
+      "nuevos": 15,
+      "ts": 1797391962,
       "con_foto": 20
     },
     {
@@ -51,97 +51,97 @@
       "ok": true,
       "items": 30,
       "nuevos": 30,
-      "ts": 1797321521,
+      "ts": 1797391962,
       "con_foto": 30
     },
     {
       "fuente": "eldiario.es · CyL",
       "url": "https://www.eldiario.es/rss/castilla-y-leon/",
       "ok": true,
-      "items": 32,
-      "nuevos": 30,
-      "ts": 1797321521,
-      "con_foto": 30
+      "items": 40,
+      "nuevos": 38,
+      "ts": 1797391962,
+      "con_foto": 38
     },
     {
       "fuente": "20minutos León",
       "url": "https://www.20minutos.es/rss/castilla-y-leon/leon/",
       "ok": true,
       "items": 26,
-      "nuevos": 5,
-      "ts": 1797321521,
-      "con_foto": 5
+      "nuevos": 4,
+      "ts": 1797391962,
+      "con_foto": 4
     },
     {
       "fuente": "20minutos CyL",
       "url": "https://www.20minutos.es/rss/castilla-y-leon/",
       "ok": true,
       "items": 26,
-      "nuevos": 18,
-      "ts": 1797321521,
-      "con_foto": 23
+      "nuevos": 21,
+      "ts": 1797391962,
+      "con_foto": 25
     },
     {
       "fuente": "León4Sport",
       "url": "https://www.leon4sport.com/feed/",
       "ok": false,
       "error": "https://www.leon4sport.com/feed/ -> <urlopen error [Errno -2] Name or service not known> | https://www.leon4sport.com/rss/ -> <urlopen error [Errno -2] Name or service not known>",
-      "ts": 1797321521
+      "ts": 1797391962
     },
     {
       "fuente": "Pueblo de León",
       "url": "https://www.puebledeleon.es/feed/",
       "ok": false,
       "error": "https://www.puebledeleon.es/feed/ -> <urlopen error [Errno -2] Name or service not known> | https://puebledeleon.es/feed/ -> <urlopen error [Errno -2] Name or service not known>",
-      "ts": 1797321521
+      "ts": 1797391962
     },
     {
       "fuente": "León14 Actualidad",
       "url": "https://www.leon14actualidad.com/feed/",
       "ok": false,
       "error": "https://www.leon14actualidad.com/feed/ -> <urlopen error [Errno -2] Name or service not known> | https://leon14actualidad.com/feed/ -> <urlopen error [Errno -2] Name or service not known>",
-      "ts": 1797321521
+      "ts": 1797391962
     },
     {
       "fuente": "Onda Regional",
       "url": "https://www.ondaregional.es/rss/",
       "ok": false,
       "error": "https://www.ondaregional.es/rss/ -> <urlopen error [Errno -2] Name or service not known> | https://ondaregional.es/feed/ -> <urlopen error [Errno -2] Name or service not known>",
-      "ts": 1797321521
+      "ts": 1797391962
     },
     {
       "fuente": "Televisión CyL",
       "url": "https://www.rtvcyltv.es/rss/",
       "ok": false,
       "error": "https://www.rtvcyltv.es/rss/ -> <urlopen error [Errno -2] Name or service not known> | https://www.rtvcyltv.es/feed/ -> <urlopen error [Errno -2] Name or service not known>",
-      "ts": 1797321521
+      "ts": 1797391962
     },
     {
       "fuente": "Alfarje",
       "url": "https://alfarje.com/feed/",
       "ok": false,
       "error": "https://alfarje.com/feed/ -> <urlopen error timed out> | https://www.alfarje.com/feed/ -> <urlopen error timed out>",
-      "ts": 1797321521
+      "ts": 1797391962
     },
     {
       "fuente": "León Semanal",
       "url": "https://www.leonsemanal.com/feed/",
       "ok": false,
       "error": "https://www.leonsemanal.com/feed/ -> <urlopen error [Errno -2] Name or service not known> | https://leonsemanal.com/feed/ -> <urlopen error [Errno -2] Name or service not known>",
-      "ts": 1797321521
+      "ts": 1797391962
     }
   ],
   "publicadas": 100,
   "reparto": {
     "La Nueva Crónica": 15,
-    "La Nueva Crónica · Opinión": 20,
-    "Heraldo de León": 15,
-    "El Español · CyL": 12,
+    "La Nueva Crónica · Opinión": 26,
     "eldiario.es · CyL": 8,
-    "El Bierzo Digital": 9,
+    "El Español · CyL": 8,
+    "El Bierzo Digital": 8,
+    "Heraldo de León": 15,
     "20minutos CyL": 8,
     "Heraldo de León · León": 8,
-    "20minutos León": 5
+    "20minutos León": 4
   },
   "minimo_por_fuente": 8
 }
