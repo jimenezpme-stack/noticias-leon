@@ -679,17 +679,6 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/30/87/11/9/raul-barrientos.jpeg"
   },
   {
-    "titulo": "¿Avanzamos?",
-    "link": "https://www.lanuevacronica.com/opinion/avanzamos_208376_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797306000,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Cristina Vega",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/13/84/8/cristina-vega-2.jpeg"
-  },
-  {
     "titulo": "El pesebre y la cruz",
     "link": "https://www.lanuevacronica.com/opinion/pesebre-cruz_208377_102.html",
     "desc": "",
@@ -699,6 +688,17 @@
     "fuente": "La Nueva Crónica · Opinión",
     "autor": "Máximo Álvarez Rodríguez",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/59/4/maximob.jpeg"
+  },
+  {
+    "titulo": "¿Avanzamos?",
+    "link": "https://www.lanuevacronica.com/opinion/avanzamos_208376_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797306000,
+    "fuente": "La Nueva Crónica · Opinión",
+    "autor": "Cristina Vega",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/13/84/8/cristina-vega-2.jpeg"
   },
   {
     "titulo": "Disfrutando",
@@ -712,6 +712,15 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/24/26/86/4/imagen-maximino-canon-png.png"
   },
   {
+    "titulo": "Yo objeto a la Lomloe",
+    "link": "https://www.lanuevacronica.com/opinion/yo-objeto-lomloe_208382_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797305100,
+    "fuente": "La Nueva Crónica · Opinión"
+  },
+  {
     "titulo": "Negacionismos \"variox\"",
     "link": "https://www.lanuevacronica.com/opinion/negacionismos-variox_208384_102.html",
     "desc": "",
@@ -721,15 +730,6 @@
     "fuente": "La Nueva Crónica · Opinión",
     "autor": "Roberto Echegaray",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/31/38/14/0/roberto-echegaray.jpeg"
-  },
-  {
-    "titulo": "Yo objeto a la Lomloe",
-    "link": "https://www.lanuevacronica.com/opinion/yo-objeto-lomloe_208382_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797305100,
-    "fuente": "La Nueva Crónica · Opinión"
   },
   {
     "titulo": "El efecto dominó de la gestora del PSOE esconde muchas claves",
@@ -742,8 +742,8 @@
     "autor": "La Negrilla"
   },
   {
-    "titulo": "La viñeta de Cantón",
-    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_208378_102.html",
+    "titulo": "Feve, una factura que sigue creciendo",
+    "link": "https://www.lanuevacronica.com/opinion/el-editorial/feve-factura-que-sigue-creciendo_208380_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
@@ -751,8 +751,8 @@
     "fuente": "La Nueva Crónica · Opinión"
   },
   {
-    "titulo": "Feve, una factura que sigue creciendo",
-    "link": "https://www.lanuevacronica.com/opinion/el-editorial/feve-factura-que-sigue-creciendo_208380_102.html",
+    "titulo": "La viñeta de Cantón",
+    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_208378_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
