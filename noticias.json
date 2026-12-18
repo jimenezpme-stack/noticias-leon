@@ -1,5 +1,41 @@
 [
   {
+    "titulo": "Fer Estévez alerta del peligro del Avilés y pide otra prueba de carácter a la Cultural",
+    "link": "https://www.heraldodeleon.es/deportes/cultural/fer-estevez-alerta-peligro-aviles-pide-otra-prueba-caracter-cultural/20261218151834123327.html",
+    "desc": "El entrenador culturalista prepara el último partido de 2026 en el Reino de León (sábado, 18.45 horas) con la intención de prolongar la mejoría de las últimas jornadas | Santamaría, autor de nueve…",
+    "img": "https://i.ytimg.com/vi/H1IB7RGXGxM/hqdefault.jpg",
+    "tipo": "noticia",
+    "pub": 1797628294,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "La Ponferradina plantea una ampliación de capital tras perder 1,6 millones",
+    "link": "https://www.heraldodeleon.es/deportes/ponferradinasd/ponferradina-plantea-ampliacion-capital-perder-16-millones/20261218152827123330.html",
+    "desc": "El consejo de administración analizará en enero una posible inyección económica para compensar cinco ejercicios consecutivos con números rojos. José Fernández Nieto no descarta la entrada de…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/18/2026121815275965153.jpg",
+    "tipo": "noticia",
+    "pub": 1797625707,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "El Atlético Astorga busca ante la Gimnástica Torrelavega una victoria para reaccionar",
+    "link": "https://www.heraldodeleon.es/deportes/futbol/atletico-astorga-busca-gimnastica-torrelavega-victoria-reaccionar/20261218162637123341.html",
+    "desc": "El conjunto de José Luis Lago, colista de la clasificación, recibe este sábado (16.30 horas) en La Eragudina a un rival que atraviesa un buen momento, con el objetivo de convertir las buenas…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/22/2026112214524874530.jpg",
+    "tipo": "noticia",
+    "pub": 1797625597,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Renfe suprime la mitad de los regionales entre León y Valladolid a las puertas de Navidad",
+    "link": "https://www.lanuevacronica.com/actualidad/renfe-suprime-mitad-regionales-entre-leon-valladolid-puertas-navidad_208681_102.html",
+    "desc": "Los leonesistas de UPL en Sahagún denuncian que se han suprimido cuatro de las ocho frecuencias programadas este viernes",
+    "img": "https://www.lanuevacronica.com/uploads/s1/33/93/09/8/indemnizacionesrenfe.jpeg",
+    "tipo": "noticia",
+    "pub": 1797623086,
+    "fuente": "La Nueva Crónica"
+  },
+  {
     "titulo": "Ponferradina - Athletic B: 'Que el cierre sea tan bueno como lo es el momento'",
     "link": "https://www.lanuevacronica.com/deportes/ponferradina-athletic-cierre-sea-tan-bueno-como-es-momento_208660_102.html",
     "desc": "La Deportiva recibe este sábado al Athletic B, el equipo más en forma de la liga, en un final de año que puede ser de 'playoff'",
@@ -99,6 +135,15 @@
     "fuente": "La Nueva Crónica"
   },
   {
+    "titulo": "El Ademar busca competir ante el Barça en un reto casi imposible",
+    "link": "https://www.heraldodeleon.es/deportes/ademar/ademar-busca-competir-barca-reto-casi-imposible/20261218175718123343.html",
+    "desc": "El equipo de Dani Gordo visita este sábado (18.15 horas) el Palau Blaugrana, donde se medirá al líder invicto de la Liga Asobal, con la ausencia por lesión de Alberto Martín y la mirada puesta…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/10/16/2026101621264433527.jpg",
+    "tipo": "noticia",
+    "pub": 1797616638,
+    "fuente": "Heraldo de León"
+  },
+  {
     "titulo": "120 obras de 48 artistas para el monasterio de Sandoval",
     "link": "https://www.lanuevacronica.com/lnc-culturas/120-obras-48-artistas-monasterio-sandoval_208671_102.html",
     "desc": "La exposición 'Nuevas aportaciones a la colección del arte del ILC' será inaugurada este sábado",
@@ -115,15 +160,6 @@
     "tipo": "noticia",
     "pub": 1797616420,
     "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "Doble oro internacional para las cecinas paramesas de Ferju en Lyon",
-    "link": "https://www.lanuevacronica.com/actualidad/doble-oro-internacional-cecinas-paramesas-ferju-en-lyon_208632_102.html",
-    "desc": "La empresa familiar de Pobladura de Pelayo García logra la máxima distinción para dos de sus productos en un certamen con más de 3.400 muestras de 19 países",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/58/84/1/doble-oro-internacional-para-las-cecinas-paramesas-de-ferju-en-lyon.png",
-    "tipo": "noticia",
-    "pub": 1797616221,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "Una cita con la Colección Aullido y con Fee Reega en Santa Colomba de Somoza",
@@ -180,15 +216,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Fer Estévez alerta del peligro del Avilés y pide otra prueba de carácter a la Cultural",
-    "link": "https://www.heraldodeleon.es/deportes/cultural/fer-estevez-alerta-peligro-aviles-pide-otra-prueba-caracter-cultural/20261218151834123327.html",
-    "desc": "El entrenador culturalista prepara el último partido de 2026 en el Reino de León (sábado, 18.45 horas) con la intención de prolongar la mejoría de las últimas jornadas | Santamaría, autor de nueve…",
-    "img": "https://i.ytimg.com/vi/H1IB7RGXGxM/hqdefault.jpg",
-    "tipo": "noticia",
-    "pub": 1797613894,
-    "fuente": "Heraldo de León"
-  },
-  {
     "titulo": "El alcalde de León destaca el papel clave de los administradores de fincas en el 25 aniversario de su colegio",
     "link": "https://www.lanuevacronica.com/actualidad/alcalde-leon-destaca-papel-clave-administradores-fincas-en-25-aniversario-su-colegio_208661_102.html",
     "desc": "La capital superará las 4.000 comunidades de propietarios y cuenta actualmente con cerca de 250 administradores de fincas acreditados",
@@ -214,15 +241,6 @@
     "tipo": "noticia",
     "pub": 1797613552,
     "fuente": "20minutos CyL"
-  },
-  {
-    "titulo": "El Ademar busca competir ante el Barça en un reto casi imposible",
-    "link": "https://www.heraldodeleon.es/deportes/ademar/ademar-busca-competir-barca-reto-casi-imposible/20261218175718123343.html",
-    "desc": "El equipo de Dani Gordo visita este sábado (18.15 horas) el Palau Blaugrana, donde se medirá al líder invicto de la Liga Asobal, con la ausencia por lesión de Alberto Martín y la mirada puesta…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/10/16/2026101621264433527.jpg",
-    "tipo": "noticia",
-    "pub": 1797613038,
-    "fuente": "Heraldo de León"
   },
   {
     "titulo": "Herido un motorista de unos 40 años tras sufrir una caída en León capital",
@@ -306,15 +324,6 @@
     "fuente": "El Español · CyL"
   },
   {
-    "titulo": "El Atlético Astorga busca ante la Gimnástica Torrelavega una victoria para reaccionar",
-    "link": "https://www.heraldodeleon.es/deportes/futbol/atletico-astorga-busca-gimnastica-torrelavega-victoria-reaccionar/20261218162637123341.html",
-    "desc": "El conjunto de José Luis Lago, colista de la clasificación, recibe este sábado (16.30 horas) en La Eragudina a un rival que atraviesa un buen momento, con el objetivo de convertir las buenas…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/22/2026112214524874530.jpg",
-    "tipo": "noticia",
-    "pub": 1797607597,
-    "fuente": "Heraldo de León"
-  },
-  {
     "titulo": "La Cabalgaza de Papá Noel llena León de magia este sábado con su gran desfile",
     "link": "https://www.heraldodeleon.es/leon/cabalgaza-papa-noel-llena-leon-magia-sabado-gran-desfile-navideno/20261218161300123339.html",
     "desc": "La ciudad vive este 19 de diciembre una intensa jornada de actividades para todos los públicos, con la llegada de Papá Noel como principal atractivo a las 19:00 horas, el concierto del Orfeón Leonés…",
@@ -375,15 +384,6 @@
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/18/2026121815380987249.jpg",
     "tipo": "noticia",
     "pub": 1797604832,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "León ofrece 130 plazas para mayores que no quieran estar solos estas Navidades",
-    "link": "https://www.heraldodeleon.es/leon/navidad-leon-es-mejor-compania-130-plazas-mayores/20261218153015123331.html",
-    "desc": "El Ayuntamiento de León pone en marcha una nueva edición del programa ‘La Navidad en compañía’ destinados a personas de más de 65 años que no quieran pasar solas los días de Nochebuena, Navidad,…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/18/2026121815234450749.jpg",
-    "tipo": "noticia",
-    "pub": 1797604215,
     "fuente": "Heraldo de León"
   },
   {
@@ -724,6 +724,15 @@
     "autor": "La Negrilla"
   },
   {
+    "titulo": "La viñeta de Cantón",
+    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_208517_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797476400,
+    "fuente": "La Nueva Crónica · Opinión"
+  },
+  {
     "titulo": "La Navidad y los evangelios apócrifos",
     "link": "https://www.lanuevacronica.com/especiales/navidad-evangelios-apocrifos_208507_102.html",
     "desc": "",
@@ -736,15 +745,6 @@
   {
     "titulo": "Una Navidad cada vez más cara",
     "link": "https://www.lanuevacronica.com/opinion/el-editorial/navidad-cada-vez-mas-cara_208520_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797476400,
-    "fuente": "La Nueva Crónica · Opinión"
-  },
-  {
-    "titulo": "La viñeta de Cantón",
-    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_208517_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
