@@ -1,102 +1,498 @@
 [
   {
-    "titulo": "La Primitiva riega de billetes un municipio burgalés y su bote asciende hasta los 19,8 millones de euros",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/burgos/20261218/primitiva-riega-billetes-municipio-burgales-bote-asciende-millones-euros/1003744499394_0.html",
-    "desc": "Con un premio de más de 50.000 euros. Más información: La Primitiva deja alegría y un buen número de billetes con un gran premio en Palencia",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11427610.jpg?p=c:706:397:nowe:0:80/w:1706/h:960&h=RQyirrbM",
+    "titulo": "El Bembibre HC busca levantarse en una pista que esconde mucho peligro",
+    "link": "https://www.heraldodeleon.es/deportes/mas-deporte/bembibre-hc-busca-levantarse-pista-que-esconde-mucho-peligro/20261218155728123338.html",
+    "desc": "El conjunto berciano visita este sábado al Lleidanet Alpicat (15.00 horas) en la novena jornada de la OK Liga Iberdrola | Vítor Sousa advierte de la dificultad de un rival capaz de sorprender a los…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/18/2026121815563514772.jpg",
     "tipo": "noticia",
-    "pub": 1797581267,
+    "pub": 1797605848,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "León se moviliza en apoyo a los profesores madrileños en huelga",
+    "link": "https://www.heraldodeleon.es/leon/leon-moviliza-apoyo-profesores-madrilenos-huelga/20261218154928123336.html",
+    "desc": "CCOO, CGT, UGT, STELE, PCTE y PCE convocan una concentración el sábado 19 de diciembre, a las 12.00 horas, en la plaza de San Marcelo. La protesta contará con docentes desplazados desde Madrid y…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/18/2026121815481245694.webp",
+    "tipo": "noticia",
+    "pub": 1797605368,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "La tradicional carrera del Pavo cortará el tráfico en la Condesa este domingo por la mañana",
+    "link": "https://www.heraldodeleon.es/leon/carrera-pavo-cortara-trafico-condesa-domingo-manana/20261218154918123335.html",
+    "desc": "Estará prohibido el estacionamiento en toda la vía&nbsp;y en el chaflán de la calle Roa de la Vega desde las 23:00 horas del 19 de diciembre &nbsp;",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/17/2026121715423497969.jpg",
+    "tipo": "noticia",
+    "pub": 1797605358,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Dimite la directora de la fundación cultural de la Junta de Castilla y León que canceló la obra de Lorca en Valladolid",
+    "link": "https://www.eldiario.es/castilla-y-leon/politica/dimite-directora-fundacion-cultural-junta-castilla-leon-cancelo-obra-lorca-valladolid_1_13747053.html",
+    "desc": "Rebeca Arroyo presentó hace tres días una solicitud de cese \"por motivos personales\" que ha sido aceptada este viernes por el Patronato La compañía de 'Federico' denuncia a la Consejería de Cultura…",
+    "img": "https://static.eldiario.es/clip/8ea4a20c-c663-4609-ad40-db2118d35cf5_16-9-discover-aspect-ratio_default_1148572.jpg",
+    "tipo": "noticia",
+    "pub": 1797604844,
+    "fuente": "eldiario.es · CyL"
+  },
+  {
+    "titulo": "John Fogerty, estrella invitada",
+    "link": "https://www.heraldodeleon.es/sociedad/john-fogerty-llevara-espiritu-creedence-20-aniversario-gredos/20261218154032123333.html",
+    "desc": "El mítico cantante y guitarrista estadounidense encabezará Músicos en la Naturaleza el 3 de julio de 2027 en Hoyos del Espino | Las entradas costarán 80 euros más gastos y estarán disponibles desde…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/18/2026121815380987249.jpg",
+    "tipo": "noticia",
+    "pub": 1797604832,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "León ofrece 130 plazas para mayores que no quieran estar solos estas Navidades",
+    "link": "https://www.heraldodeleon.es/leon/navidad-leon-es-mejor-compania-130-plazas-mayores/20261218153015123331.html",
+    "desc": "El Ayuntamiento de León pone en marcha una nueva edición del programa ‘La Navidad en compañía’ destinados a personas de más de 65 años que no quieran pasar solas los días de Nochebuena, Navidad,…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/18/2026121815234450749.jpg",
+    "tipo": "noticia",
+    "pub": 1797604215,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "La Ponferradina plantea una ampliación de capital tras perder 1,6 millones",
+    "link": "https://www.heraldodeleon.es/deportes/ponferradinasd/ponferradina-plantea-ampliacion-capital-perder-16-millones/20261218152827123330.html",
+    "desc": "El consejo de administración analizará en enero una posible inyección económica para compensar cinco ejercicios consecutivos con números rojos. José Fernández Nieto no descarta la entrada de…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/18/2026121815275965153.jpg",
+    "tipo": "noticia",
+    "pub": 1797604107,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Fer Estévez alerta del peligro del Avilés y pide otra prueba de carácter a la Cultural",
+    "link": "https://www.heraldodeleon.es/deportes/cultural/fer-estevez-alerta-peligro-aviles-pide-otra-prueba-caracter-cultural/20261218151834123327.html",
+    "desc": "El entrenador culturalista prepara el último partido de 2026 en el Reino de León (sábado, 18.45 horas) con la intención de prolongar la mejoría de las últimas jornadas | Santamaría, autor de nueve…",
+    "img": "https://i.ytimg.com/vi/H1IB7RGXGxM/hqdefault.jpg",
+    "tipo": "noticia",
+    "pub": 1797603514,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "El transporte interurbano vuelve a la huelga con una 'cabalgata de la dignidad'",
+    "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/transporte-interurbano-vuelve-huelga-cabalgata-dignidad-dia-23/20261218151308123326.html",
+    "desc": "CCOO y UGT realizarán el 23 de diciembre su octava jornada de huelga con una marcha de vehículos tanto en León como en Ponferrada y advierten de que el conflicto se agravará ante la falta de…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/24/2026112413510943200.jpg",
+    "tipo": "noticia",
+    "pub": 1797603188,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Abre al tráfico el nuevo enlace de la N-120 con el polígono de Villadangos del Páramo",
+    "link": "https://www.heraldodeleon.es/comarcas/paramo/abre-trafico-nuevo-enlace-n-120-poligono-villadangos-paramo/20261218145615123324.html",
+    "desc": "La infraestructura permite mejorar la circulación en uno de los principales núcleos industriales de León y facilita las entradas y salidas de vehículos pesados. La actuación transforma el acceso al…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/18/2026121814531840038.jpg",
+    "tipo": "noticia",
+    "pub": 1797602175,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Los participantes en la restauración de Botines de hace 30 años se citan en León",
+    "link": "https://www.lanuevacronica.com/lnc-culturas/participantes-en-restauracion-botines-hace-30-anos-se-citan-en-leon_208646_102.html",
+    "desc": "El domingo 20 de diciembre se cumplen tres décadas de la gran inauguración de Casa Botines tras su rehabilitación",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/59/22/6/fotografia-de-los-trabajos-de-recuperacion-de-la-cubierta.jpeg",
+    "tipo": "noticia",
+    "pub": 1797602104,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "León, capital de Celtiberia",
+    "link": "https://www.heraldodeleon.es/cultura/aratis-capital-leon/20261218144308123317.html",
+    "desc": "El Museo de León inaugura la exposición ‘Alas para la Guerra. Aratis y la Celtiberia’ procedente del Museo Arqueológico Nacional y que reúne por primera vez todas las tipologías de cascos de origen…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/18/2026121814400086726.jpg",
+    "tipo": "noticia",
+    "pub": 1797601388,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "'Alas para la guerra' en el Museo de León: \"Un canto a la recuperación del patrimonio\"",
+    "link": "https://www.lanuevacronica.com/lnc-culturas/alas-guerra-en-museo-leon-canto-recuperacion-patrimonio_208645_102.html",
+    "desc": "La arqueología es protagonista de una exposición con piezas que se remontan al siglo IV a.C. que podrá visitarse en el Pallarés hasta el 2 de mayo",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/59/20/1/foto-de-familia-de-los-asistentes-a-la-inauguracion-de-la-nueva-exposicion-temporal-del-museo-de-leon-fernando-otero.jpeg",
+    "tipo": "noticia",
+    "pub": 1797601368,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La Diputación incorpora seis máquinas por 1,8 millones para prevenir incendios",
+    "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/diputacion-incorpora-seis-maquinas-18-millones-prevenir-incendios-forestales/20261218143829123308.html",
+    "desc": "La Diputación recibe tres bulldozer, una excavadora, una motoniveladora y una pala cargadora financiados con la colaboración de la Junta de Castilla y León. Los equipos permitirán acondicionar…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/18/2026121814332550913.jpg",
+    "tipo": "noticia",
+    "pub": 1797601109,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "El Camino Olvidado celebra diez años de promoción y prepara el Jacobeo 2027",
+    "link": "https://www.lanuevacronica.com/actualidad/camino-olvidado-celebra-diez-anos-promocion-prepara-jacobeo-2027_208643_102.html",
+    "desc": "La Asociación Leonesa hace balance de 2026, con 943 peregrinos que han completado la ruta, y prepara nuevas iniciativas para el próximo año",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/59/11/4/jd-colvidado-171226-8.jpeg",
+    "tipo": "noticia",
+    "pub": 1797600900,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La organización sionista ACOM recurre la absolución de los encausados por irrumpir en La Vuelta 2025 en Valladolid",
+    "link": "https://www.eldiario.es/castilla-y-leon/tribunales/organizacion-sionista-acom-recurre-absolucion-encausados-irrumpir-vuelta-2025-valladolid_1_13746860.html",
+    "desc": "Los activistas han reconocido que esperaban el recurso y reprochan que la actitud de ACOM se basa en \"el rencor y la rabia\" y en su incapacidad de aceptar la exoneración de activistas de la causa…",
+    "img": "https://static.eldiario.es/clip/e78700e3-db1c-4cdc-a59b-f32ce8d6a57e_16-9-discover-aspect-ratio_default_0_x893y467.jpg",
+    "tipo": "noticia",
+    "pub": 1797600685,
+    "fuente": "eldiario.es · CyL"
+  },
+  {
+    "titulo": "Un concejal del PP en el Ayuntamiento de Burgos hace una peineta al PSOE en el Pleno",
+    "link": "https://www.eldiario.es/castilla-y-leon/politica/concejal-pp-ayuntamiento-burgos-peineta-psoe-pleno_1_13746622.html",
+    "desc": "El vicealcalde y responsable de Infraestructuras, Juan Manuel Manso, ha reaccionado así tras la aprobación de una proposición de la edil socialista Nuria Barrio, y se ha disculpado tras recriminarle…",
+    "img": "https://static.eldiario.es/clip/6b22378e-e827-4726-8fb6-280ed30ba7ce_16-9-discover-aspect-ratio_default_1158256.jpg",
+    "tipo": "noticia",
+    "pub": 1797600628,
+    "fuente": "eldiario.es · CyL"
+  },
+  {
+    "titulo": "El Ponfeblino volverá a rodar para recibir a los Reyes Magos en Villablino",
+    "link": "https://www.lanuevacronica.com/actualidad/ponfeblino-volvera-rodar-recibir-reyes-magos-en-villablino_208644_102.html",
+    "desc": "a PV 31, el furgón del correo y dos coches de viajeros protagonizarán el primer viaje público del tren tras su restauración",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/59/13/6/los-reyes-magos-llegaran-a-bordo-de-la-historica-locomotora.jpeg",
+    "tipo": "noticia",
+    "pub": 1797600600,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Iberaval bate en once meses todo lo financiado en 2025 y roza los 694 millones en avales",
+    "link": "https://www.elespanol.com/castilla-y-leon/economia/20261218/iberaval-bate-once-meses-financiado-roza-millones-avales/1003744500109_0.html",
+    "desc": "La sociedad de garantía supera los 43.000 socios y sostiene casi 291.200 empleos pese al encarecimiento del dinero y la subida del euríbor. Más información: Iberaval inyecta 552 millones en el…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11428054.jpg?p=c:3171:1783:nowe:364:483/w:1706/h:960&h=whh9yokQ",
+    "tipo": "noticia",
+    "pub": 1797600537,
     "fuente": "El Español · CyL"
   },
   {
-    "titulo": "La Cultural brinda por un año de unidad y éxitos",
-    "link": "https://www.heraldodeleon.es/deportes/cultural/cultural-brinda-ano-unidad-exitos/20261218090341123214.html",
-    "desc": "Natichu Alvarado y el alcalde de León, José Antonio Diez, protagonizan el mensaje de esperanza del tradicional brindis navideño del club, que reunió a jugadores, patrocinadores, representantes…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/18/2026121808571939189.jpg",
+    "titulo": "Sabero estrena dos exposiciones que unen memoria minera y Navidad",
+    "link": "https://www.heraldodeleon.es/cultura/sabero-estrena-dos-exposiciones-que-unen-memoria-minera-tradicion-navidena/20261218142522123288.html",
+    "desc": "El Museo de la Siderurgia y la Minería de Castilla y León inaugura este viernes 18 de diciembre, a las 12.30 horas, las muestras ‘Nueva vida. Piezas donadas’ y ‘Los Belenes de Nieves Aguilera II’.…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/18/2026121814243460224.jpg",
     "tipo": "noticia",
-    "pub": 1797581021,
+    "pub": 1797600322,
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Así salvaron de su secuestro a los muñecos de ganchillo (tenían un chip localizador)",
-    "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/asi-salvaron-secuestro-munecos-ganchillo-tenian-chip-localizador/20261218083414123183.html",
-    "desc": "Los cinco adornos navideños desaparecidos en Villoria de Órbigo pudieron ser recuperados gracias a los dispositivos de seguimiento que llevaban incorporados | La Guardia Civil identificó a un joven…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/18/2026121808322644736.jpg",
+    "titulo": "John Fogerty, cabeza de cartel en Músicos en la Naturaleza 2027",
+    "link": "https://www.eldiario.es/castilla-y-leon/cultura/john-fogerty-cabeza-cartel-musicos-naturaleza-2027_1_13746800.html",
+    "desc": "Músicos en la Naturaleza celebrará su vigésimo aniversario el 3 de julio de 2027 Del riesgo económico a las lluvias torrenciales o las olas de calor: más de 80 festivales de música cancelados este…",
+    "img": "https://static.eldiario.es/clip/409dff28-1db0-4745-afa1-2c6c1ef7efa8_16-9-discover-aspect-ratio_default_0.jpg",
     "tipo": "noticia",
-    "pub": 1797579254,
+    "pub": 1797600187,
+    "fuente": "eldiario.es · CyL"
+  },
+  {
+    "titulo": "Nafti, ante el último partido del año: «Irse de vacaciones con tres puntos es mucho más agradable»",
+    "link": "https://www.elbierzodigital.com/ponferradina-bilbao-athletic-previa-2627/",
+    "desc": "La Ponferradina despide el año este sábado enfrentándose al Bilbao Athletic en El Toralín en el \"peculiar\" horario de la una de la tarde , según la definición del técnico blanquiazul, Mehdi Nafti,…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/11/nafti-quiere-mas-copa-cuando-pasas-rondas-son-recuerdos-que-quedan-para-siempre-el-bierzo-digital-3.jpeg",
+    "tipo": "noticia",
+    "pub": 1797600165,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "¿El mejor roscón de León? Flecha, Rioseco y Campazas, a la final",
+    "link": "https://www.heraldodeleon.es/sabores-de-leon/mejor-roscon-leon-flecha-rioseco-campazas-final/20261218142137123286.html",
+    "desc": "La Facultad de Veterinaria ha acogido este viernes la cata a ciegas de la semifinal del ‘I Concurso del Mejor Roscón de León y provincia’, en la que se han evaluado catorce roscones estilo…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/18/2026121814175542730.jpg",
+    "tipo": "noticia",
+    "pub": 1797600097,
     "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "León afronta un fin de semana de nieve y viento con rachas de 80 km/h",
+    "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/leon-afronta-fin-semana-nieve-viento-rachas-80-km-h/20261218141828123284.html",
+    "desc": "La AEMET activa avisos amarillos para el sábado 19 y el domingo 20 de diciembre en la Cordillera Cantábrica y la meseta leonesa. Las precipitaciones podrán dejar hasta 10 centímetros de nieve por…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/03/09/2026030919305613085.jpg",
+    "tipo": "noticia",
+    "pub": 1797599908,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Tres roscones y un sueño: ser el mejor de León",
+    "link": "https://www.lanuevacronica.com/lnc-culturas/tres-roscones-sueno-ser-mejor-leon_208641_102.html",
+    "desc": "El Flecha, la Panadería Rioseco y la Pastelería Campazas se disputarán el título al mejor roscón de Reyes de León tras superar una semifinal con catorce participantes",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/59/07/6/frame-18roscon.jpeg",
+    "tipo": "noticia",
+    "pub": 1797599647,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Una casa de 1917 descubre nuevas pistas del modernismo en Val de San Lorenzo",
+    "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/casa-1917-descubre-nuevas-pistas-modernismo-leon/20261218141212123269.html",
+    "desc": "AMOLEON presentará este sábado en Val de San Lorenzo los elementos arquitectónicos y ornamentales de una vivienda maragata que podrían acreditar la expansión de este movimiento artístico fuera de la…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/18/2026121814105316287.jpg",
+    "tipo": "noticia",
+    "pub": 1797599532,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Dos detenidos en Ponferrada por sendos robos con fuerza en bares de la ciudad",
+    "link": "https://www.heraldodeleon.es/el-bierzo/dos-detenidos-ponferrada-sendos-robos-fuerza-bares-ciudad/20261218140401123267.html",
+    "desc": "Ambos varones fueron identificados tras diversas gestiones de investigación que resultaron positivas",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/18/2026121814014870698.jpg",
+    "tipo": "noticia",
+    "pub": 1797599041,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "La Monsita Confort abre sus puertas en León con una apuesta por el diseño del hogar",
+    "link": "https://www.lanuevacronica.com/actualidad/monsita-confort-abre-sus-puertas-en-leon-con-apuesta-por-diseno-hogar_208640_102.html",
+    "desc": "El nuevo establecimiento está especializado en cocinas, armarios y mobiliario de baño y ofrece un servicio personalizado para cada cliente",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/58/96/5/monsita3.jpeg",
+    "tipo": "noticia",
+    "pub": 1797598539,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La mejor estudiante de toda España en Ciencias de la Salud es leonesa: Carlota Castañeda Borge",
+    "link": "https://www.lanuevacronica.com/actualidad/mejor-estudiante-toda-espana-en-ciencias-salud-es-leonesa-carlota-castaneda-borge_208639_102.html",
+    "desc": "La joven recibe el Premio Nacional de Fin de Carrera por su brillante expediente en el Doble Grado en Farmacia y Administración y Dirección de Empresas",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/58/97/9/carlotacastaneda.jpeg",
+    "tipo": "noticia",
+    "pub": 1797598446,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "León incopora maquinaria por casi dos millones para proteger sus pueblos de los incendios",
+    "link": "https://www.lanuevacronica.com/actualidad/leon-incopora-maquinaria-por-casi-dos-millones-proteger-sus-pueblos-incendios_208638_102.html",
+    "desc": "La Diputación ha presentado seis nuevos vehículos financiados por la Junta en un acto institucional donde el consejero de presidencia, Luis Miguel González Gago, ha advertido a Courel de que \"las…",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/58/94/6/frame-18incendios.jpeg",
+    "tipo": "noticia",
+    "pub": 1797598412,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "El PSOE lleva a las Cortes la iluminación de los túneles del Porma tras el rechazo de PP y Vox",
+    "link": "https://www.lanuevacronica.com/actualidad/psoe-lleva-cortes-iluminacion-tuneles-porma-rechazo-pp-vox_208637_102.html",
+    "desc": "Los socialistas llevan a las Cortes una iniciativa para reclamar medidas urgentes en los tres túneles de la LE-331 y piden que las obras se liciten en un plazo máximo de un año",
+    "img": "https://www.lanuevacronica.com/uploads/s1/33/33/99/8/img-20260529-wa0014.jpeg",
+    "tipo": "noticia",
+    "pub": 1797598287,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "El ILC 'estrena' arte en Sandoval",
+    "link": "https://www.heraldodeleon.es/cultura/ilc-muestra-ultimas-adquisiciones-sandoval/20261218134846123265.html",
+    "desc": "El edificio de La Panera, anexo al monumento situado a 25 kilómetros de León ciudad, acoge desde este sábado un total de ciento veinte obras de cuarenta y ocho artistas, síntesis de las 443 últimas…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/18/2026121813451455693.jpg",
+    "tipo": "noticia",
+    "pub": 1797598126,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "La avenida Condesa de Sagasta estará cortada este domingo por la Carrera del Pavo",
+    "link": "https://www.lanuevacronica.com/actualidad/avenida-condesa-sagasta-estara-cortada-este-domingo-por-carrera-pavo_208636_102.html",
+    "desc": "La prueba ciclista comenzará a las 11:00 horas y también estará prohibido estacionar en la vía desde la noche del sábado",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/58/93/6/whatsapp-image-2026-12-18-at-13-33-56.jpeg",
+    "tipo": "noticia",
+    "pub": 1797597319,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "UGT reivindica a los extranjeros “como una necesidad económica y social para el futuro de Castilla y León”",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/20261218/ugt-reivindica-extranjeros-necesidad-economica-social-futuro-castilla-leon/1003744499999_0.html",
+    "desc": "El sindicato defiende en el Día Internacional de las Personas Migrantes la aportación de los más de 121.000 trabajadores foráneos afiliados a la Seguridad Social en la comunidad. Más información:…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11248405.jpg?p=w:1706/h:960&h=og9WU9c1",
+    "tipo": "noticia",
+    "pub": 1797597296,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "El Hispánico y el 'pump track' de Puente Castro tendrán nueva iluminación",
+    "link": "https://www.heraldodeleon.es/leon/hispanico-pump-track-puente-castro-tendran-nueva-iluminacion/20261218132449123260.html",
+    "desc": "El Ayuntamiento aprueba un plan de alumbrado para ambas instalaciones deportivas que suma algo más de 56.000 euros",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/10/22/2025102208523260222.jpg",
+    "tipo": "noticia",
+    "pub": 1797596689,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "La Junta Electoral de León archiva la denuncia de Frente Amplio contra Ester Muñoz",
+    "link": "https://www.eldiario.es/castilla-y-leon/politica/junta-electoral-leon-archiva-denuncia-frente-amplio-ester-munoz_1_13746424.html",
+    "desc": "Concluye que mostrar la papeleta del PP el día de las elecciones no constituye un acto de propaganda y no vulnera norma electoral alguna La Junta Electoral Central corrige a la de León y descarta…",
+    "img": "https://static.eldiario.es/clip/5973102e-f7e3-4018-9aba-8353228ca9bd_16-9-discover-aspect-ratio_default_0_x443y253.jpg",
+    "tipo": "noticia",
+    "pub": 1797595943,
+    "fuente": "eldiario.es · CyL"
+  },
+  {
+    "titulo": "Villablino presentará el Ponfeblino el 5 de enero con la llegada de los Reyes Magos",
+    "link": "https://www.elbierzodigital.com/villablino-presentara-el-ponfeblino-el-5-de-enero-con-la-llegada-de-los-reyes-magos/",
+    "desc": "El Ayuntamiento de Villablino presentará oficialmente el Ponfeblino el próximo 5 de enero, coincidiendo con la llegada de los Reyes Magos. Sus Majestades de Oriente llegarán a la estación de…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2025/07/borrador-automatico-el-bierzo-digital-77-scaled.jpg",
+    "tipo": "noticia",
+    "pub": 1797595547,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "Mañueco promete impulsar el acceso de las mujeres a puestos de responsabilidad y la conciliación en Castilla y León",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/salamanca/20261218/manueco-promete-impulsar-acceso-mujeres-puestos-responsabilidad-conciliacion-castilla-leon/1003744499757_0.html",
+    "desc": "El presidente de la Junta asegura que el Ejecutivo autonómico potenciará el emprendimiento femenino, también en el medio rural. Más información: Mañueco defiende la firmeza frente al terrorismo y el…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11427873.jpg?p=c:3945:2221:nowe:0:84/w:1706/h:960&h=GDbMx2GZ",
+    "tipo": "noticia",
+    "pub": 1797594989,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "Detenidos dos hombres en Ponferrada por varios robos con fuerza en comercios y bares",
+    "link": "https://www.elbierzodigital.com/detenidos-dos-hombres-en-ponferrada-por-varios-robos-con-fuerza-en-comercios-y-bares/",
+    "desc": "Agentes de la Policía Nacional y de la Policía Municipal de Ponferrada han detenido a dos varones como presuntos autores de varios robos con fuerza cometidos en establecimientos comerciales y bares…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/detenidos-dos-hombres-en-ponferrada-por-varios-robos-con-fuerza-en-comercios-y-bares-el-bierzo-digital.jpg",
+    "tipo": "noticia",
+    "pub": 1797594191,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "La Guardia Civil rescata a dos repartidores atrapados por la nieve en una pista forestal de La Baña",
+    "link": "https://www.elbierzodigital.com/la-guardia-civil-rescata-a-dos-repartidores-atrapados-por-la-nieve-en-una-pista-forestal-de-la-bana/",
+    "desc": "La Guardia Civil rescató a dos hombres, de 30 y 45 años, que habían quedado atrapados por la nieve cuando circulaban con una furgoneta de reparto por una pista forestal del término municipal de…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/la-guardia-civil-rescata-a-dos-repartidores-atrapados-por-la-nieve-en-una-pista-forestal-de-la-bana-el-bierzo-digital.jpeg",
+    "tipo": "noticia",
+    "pub": 1797594011,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "La Ponferradina estudiará hacer una ampliación de capital para paliar las pérdidas",
+    "link": "https://www.elbierzodigital.com/la-ponferradina-estudiara-hacer-una-ampliacion-de-capital-para-paliar-las-perdidas/",
+    "desc": "La junta general de accionistas de la Ponferradina aprobó este viernes las cuentas del ejercicio 2025-26, que se cerraron con un déficit de 1.592.249 euros después de otra temporada en la que el…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/la-ponferradina-estudiara-hacer-una-ampliacion-de-capital-para-paliar-las-perdidas-el-bierzo-digital-1.jpeg",
+    "tipo": "noticia",
+    "pub": 1797593506,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "Dos detenidos en Valladolid tras asaltar una joyería: maniataron a la empleada y huyeron con un botín en joyas que se han recuperado",
+    "link": "https://www.20minutos.es/castilla-y-leon/valladolid/dos-detenidos-valladolid-tras-asaltar-una-joyeria-maniataron-empleada-huyeron-con-un-botin-joyas-que-se-han-recuperado_7075274_0.html",
+    "desc": "La dependienta sufrió una herida en la cabeza por la que tuvo que ser trasladada a un centro hospitalario. La investigación sigue abierta.",
+    "img": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/18/6b251839a9f8e5-53305304.jpeg",
+    "tipo": "noticia",
+    "pub": 1797593159,
+    "fuente": "20minutos CyL"
+  },
+  {
+    "titulo": "Lucina, 107 años: \"Como de todo, pero me gusta mucho el cocido con un cacho de tocino y un hueso que dé sustancia\"",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/valladolid/20261218/lucina-anos-gusta-cocido-cacho-tocino-hueso-sustancia/1003744499481_0.html",
+    "desc": "La centenaria vallisoletana sigue levantándose cada mañana con una rutina muy clara: asearse, desayunar, peinarse y estar guapa. Más información : Lucina, la bisabuela eterna de 106 años que no…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11094712.jpg?p=c:3599:2026:nowe:296:0/w:1706/h:960&h=ENOjQ8cR",
+    "tipo": "noticia",
+    "pub": 1797591600,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "Luz verde a más de 1,5 millones de euros para la renovación y 'humanización' de la avenida de Madrid en Puente Castro",
+    "link": "https://www.heraldodeleon.es/leon/leon-adjudica-15-millones-renovacion-humanizacion-avenida-madrid/20261218115754123251.html",
+    "desc": "Esta intervención, cofinanciada en un 60% con fondos Europeos, incluye también la restauración del crucero de Puente Castro y cuenta con un plazo de ejecución de un año",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/05/20/2025052014313075052.jpg",
+    "tipo": "noticia",
+    "pub": 1797591474,
+    "fuente": "Heraldo de León · León"
+  },
+  {
+    "titulo": "Los meteorólogos avisan: una Navidad de nieblas y heladas y un invierno de lluvias tras el otoño más cálido desde 1961",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/20261218/meteorologos-avisan-navidad-nieblas-heladas-invierno-lluvias-otono-calido/1003744499675_0.html",
+    "desc": "La Agencia Estatal de Meteorología estima un 70% de probabilidad de que los termómetros superen la media y un 60% de que llueva más de lo habitual en el sur y el oeste. Más información: Los…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11427770.jpg?p=w:1706/h:960&h=07ZKJmMt",
+    "tipo": "noticia",
+    "pub": 1797591341,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "La alcaldesa de Palencia defiende a Page de las críticas de Borja Sanjuán: \"La ideología se demuestra en los gobiernos\"",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/palencia/20261218/alcaldesa-palencia-defiende-page-criticas-borja-sanjuan-ideologia-demuestra-gobiernos/1003744499647_0.html",
+    "desc": "Miriam Andrés asegura que \"las declaraciones, en muchas ocasiones, se presentan como dogmas sin posibilidad de cambiar la vida de las personas\". Más información: La alcaldesa de Palencia, tras la…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11427757.jpg?p=c:2721:1532:nowe:0:30/w:1706/h:960&h=PPLw_LjI",
+    "tipo": "noticia",
+    "pub": 1797591116,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "La Junta de Castilla y León amplía el plazo de resolución del concurso para una segunda televisión",
+    "link": "https://www.eldiario.es/castilla-y-leon/junta-castilla-leon-amplia-plazo-resolucion-concurso-segunda-television_1_13745736.html",
+    "desc": "Las distintas sentencias que anularon las licencias de radio establecían que la Mesa de Evaluación de licencias de comunicación audiovisual estaba mal constituida y aún no se ha nombrado una nueva…",
+    "img": "https://static.eldiario.es/clip/760d680c-3bf6-4464-91d2-1637586a2d31_16-9-discover-aspect-ratio_default_0.jpg",
+    "tipo": "noticia",
+    "pub": 1797590183,
+    "fuente": "eldiario.es · CyL"
+  },
+  {
+    "titulo": "Laciana Digital busca las mejores fotografías del valle en la quinta edición de su concurso",
+    "link": "https://www.elbierzodigital.com/laciana-digital-busca-las-mejores-fotografias-del-valle-en-la-quinta-edicion-de-su-concurso/",
+    "desc": "Laciana Digital y el Ayuntamiento de Villablino han convocado la quinta edición del Concurso de Fotografía Valle de Laciana , una iniciativa que invita a retratar los paisajes, el patrimonio, las…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/laciana-digital-busca-las-mejores-fotografias-del-valle-en-la-quinta-edicion-de-su-concurso-el-bierzo-digital.jpg",
+    "tipo": "noticia",
+    "pub": 1797589061,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "Aemet prevé un invierno más cálido y húmedo de lo normal en Castilla y León tras el otoño más caluroso desde 1961",
+    "link": "https://www.elbierzodigital.com/aemet-preve-un-invierno-mas-calido-y-humedo-de-lo-normal-en-castilla-y-leon-tras-el-otono-mas-caluroso-desde-1961/",
+    "desc": "La Agencia Estatal de Meteorología (Aemet) prevé que el invierno sea más cálido y húmedo de lo habitual en Castilla y León. La probabilidad de que las temperaturas superen los valores de referencia…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/aemet-preve-un-invierno-mas-calido-y-humedo-de-lo-normal-en-castilla-y-leon-tras-el-otono-mas-caluroso-desde-1961-el-bierzo-digital.jpg",
+    "tipo": "noticia",
+    "pub": 1797588656,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "Olegario Ramón denuncia un déficit de más de 200.000 euros en la financiación del CAD y los servicios de Menores",
+    "link": "https://www.elbierzodigital.com/olegario-ramon-denuncia-un-deficit-de-mas-de-200-000-euros-en-la-financiacion-del-cad-y-los-servicios-de-menores/",
+    "desc": "El presidente del Consejo Comarcal del Bierzo, Olegario Ramón, ha mostrado su disconformidad con la financiación prevista por la Junta de Castilla y León para 2027 destinada al Centro de Atención a…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/10/Pleno-del-Consejo-Comarcal-2-el-bierzo-digital.jpeg",
+    "tipo": "noticia",
+    "pub": 1797587868,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "AJE León cita a todo su talento por Navidad y remarca su apuesta por el futuro",
+    "link": "https://www.heraldodeleon.es/leon/aje-leon-cita-todo-talento-navidad-remarca-apuesta-futuro/20261218105154123240.html",
+    "desc": "La asociación celebra su encuentro navideño en la sala Glam con una amplia representación institucional encabezada por el alcalde, José Antonio Diez, el boxeador Antonio Barrul y representantes de…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/18/2026121810441562360.jpg",
+    "tipo": "noticia",
+    "pub": 1797587514,
+    "fuente": "Heraldo de León · León"
+  },
+  {
+    "titulo": "El tiempo dará una pequeña tregua este viernes a la espera de un fin de semana frío y con nieve",
+    "link": "https://www.heraldodeleon.es/leon/tiempo-dara-pequena-tregua-viernes-espera-fin-semana-frio-nieve/20261218092552123217.html",
+    "desc": "En la capital, las máximas podrían situarse cerca de los diez grados, acompañadas de cielos mayormente nublados durante la jornada de hoy",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/01/18/2025011808474365386.jpg",
+    "tipo": "noticia",
+    "pub": 1797582352,
+    "fuente": "Heraldo de León · León"
+  },
+  {
+    "titulo": "Bernardo García Angulo, la apuesta de UPL para evitar las primarias en León",
+    "link": "https://www.heraldodeleon.es/leon/bernardo-garcia-angulo-apuesta-upl-evitar-primarias-leon/20261218092452123216.html",
+    "desc": "La dirección leonesista apuesta por una candidatura de consenso para las municipales de 2027, mientras Enrique Valdeón mantiene su intención de competir | Sheila Fernández, otra de las posibles…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/18/2026121809300337850.jpg",
+    "tipo": "noticia",
+    "pub": 1797582292,
+    "fuente": "Heraldo de León · León"
   },
   {
     "titulo": "Salamanca se adelanta a la Nochevieja y celebra su Fin de Año con miles de jóvenes",
     "link": "https://www.20minutos.es/castilla-y-leon/salamanca/salamanca-se-adelanta-nochevieja-celebra-su-fin-ano-con-miles-jovenes_7075096_0.html",
     "desc": "La Plaza Mayor de Salamanca ha vuelto a despedir con dos semanas de antelación, entre actuaciones musicales y las tradicionales doce gominolas en lugar de las uvas.",
-    "img": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/18/6b24de5bbac9a0-33243282.jpeg",
+    "img": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/18/6b24e5131187d5-49279089.png",
     "tipo": "noticia",
     "pub": 1797578883,
     "fuente": "20minutos CyL"
   },
   {
-    "titulo": "León busca un nuevo impulso al Mercado del Conde Luna de la capital y vuelve a sacar a concurso siete puestos aún vacantes",
+    "titulo": "El Mercado del Conde Luna saca a concurso siete puestos aún vacantes en busca de impulso",
     "link": "https://www.heraldodeleon.es/leon/leon-busca-nuevo-impulso-mercado-conde-luna-vuelve-sacar-concurso-siete-puestos-vacantes/20261218080506123181.html",
     "desc": "El Ayuntamiento prevé publicar el nuevo pliego a comienzos de 2027, tras adjudicar once de los 18 espacios ofertados en la convocatoria anterior | Los locales disponibles tienen superficies de entre…",
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/18/2026121808023359647.jpg",
     "tipo": "noticia",
     "pub": 1797577506,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Zuriñe (41), dueña de una marca de ropa, en un concurso: “Para comprar la furgoneta adaptada de mi hijo necesito 59.000 €\"",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/valladolid/20261218/zurine-duena-marca-ropa-concurso-comprar-furgoneta-adaptada-hijo-necesito-eur-trt/1003744497619_0.html",
-    "desc": "Nacida en Berriz (Bizkaia) suma siete años viviendo en Aldeamayor de San Martín (Valladolid) y participa en el programa. Su hijo Ibai padece HIBCH. Más información: Ana, la pescadera vallisoletana…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11426551.jpg?p=w:1706/h:960&h=pXsY83n0",
-    "tipo": "noticia",
-    "pub": 1797573600,
-    "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "Guzmán Gómez, alcalde de Medina del Campo: \"Nadie se va a aburrir en Navidad porque la actividad es frenética\"",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/valladolid/20261218/guzman-gomez-alcalde-medina-campo-nadie-va-aburrir-navidad-actividad-frenetica/1003744493820_0.html",
-    "desc": "La peculiar y singular cabalgata de los Pajes con sus animales, entre ellos los camellos, es la principal seña de identidad de estas fechas en la localidad. Más información: Belenes vivientes,…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11424978.jpg?p=w:1706/h:960&h=qxH_14jW",
-    "tipo": "noticia",
-    "pub": 1797573600,
-    "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "Ignacio (50), lotero: \"En los últimos días la gente busca los números raros y el 13, que se consiguen mal\"",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/zamora/20261218/ignacio-lotero-ultimos-dias-gente-busca-numeros-raros-consiguen-mal-trt/1003744497408_0.html",
-    "desc": "Los loteros zamoranos encaran la recta final de la Lotería de Navidad al tiempo que reclaman una revisión de sus márgenes de comisión. Más información: Marcos (43), lotero que gana 90 céntimos por…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11426429.jpg?p=c:3462:1948:nowe:361:253/w:1706/h:960&h=DQEk9Lux",
-    "tipo": "noticia",
-    "pub": 1797573600,
-    "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "Carlos, ganadero de 31 años con 12 de experiencia: “Se puede trabajar y prosperar en el campo. No es una ruina”",
-    "link": "https://www.elespanol.com/castilla-y-leon/economia/el-campo/20261218/carlos-ganadero-anos-experiencia-puede-trabajar-prosperar-campo-no-ruina-trt/1003744492797_0.html",
-    "desc": "El vallisoletano recibía, a principios del mes de noviembre, un gran galardón. Mirando al futuro quiere “seguir en la misma línea”. Más información: Carlos triunfa por llevar la ganadería de razas…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11423509.jpg?p=w:1706/h:960&h=QPL3HHaF",
-    "tipo": "noticia",
-    "pub": 1797573600,
-    "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "Astorga, una Navidad para dejarse llevar por la ilusión",
-    "link": "https://www.lanuevacronica.com/especiales/astorga-navidad-dejarse-llevar-por-ilusion_208467_102.html",
-    "desc": "La ciudad bimilenaria disfruta de una programación repleta de música, magia, deporte y solidaridad en la que no faltarán las visitas de Papá Noel y los Reyes Magos",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/55/04/8/whatsapp-image-2026-12-16-at-12-31-56.jpeg",
-    "tipo": "noticia",
-    "pub": 1797566400,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "La Bañeza, una Navidad que brilla con luz propia y mucha magia",
-    "link": "https://www.lanuevacronica.com/especiales/baneza-navidad-brilla-con-luz-propia-mucha-magia_208505_102.html",
-    "desc": "Cerca de medio millón de luces iluminan una ciudad que disfrutará hasta el 9 de enero de una amplia programación cultural, deportiva y festiva, con siete propuestas de ilusionismo",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/38/29/1/encendido-navideno-de-la-baneza-17.jpeg",
-    "tipo": "noticia",
-    "pub": 1797566400,
-    "fuente": "La Nueva Crónica"
+    "fuente": "Heraldo de León · León"
   },
   {
     "titulo": "En tiempos de guerra",
@@ -105,18 +501,9 @@
     "img": null,
     "tipo": "opinion",
     "pub": 1797566100,
-    "fuente": "La Nueva Crónica",
+    "fuente": "La Nueva Crónica · Opinión",
     "autor": "Jesús Coca Aguilera",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/09/70/3/jesus-coca-03-08-23.jpeg"
-  },
-  {
-    "titulo": "Valencia de Don Juan, una Navidad en la que la magia sale al encuentro de la ilusión",
-    "link": "https://www.lanuevacronica.com/especiales/valencia-don-juan-navidad-en-magia-sale-encuentro-ilusion_208514_102.html",
-    "desc": "Cinco espectáculos de ilusionismo, el Jardín Mágico, la pista de hielo y numerosas actividades familiares protagonizan las fiestas navideñas en la ciudad coyantina",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/58/12/9/valencia-de-don-juan-una-navidad-en-la-que-la-magia-sale-al-encuentro-de-la-ilusion.jpeg",
-    "tipo": "noticia",
-    "pub": 1797565500,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "Réquiem por un jardín oculto",
@@ -125,72 +512,9 @@
     "img": null,
     "tipo": "opinion",
     "pub": 1797565200,
-    "fuente": "La Nueva Crónica",
+    "fuente": "La Nueva Crónica · Opinión",
     "autor": "José Álvarez Guerra",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/31/7/jose-alvarez-guerrab.jpeg"
-  },
-  {
-    "titulo": "Villadangos despliega su lado más mágico",
-    "link": "https://www.lanuevacronica.com/especiales/villadangos-despliega-su-lado-mas-magico_208567_102.html",
-    "desc": "El festival 'Vive la Magia', la música, el teatro y los títeres vertebran un programa que recorrerá las tres localidades hasta el 6 de enero",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/57/55/6/nelo-y-su-espectaculo-las-formulas-del-asombro-este-domingo.png",
-    "tipo": "noticia",
-    "pub": 1797564900,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Papá Noel, juegos y chocolatadas en Chozas de Abajo",
-    "link": "https://www.lanuevacronica.com/especiales/papa-noel-juegos-chocolatadas-en-chozas-abajo_208565_102.html",
-    "desc": "El Ayuntamiento organiza actividades infantiles en Villar de Mazarife y Cembranos con hinchables, globoflexia, pintacaras y cuentacuentos",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/57/52/7/papa-noel-visitara-villar-de-mazarife-el-dia-21-y-cembranos-el-22-con-hinchables-y-chocolatadas-saul-aren.jpeg",
-    "tipo": "noticia",
-    "pub": 1797564900,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Planes para todos e ilusión en cada rincón en Valverde de la Virgen",
-    "link": "https://www.lanuevacronica.com/especiales/planes-todos-ilusion-en-cada-rincon-en-valverde-virgen_208566_102.html",
-    "desc": "La pista de hielo, el Christmas Park y un amplio programa cultural y deportiva para estas fiestas",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/57/54/5/las-san-silvestres-de-la-virgen-y-montejos-ponen-el-acento-deportivo-ayto-valverde.jpeg",
-    "tipo": "noticia",
-    "pub": 1797564600,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Entre villancicos, carreras y mucha magia en Valdefresno",
-    "link": "https://www.lanuevacronica.com/especiales/entre-villancicos-carreras-mucha-magia-en-valdefresno_208564_102.html",
-    "desc": "Combina música, actividades infantiles, deporte solidario y espectáculos para todos los públicos",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/57/51/4/el-coro-de-la-sobarriba-mantiene-su-tradicional-encuentro-musical-ayto-valdefresno.jpeg",
-    "tipo": "noticia",
-    "pub": 1797564600,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Un toque de magia, otro de música y 19 pueblos por visitar en Villamanín",
-    "link": "https://www.lanuevacronica.com/especiales/toque-magia-otro-musica-19-pueblos-por-visitar-en-villamanin_208563_102.html",
-    "desc": "Talleres infantiles, espectáculos, fiesta après-ski y la tradicional cabalgata de Reyes dan forma al programa",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/57/50/1/imagen-de-la-plaza-decorada-en-las-navidades-del-pasado-ano-ayto-villamanin.jpeg",
-    "tipo": "noticia",
-    "pub": 1797564600,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Una Navidad con tradición, música, magia y tractores en Santa María del Páramo",
-    "link": "https://www.lanuevacronica.com/especiales/navidad-con-tradicion-musica-magia-tractores-en-santa-maria-paramo_208499_102.html",
-    "desc": "El Ayuntamiento ofrece una amplia programación hasta el 10 de enero en la que destacan la ruta de peñas, los espectáculos infantiles, las citas deportivas y la tradicional cabalgata de Reyes",
-    "img": "https://www.lanuevacronica.com/uploads/s1/26/76/09/7/tractorada-navidena-santa-maria-paramo.jpeg",
-    "tipo": "noticia",
-    "pub": 1797564600,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Fresno de la Vega, una Navidad entre magia, talento y tradición",
-    "link": "https://www.lanuevacronica.com/especiales/fresno-vega-navidad-entre-magia-talento-tradicion_208462_102.html",
-    "desc": "El municipio del sur de León ofrece una amplia programación hasta el 6 de enero en la que destacan los concursos de fachadas y talentos, la San Silvestre solidaria y las comidas populares",
-    "img": "https://www.lanuevacronica.com/uploads/s1/26/59/22/8/actos-navidenos-para-todos-los-gustos-repletos-de-diversion-fresno-de-la-vega.jpeg",
-    "tipo": "noticia",
-    "pub": 1797564300,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "Lo que sobra de la extra",
@@ -199,27 +523,9 @@
     "img": null,
     "tipo": "opinion",
     "pub": 1797564000,
-    "fuente": "La Nueva Crónica",
+    "fuente": "La Nueva Crónica · Opinión",
     "autor": "Juan Pablo García Valadés",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/84/05/5/juan-pablo-garcia-valades-3.jpeg"
-  },
-  {
-    "titulo": "Entre ramos, juguetes y magia en Carrizo",
-    "link": "https://www.lanuevacronica.com/especiales/entre-ramos-juguetes-magia-en-carrizo_208562_102.html",
-    "desc": "Despliega una programación que combina deporte, actividades infantiles, espectáculos y costumbres populares",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/57/48/1/magia-por-un-tubo-del-manchego-carlos-rubio-llegara-el-dia-de-navidad.jpeg",
-    "tipo": "noticia",
-    "pub": 1797564000,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "La magia y las tradiciones iluminan la Navidad de Gordoncillo",
-    "link": "https://www.lanuevacronica.com/especiales/magia-tradiciones-iluminan-navidad-gordoncillo_208472_102.html",
-    "desc": "El concurso de fachadas y balcones, el espectáculo de Max Verdié y la llegada de los Reyes Magos centran las celebraciones navideñas en el municipio",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/55/13/6/la-magia-y-las-tradiciones-iluminan-la-navidad-de-gordoncillo.jpeg",
-    "tipo": "noticia",
-    "pub": 1797564000,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "Agroalimentación",
@@ -231,6 +537,15 @@
     "fuente": "La Nueva Crónica · Opinión",
     "autor": "José Antonio Turrado",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/06/54/5/foto-turrado-cronica-nueva.jpeg"
+  },
+  {
+    "titulo": "La viñeta de Cantón",
+    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_208601_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797562800,
+    "fuente": "La Nueva Crónica · Opinión"
   },
   {
     "titulo": "Prueba de agudeza: despeje las X",
@@ -252,24 +567,6 @@
     "fuente": "La Nueva Crónica · Opinión"
   },
   {
-    "titulo": "La viñeta de Cantón",
-    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_208601_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797562800,
-    "fuente": "La Nueva Crónica · Opinión"
-  },
-  {
-    "titulo": "Santa María del Páramo programa más de tres semanas de actividades",
-    "link": "https://www.heraldodeleon.es/comarcas/paramo/santa-maria-paramo-programa-mas-tres-semanas-actividades-navidenas/20261217201353123179.html",
-    "desc": "El municipio desarrollará entre el 19 de diciembre y el 10 de enero una agenda con música, magia, actividades infantiles, competiciones deportivas, exposiciones y propuestas solidarias para todos…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/17/2026121720124439042.jpg",
-    "tipo": "noticia",
-    "pub": 1797534833,
-    "fuente": "Heraldo de León"
-  },
-  {
     "titulo": "El caso Fuentona continúa bajo secreto judicial siete meses después de los registros en el Ayuntamiento de Soria",
     "link": "https://www.eldiario.es/castilla-y-leon/tribunales/caso-fuentona-continua-secreto-judicial-siete-meses-despues-registros-ayuntamiento-soria_1_13745224.html",
     "desc": "El juzgado amplía la medida hasta el 22 de enero de 2027 al considerar que la complejidad de las diligencias impide cerrar la investigación y que su difusión podría perjudicarla El juez de…",
@@ -288,103 +585,22 @@
     "fuente": "eldiario.es · CyL"
   },
   {
-    "titulo": "Centristas reclama cubrir y climatizar la piscina olímpica de San Andrés del Rabanedo",
-    "link": "https://www.heraldodeleon.es/alfoz/san-andres-rabanedo/centristas-reclama-cubrir-climatizar-piscina-olimpica-san-andres/20261217194736123177.html",
-    "desc": "Juan Carlos Fernández pide a la alcaldesa, Ana María Fernández Caurel, que recupere un proyecto planteado hace casi 20 años y busque financiación del Consejo Superior de Deportes y de la iniciativa…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/05/23/2025052313070856335.jpg",
-    "tipo": "noticia",
-    "pub": 1797533256,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Ingresa en prisión el joven detenido por la muerte de Álvaro Pérez en Ciudad Rodrigo",
-    "link": "https://www.eldiario.es/castilla-y-leon/provincias/salamanca/ingresa-prision-joven-detenido-muerte-alvaro-perez-ciudad-rodrigo_1_13745142.html",
-    "desc": "La causa está abierta por un delito de homicidio-asesinato a falta de la calificación definitiva del delito que se imputa Detenido un hombre por la muerte de Álvaro Pérez en Ciudad Rodrigo casi dos…",
-    "img": "https://static.eldiario.es/clip/5d830d0a-d28e-481b-872b-941d7a536de5_16-9-discover-aspect-ratio_default_0.jpg",
-    "tipo": "noticia",
-    "pub": 1797532538,
-    "fuente": "eldiario.es · CyL"
-  },
-  {
-    "titulo": "Sariegos aprueba un presupuesto de siete millones de euros sin deuda para 2027",
-    "link": "https://www.heraldodeleon.es/alfoz/sariegos/sariegos-aprueba-presupuesto-siete-millones-deuda-2027/20261217192520123176.html",
-    "desc": "El Ayuntamiento eleva un 27,27% sus cuentas respecto al inicio del mandato y reserva más de 3,78 millones para servicios básicos, con especial protagonismo de la pavimentación de calles, que…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/17/2026121719242214566.jpg",
-    "tipo": "noticia",
-    "pub": 1797531920,
-    "fuente": "Heraldo de León"
-  },
-  {
     "titulo": "La Diputación corrige en pleno las bases del Fondo de Concertación 2026",
     "link": "https://www.heraldodeleon.es/leon/diputacion-corrige-pleno-bases-fondo-concertacion-2026/20261217191359123174.html",
     "desc": "El pleno extraordinario aprueba por unanimidad corregir las bases del Fondo de Concertación 2026 y abre un nuevo plazo de 15 días para que los municipios que quedaron fuera puedan solicitar las ayudas",
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/17/2026121719122124889.jpg",
     "tipo": "noticia",
     "pub": 1797531239,
-    "fuente": "Heraldo de León"
+    "fuente": "Heraldo de León · León"
   },
   {
-    "titulo": "San Juan de Dios de León reclama más humanidad y escucha en la atención sanitaria",
+    "titulo": "San Juan de Dios de León reclama más humanidad y escucha en la sanidad",
     "link": "https://www.heraldodeleon.es/leon/san-juan-dios-leon-reclama-mas-humanidad-escucha-atencion-sanitaria/20261217185905123171.html",
     "desc": "El hospital organiza una jornada con la experta Amparo Medina para reivindicar el valor del acompañamiento, la dignidad y el buen trato a pacientes y familiares frente a la presión asistencial y la…",
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/17/2026121718574452524.jpg",
     "tipo": "noticia",
     "pub": 1797530345,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Mañueco reafirma la apuesta de la Junta por mejorar la atención a niños con cáncer con la tecnología más avanzada",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/20261217/manueco-reafirma-apuesta-junta-mejorar-atencion-ninos-cancer-tecnologia-avanzada/1003744499056_0.html",
-    "desc": "El Ejecutivo autonómico va a seguir reforzando la red asistencial para niños y adolescentes con cáncer con medicina personalizada de precisión. Más información: Mañueco se compromete a una…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11427395.jpg?p=w:1706/h:960&h=RdaYB16w",
-    "tipo": "noticia",
-    "pub": 1797529430,
-    "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "Ernesto Monsalve lleva la historia de la música de Atapuerca al siglo XXI a León",
-    "link": "https://www.heraldodeleon.es/cultura/ernesto-monsalve-lleva-historia-musica-atapuerca-siglo-xxi-leon/20261217183857123167.html",
-    "desc": "El director del programa ‘Historia de la música’ de Radio Clásica presenta este viernes, 18 de diciembre, su nuevo libro en El Corte Inglés, acompañado por Teresa Bermejo, directora del…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/17/2026121719042558440.jpg",
-    "tipo": "noticia",
-    "pub": 1797529137,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Ya es Navidad en Los Andes",
-    "link": "https://www.elbierzodigital.com/ya-es-navidad-en-los-andes/",
-    "desc": "Más allá del camino de luces o la torre de la Encina, Ponferrada tiene otro punto de interés para los amantes de la decoración navideña (en este caso, para cualquier celebración que se precie): la…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/ya-es-navidad-en-los-andes-el-bierzo-digital.jpeg",
-    "tipo": "noticia",
-    "pub": 1797528198,
-    "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "Una caravana de ASTRA TV recorre 80 pueblos de León para mejorar la señal de televisión",
-    "link": "https://www.heraldodeleon.es/economia/caravana-astra-tv-recorre-80-pueblos-leon-mejorar-senal-television/20261217181050123165.html",
-    "desc": "La campaña informativa, que se desarrolla hasta el 22 de diciembre, visita localidades como Cistierna, Cacabelos, Fabero, Villafranca del Bierzo y Sahagún para presentar la recepción de la TDT por…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/17/2026121718100231093.jpg",
-    "tipo": "noticia",
-    "pub": 1797527450,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "La Junta Electoral Central desestima la denuncia de Frente Amplio contra Ester Muñoz por exhibir una papeleta del PP",
-    "link": "https://www.elbierzodigital.com/la-junta-electoral-central-desestima-la-denuncia-de-frente-amplio-contra-ester-munoz-por-exhibir-una-papeleta-del-pp/",
-    "desc": "La Junta Electoral Central ha desestimado la denuncia presentada por Frente Amplio contra la diputada leonesa y portavoz del Grupo Popular en el Congreso, Ester Muñoz , por publicar en la jornada de…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/11/frente-amplio-denuncia-a-ester-munoz-por-una-publicacion-con-la-papeleta-del-pp-durante-la-votacion-el-bierzo-digital-1.jpeg",
-    "tipo": "noticia",
-    "pub": 1797527439,
-    "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "El Clínica Ponferrada SDP quiere completar el pleno de diciembre ante el Estudiantes",
-    "link": "https://www.elbierzodigital.com/el-clinica-ponferrada-sdp-quiere-completar-el-pleno-de-diciembre-ante-el-estudiantes/",
-    "desc": "El Clínica Ponferrada SDP afronta este sábado (Lydia Valentín, 19.30 horas) el último partido del año en Segunda FEB con un objetivo claro: ganar al Movistar Estudiantes para completar el 3 de 3 en…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/el-clinica-ponferrada-sdp-quiere-completar-el-pleno-de-diciembre-ante-el-estudiantes-el-bierzo-digital.jpeg",
-    "tipo": "noticia",
-    "pub": 1797526994,
-    "fuente": "El Bierzo Digital"
+    "fuente": "Heraldo de León · León"
   },
   {
     "titulo": "La Catedral de Burgos termina la restauración del sepulcro del arcediano Fuente Pelayo y halla una cámara debajo",
@@ -396,220 +612,13 @@
     "fuente": "20minutos CyL"
   },
   {
-    "titulo": "La magia de la Navidad está en Librán",
-    "link": "https://www.heraldodeleon.es/el-bierzo/magia-navidad-libran/20261217084426123051.html",
-    "desc": "Cientos de personas se acercan estos días a esta pequeña localidad de Toreno para descubrir una decoración luminosa que ha convertido sus calles en uno de los grandes atractivos navideños de El…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/17/2026121708403731795.jpg",
-    "tipo": "noticia",
-    "pub": 1797525866,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "HM Hospitales seguirá cuidando de la Cultural por undécima temporada consecutiva",
-    "link": "https://www.heraldodeleon.es/deportes/cultural/hm-hospitales-seguira-cuidando-cultural-undecima-temporada-consecutiva/20261217173502123163.html",
-    "desc": "El grupo sanitario renueva su acuerdo con el club leonés y pondrá a disposición de la plantilla los especialistas y medios tecnológicos de HM San Francisco y HM Regla para prevenir lesiones,…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/17/2026121717333176418.jpg",
-    "tipo": "noticia",
-    "pub": 1797525302,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "San Andrés de Montejos licita por 130.000 euros la segunda fase de su cubierta",
-    "link": "https://www.heraldodeleon.es/el-bierzo/san-andres-montejos-licita-130000-euros-segunda-fase-cubierta/20261217172750123161.html",
-    "desc": "El Ayuntamiento de Ponferrada financiará la actuación con la colaboración de la Junta de Castilla y León | Los trabajos, que comenzarán después de Navidad, permitirán completar la techumbre de la…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/17/2026121717245615639.jpg",
-    "tipo": "noticia",
-    "pub": 1797524870,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Prisión provisional y sin fianza para el joven detenido por el crimen de Álvaro: Ciudad Rodrigo pide justicia",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/salamanca/20261217/prision-provisional-sin-fianza-arrestado-crimen-joven-alvaro-ciudad-rodrigo-pide-justicia/1003744498788_0.html",
-    "desc": "La causa continúa abierta por homicidio o asesinato tras permanecer meses bajo investigación por la muerte violenta del joven. Más información: Detienen a un sospechoso por la muerte hace dos años…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11427239.jpg?p=c:1946:1094:nowe:0:36/w:1706/h:960&h=tLN4I5CZ",
-    "tipo": "noticia",
-    "pub": 1797523549,
-    "fuente": "El Español · CyL"
-  },
-  {
     "titulo": "La Junta Electoral exonera a Ester Muñoz y descarta trasladar el caso a Fiscalía",
     "link": "https://www.heraldodeleon.es/leon/junta-electoral-exonera-ester-munoz-descarta-trasladar-caso-fiscalia/20261217165828123159.html",
     "desc": "El organismo electoral resuelve el recurso presentado por la portavoz del PP en el Congreso tras la denuncia de Frente Amplio por una fotografía publicada en X durante la jornada electoral del 29 de…",
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/29/2026112912312496197.jpg",
     "tipo": "noticia",
     "pub": 1797523108,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "La Junta Electoral no ve delito en el tuit de Ester Muñoz con la papeleta del PP el 29-N pero abre la vía sancionadora",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/leon/20261217/junta-electoral-no-ve-delito-tuit-ester-munoz-papeleta-pp-abre-via-sancionadora/1003744498097_0.html",
-    "desc": "El organismo considera que el mensaje \"no contiene una petición expresa de voto, ni eslóganes de campaña, ni forma parte de una estrategia organizada\". Más información: Ester Muñoz defiende a…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11427213.jpg?p=c:926:520:nowe:0:54/w:1706/h:960&h=JnR8XEj5",
-    "tipo": "noticia",
-    "pub": 1797522858,
-    "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "La Cabra Mecánica actuará el 26 de diciembre en la Sala H de Ponferrada",
-    "link": "https://www.elbierzodigital.com/la-cabra-mecanica-actuara-el-26-de-diciembre-en-la-sala-h-de-ponferrada/",
-    "desc": "La Cabra Mecánica recalará en Ponferrada el próximo sábado 26 de diciembre con un concierto en la Sala H. La formación liderada por Lichis continúa recorriendo salas, festivales y ciclos culturales…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/la-cabra-mecanica-actuara-el-26-de-diciembre-en-la-sala-h-de-ponferrada-el-bierzo-digital.jpg",
-    "tipo": "noticia",
-    "pub": 1797522804,
-    "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "La Orquesta Sinfónica de Ponferrada y del Bierzo ofrecerá su concierto de Navidad con la soprano Inés Ananda",
-    "link": "https://www.elbierzodigital.com/la-orquesta-sinfonica-de-ponferrada-y-del-bierzo-ofrecera-su-concierto-de-navidad-con-la-soprano-ines-ananda/",
-    "desc": "La Orquesta Sinfónica de Ponferrada y del Bierzo celebrará su tradicional concierto de Navidad el próximo 26 de diciembre, a las 20.00 horas, en el Teatro Bergidum. La actuación, que tiene las…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/la-orquesta-sinfonica-de-ponferrada-y-del-bierzo-ofrecera-su-concierto-de-navidad-con-la-soprano-ines-ananda-el-bierzo-digital-1.jpeg",
-    "tipo": "noticia",
-    "pub": 1797522443,
-    "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "La Gasbi homenajea a los 63 profesionales jubilados durante 2026",
-    "link": "https://www.elbierzodigital.com/la-gasbi-homenajea-a-los-63-profesionales-jubilados-durante-2026/",
-    "desc": "La Gerencia de Asistencia Sanitaria del Bierzo (Gasbi) ha rendido homenaje a los 63 profesionales que se han jubilado durante 2026 tras desarrollar su trayectoria laboral en el Área de Salud del…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/la-gasbi-homenajea-a-los-63-profesionales-jubilados-durante-2026-el-bierzo-digital.jpg",
-    "tipo": "noticia",
-    "pub": 1797522003,
-    "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "Bembibre pondrá a la venta el 29 de diciembre las entradas para la cena del Festival del Botillo",
-    "link": "https://www.elbierzodigital.com/bembibre-pondra-a-la-venta-el-29-de-diciembre-las-entradas-para-la-cena-del-festival-del-botillo/",
-    "desc": "La Concejalía de Cultura, Fiestas, Turismo y Comercio del Ayuntamiento de Bembibre abrirá el próximo martes 29 de diciembre el plazo para adquirir las localidades de la cena de gala del LIV Festival…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2024/02/IMG-20240203-WA0098-e1767783885416.jpg",
-    "tipo": "noticia",
-    "pub": 1797521699,
-    "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "El Centro Mola aplaza la celebración de Centroland por el mal tiempo",
-    "link": "https://www.elbierzodigital.com/el-centro-mola-aplaza-la-celebracion-de-centroland-por-el-mal-tiempo/",
-    "desc": "La asociación de comercio El Centro Mola anunció este jueves que la celebración de Centroland, prevista para el viernes y el sábado en las calles del centro de Ponferrada, queda aplazada por las…",
-    "img": null,
-    "tipo": "noticia",
-    "pub": 1797521056,
-    "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "La Junta destina 632.000 euros a renovar el polígono de León y Onzonilla",
-    "link": "https://www.heraldodeleon.es/leon/junta-destina-632000-euros-renovar-poligono-leon-onzonilla/20261217145803123141.html",
-    "desc": "La subvención autonómica permitirá mejorar el pavimento, el alumbrado y la organización del aparcamiento en un recinto empresarial que reúne a más de 130 compañías y que aspira a incorporar otras 90",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/06/18/2025061811134020290.jpg",
-    "tipo": "noticia",
-    "pub": 1797515883,
     "fuente": "Heraldo de León · León"
-  },
-  {
-    "titulo": "José Antonio Diez y Adrián Barbón refuerzan los vínculos entre León y el Principado de Asturias",
-    "link": "https://www.heraldodeleon.es/leon/jose-antonio-diez-adrian-barbon-refuerzan-vinculos-entre-leon-asturias/20261217145031123140.html",
-    "desc": "El alcalde de la capital leonesa visita la sede de la Presidencia del Principado, en Oviedo, donde mantiene una reunión institucional con el presidente asturiano y le entrega un ramo leonés como…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/17/2026121714483758458.jpg",
-    "tipo": "noticia",
-    "pub": 1797515431,
-    "fuente": "Heraldo de León · León"
-  },
-  {
-    "titulo": "El Juzgado niega a Alfonso Basterra el permiso de salida de la cárcel de Topas",
-    "link": "https://www.eldiario.es/castilla-y-leon/tribunales/juzgado-niega-alfonso-basterra-permiso-salida-carcel-topas_1_13744185.html",
-    "desc": "El magistrado determina que el aval externo presentado por el interno es insuficiente para garantizar el adecuado desarrollo de la salida El Supremo avala las condenas de entre 20 y 24 años de…",
-    "img": "https://static.eldiario.es/clip/263e16bc-fc2e-4d7f-a50e-d2c1b3329bd9_16-9-discover-aspect-ratio_default_0_x1169y802.jpg",
-    "tipo": "noticia",
-    "pub": 1797514536,
-    "fuente": "eldiario.es · CyL"
-  },
-  {
-    "titulo": "León afronta 316.000 viajes por Navidad con un dispositivo especial de Tráfico",
-    "link": "https://www.heraldodeleon.es/leon/leon-afronta-316000-viajes-navidad-dispositivo-especial-trafico/20261217142938123133.html",
-    "desc": "La DGT activa este viernes a las 15.00 horas un operativo que se prolongará hasta el 6 de enero | La N-630 tendrá un carril cortado en Villamanín y circulación regulada por semáforos, mientras que…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/02/02/2026020214045461995.jpg",
-    "tipo": "noticia",
-    "pub": 1797514178,
-    "fuente": "Heraldo de León · León"
-  },
-  {
-    "titulo": "La Justicia anula por segunda vez el Reglamento de la DO Rueda de vino que impuso Vox en 2023",
-    "link": "https://www.eldiario.es/castilla-y-leon/tribunales/justicia-anula-segunda-vez-reglamento-do-rueda-vino-impuso-vox-2023_1_13743745.html",
-    "desc": "El Consejo Consultivo ya advirtió de la falta de garantías del procedimiento reglamentario y de la necesidad de iniciar un nuevo procedimiento, algo que no tuvo en cuenta la Consejería de…",
-    "img": "https://static.eldiario.es/clip/8abec05d-ce72-4a84-9414-114720bbf630_16-9-discover-aspect-ratio_default_0.jpg",
-    "tipo": "noticia",
-    "pub": 1797513062,
-    "fuente": "eldiario.es · CyL"
-  },
-  {
-    "titulo": "La Junta de Castilla y León asegura que los cineastas subvencionados no están afectados por la paralización del Constitucional",
-    "link": "https://www.eldiario.es/castilla-y-leon/politica/junta-castilla-leon-asegura-cineastas-subvencionados-no-afectados-paralizacion-constitucional_1_13743660.html",
-    "desc": "El portavoz del Gobierno autonómico, Carlos Fernández Carriedo, ha admitido después que se estudia si se podrá hacer efectivo el pago El Constitucional paraliza los requisitos ideológicos de Vox…",
-    "img": "https://static.eldiario.es/clip/608f569e-11a9-46ee-a002-db0607dcd29d_16-9-discover-aspect-ratio_default_0_x1084y292.jpg",
-    "tipo": "noticia",
-    "pub": 1797510535,
-    "fuente": "eldiario.es · CyL"
-  },
-  {
-    "titulo": "Los empresarios leoneses alertan de la necesidad de más inmigrantes para sostener la actividad",
-    "link": "https://www.heraldodeleon.es/leon/empresarios-leoneses-alertan-urgencia-incorporar-inmigrantes/20261217131910123125.html",
-    "desc": "FELE y ALEOP reclaman procedimientos más rápidos y garantías jurídicas para contratar trabajadores extranjeros ante la falta de personal en sectores esenciales | La patronal advierte de que atraer…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/17/2026121713182079244.jpg",
-    "tipo": "noticia",
-    "pub": 1797509950,
-    "fuente": "Heraldo de León · León"
-  },
-  {
-    "titulo": "El Orfeón Leonés y el Coro Vegazana llenan San Marcelo de villancicos",
-    "link": "https://www.heraldodeleon.es/leon/orfeon-leones-coro-vegazana-llenan-san-marcelo-villancicos/20261217131435123123.html",
-    "desc": "El doble concierto de los coro leoneses tendrá lugar el próximo sábado&nbsp;a partir de las 13:00 horas bajo la dirección de Jaime Palomero y con el pianista Jorge Martínez",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/17/2026121713141113332.jpg",
-    "tipo": "noticia",
-    "pub": 1797509675,
-    "fuente": "Heraldo de León · León"
-  },
-  {
-    "titulo": "La Junta de Castilla y León destina 40 millones de euros al desarrollo de nuevo suelo industrial",
-    "link": "https://www.eldiario.es/castilla-y-leon/politica/junta-castilla-leon-destina-40-millones-euros-desarrollo-nuevo-suelo-industrial_1_13743566.html",
-    "desc": "Entre las actuaciones previstas se encuentran la adquisición y gestión de suelo, la redacción de instrumentos de ordenación del territorio o el planeamiento y gestión urbanística La Junta de…",
-    "img": "https://static.eldiario.es/clip/84b72dd7-d8aa-4da0-8a3c-e8a3501ed993_16-9-discover-aspect-ratio_default_0_x655y195.jpg",
-    "tipo": "noticia",
-    "pub": 1797507689,
-    "fuente": "eldiario.es · CyL"
-  },
-  {
-    "titulo": "León se viste de Laponia para recibir a Papá Noel este sábado",
-    "link": "https://www.heraldodeleon.es/leon/leon-viste-laponia-recibir-papa-noel-sabado/20261217123859123119.html",
-    "desc": "Cerca de 450 personas participarán este año en la Cabalgaza&nbsp;que estará inspirada&nbsp;en el hogar de santa&nbsp;y en cuentos clásicos con 6 carrozas que saldrá a las 19:00 horas del paseo de…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/12/20/2025122019365857343.jpg",
-    "tipo": "noticia",
-    "pub": 1797507539,
-    "fuente": "Heraldo de León · León"
-  },
-  {
-    "titulo": "UPL exige el regreso a la Catedral del mercadillo navideño por falta de luz",
-    "link": "https://www.heraldodeleon.es/leon/upl-regreso-catedral-mercadillo-navideno-antela-falta-luz-es-inadmisible/20261217114830123117.html",
-    "desc": "Sendino instó al equipo de Gobierno a \"ampliar de inmediato\" el suministro eléctrico en la plaza Mayor tras considerar \"inadmisible\" que los comerciantes tengan que optar entre \"trabajar con luz o…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/05/2026120509514499531.jpg",
-    "tipo": "noticia",
-    "pub": 1797504510,
-    "fuente": "Heraldo de León · León"
-  },
-  {
-    "titulo": "Claudia Álvarez, la matrona leonesa que lleva su vocación hasta Senegal",
-    "link": "https://www.heraldodeleon.es/leon/claudia-alvarez-matrona-leonesa-que-lleva-vocacion-senegal/20261217112007123100.html",
-    "desc": "Trabaja en el paritorio del Hospital de León y desde hace tres años viaja como voluntaria a Niague para atender a mujeres embarazadas, asistir partos y formar a profesionales sanitarios | Orgullosa…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/17/2026121711171260334.jpg",
-    "tipo": "noticia",
-    "pub": 1797502807,
-    "fuente": "Heraldo de León · León"
-  },
-  {
-    "titulo": "Muere un trabajador de 65 años por un traumatismo cuando instalaba vallas en una carretera de Zamora",
-    "link": "https://www.eldiario.es/castilla-y-leon/sucesos/muere-trabajador-65-anos-traumatismo-instalaba-vallas-carretera-zamora_1_13742767.html",
-    "desc": "El hombre fue atendido por una patrulla de la Guardia Civil del puesto de Villalpando y por los servicios sanitarios de Emergencias para intentar salvarle la vida, aunque sin éxito Fallece un…",
-    "img": "https://static.eldiario.es/clip/5aed8c8f-5347-43dd-a420-a8d0de2ed840_16-9-discover-aspect-ratio_default_0.jpg",
-    "tipo": "noticia",
-    "pub": 1797496512,
-    "fuente": "eldiario.es · CyL"
   },
   {
     "titulo": "La condena de los pueblos",
@@ -656,6 +665,17 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/33/07/37/3/secundino.jpeg"
   },
   {
+    "titulo": "Tregua 1",
+    "link": "https://www.lanuevacronica.com/opinion/tregua-1_208523_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797478800,
+    "fuente": "La Nueva Crónica · Opinión",
+    "autor": "Vicente de Barrio",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/77/vicente-barriob.jpeg"
+  },
+  {
     "titulo": "El dilema del verde mocoso",
     "link": "https://www.lanuevacronica.com/opinion/dilema-verde-mocoso_208516_102.html",
     "desc": "",
@@ -667,15 +687,22 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/26/12/19/2/imagen-alvaro-alonso-copia.jpeg"
   },
   {
-    "titulo": "Tregua 1",
-    "link": "https://www.lanuevacronica.com/opinion/tregua-1_208523_102.html",
+    "titulo": "Una Navidad cada vez más cara",
+    "link": "https://www.lanuevacronica.com/opinion/el-editorial/navidad-cada-vez-mas-cara_208520_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
-    "pub": 1797478800,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Vicente de Barrio",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/77/vicente-barriob.jpeg"
+    "pub": 1797476400,
+    "fuente": "La Nueva Crónica · Opinión"
+  },
+  {
+    "titulo": "La viñeta de Cantón",
+    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_208517_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797476400,
+    "fuente": "La Nueva Crónica · Opinión"
   },
   {
     "titulo": "Hacia un cinturón leonesista",
@@ -696,24 +723,6 @@
     "pub": 1797476400,
     "fuente": "La Nueva Crónica · Opinión",
     "autor": "Máximo Cayón"
-  },
-  {
-    "titulo": "Una Navidad cada vez más cara",
-    "link": "https://www.lanuevacronica.com/opinion/el-editorial/navidad-cada-vez-mas-cara_208520_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797476400,
-    "fuente": "La Nueva Crónica · Opinión"
-  },
-  {
-    "titulo": "La viñeta de Cantón",
-    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_208517_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797476400,
-    "fuente": "La Nueva Crónica · Opinión"
   },
   {
     "titulo": "Villamanín no se la juega con el Gordo este año: adiós a las participaciones y un máximo de cuatro décimos por persona, ya agotados",
@@ -830,15 +839,6 @@
     "img": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2025/12/18/6943ca99da4310-78190862.jpeg",
     "tipo": "noticia",
     "pub": 1797355091,
-    "fuente": "20minutos CyL"
-  },
-  {
-    "titulo": "Condenan a la sanidad de Castilla y León por no diagnosticar un tumor cerebral que acabó con la vida de un joven de 21 años",
-    "link": "https://www.20minutos.es/castilla-y-leon/valladolid/condenan-sanidad-castilla-leon-por-no-diagnosticar-un-tumor-cerebral-que-acabo-con-vida-un-joven-21-anos_7073709_0.html",
-    "desc": "El tribunal establece una indemnización de 126.727 euros al apreciar una pérdida de oportunidad asistencial y señalar retrasos en la activación del Código Ictus y el traslado al hospital.",
-    "img": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2021/04/14/archivo-sede-del-tribunal-superior-de-justicia-de-castilla-y-leon-en-burgos.jpeg",
-    "tipo": "noticia",
-    "pub": 1797337705,
     "fuente": "20minutos CyL"
   },
   {
