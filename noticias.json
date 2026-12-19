@@ -1,5 +1,50 @@
 [
   {
+    "titulo": "Estévez: \"Es un golpe de realidad, si hay algún responsable soy yo\"",
+    "link": "https://www.lanuevacronica.com/deportes/estevez-es-golpe-realidad-si-hay-algun-responsable-soy-yo_208733_102.html",
+    "desc": "El entrenador de la Cultural pide \"ser más fuertes competitivamente\", señala que \"tenemos potencial y capacidad para revertir esto\" y lamenta que \"hemos tenido muchas llegadas pero poco remate\"",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/63/16/2/cultural-aviles-25.jpeg",
+    "tipo": "noticia",
+    "pub": 1797716444,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Cultural 1 - Avilés 3: 'Un final a la altura de un año para olvidar'",
+    "link": "https://www.lanuevacronica.com/deportes/cultural-1-aviles-3-final-altura-ano-olvidar_208731_102.html",
+    "desc": "La Cultural fue muy inferior a un gran Avilés y pone freno a su reacción tras verse 0-2 ya en una horrible primera parte y pese a ponerse pronto 1-2 gracias a un penalti en la segunda",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/63/21/6/cultural-aviles-28.jpeg",
+    "tipo": "noticia",
+    "pub": 1797715329,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "El Mipelletymas BFL naufraga en Gran Canaria",
+    "link": "https://www.heraldodeleon.es/deportes/baloncesto/mipelletymas-bfl-naufraga-gran-canaria-80-51/20261219221601123563.html",
+    "desc": "Las de Rafa González encajaron 30 puntos en el primer cuarto y volvieron a sufrir una contundente derrota ante un rival directo por la permanencia. Julia Martínez Llamazares, con 22 puntos, fue la…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/21/2026112121201962800.jpg",
+    "tipo": "noticia",
+    "pub": 1797714961,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Ponferrada 84-63 Estudiantes: 'Otra exhibición para un cierre insuperable'",
+    "link": "https://www.lanuevacronica.com/deportes/ponferrada-84-63-estudiantes-otra-exhibicion-cierre-insuperable_208730_102.html",
+    "desc": "Logró su tercera victoria seguida el Clínica Ponferrada ante estudiantes por 84-63, de nuevo con Hurtado estelar",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/62/69/2/el-clinica-ponferrada-cerro-el-ano-con-tres-victorias-consecutivas-y-ver-cada-vez-mas-cerca-el-primer-objetivo-la-salvacion-redblanquiazul.jpeg",
+    "tipo": "noticia",
+    "pub": 1797714090,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "El Clínica Ponferrada SDP completa el pleno de diciembre",
+    "link": "https://www.elbierzodigital.com/el-clinica-ponferrada-sdp-completa-el-pleno-de-diciembre/",
+    "desc": "El Clínica Ponferrada SDP cumplió su objetivo y sumó su tercera victoria en tres partidos en diciembre tras derrotar al Movistar Estudiantes en el Lydia Valentín por 84-63. El equipo blanquiazul,…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/clinica-ponferrada-sdp-cultural-leonesa-el-bierzo-digital-39.jpeg",
+    "tipo": "noticia",
+    "pub": 1797713756,
+    "fuente": "El Bierzo Digital"
+  },
+  {
     "titulo": "Fer Estévez asume errores y admite que la Cultural necesita reaccionar",
     "link": "https://www.heraldodeleon.es/deportes/cultural/fer-estevez-asume-errores-admite-que-cultural-necesita-reaccionar/20261219212656123562.html",
     "desc": "El entrenador culturalista reconoce que su equipo no tuvo el control del encuentro, lamenta las pérdidas en zonas comprometidas y considera que la derrota supone un aviso antes del parón navideño",
@@ -18,18 +63,9 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Una Navidad con las Bienaventuranzas al cobijo de San Claudio",
-    "link": "https://www.lanuevacronica.com/semana-santa/navidad-con-bienaventuranzas-cobijo-san-claudio_208717_102.html",
-    "desc": "La agrupación musical de la cofradía animó la tarde de este sábado con villancicos, además de la visita del Paje Real, concursos y chocolatada",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/62/58/2/bienaventuranza-leon-navidad-1.jpeg",
-    "tipo": "noticia",
-    "pub": 1797710900,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "La Cultural se descompone",
     "link": "https://www.heraldodeleon.es/deportes/cultural/cultural-descompone-aviles/20261219210152123547.html",
-    "desc": "El equipo de José Ángel Estévez firma otra actuación decepcionante en el Reino de León, donde Brais Abelenda, con dos tantos, y Santamaría castigaron la fragilidad defensiva de un conjunto sin…",
+    "desc": "El equipo de Fer Estévez firma otra actuación decepcionante en el Reino de León, donde Brais Abelenda, con dos tantos, y Santamaría castigaron la fragilidad defensiva de un conjunto sin continuidad,…",
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/19/2026121920565536776.jpg",
     "tipo": "noticia",
     "pub": 1797710512,
@@ -54,7 +90,7 @@
     "fuente": "20minutos CyL"
   },
   {
-    "titulo": "Spar Gran Canaria - Mipelletymas BF León | <iframe src=\"https://vadiniaeditorial.es/directos/solo-marcador.html?v=4\" title=\"Marcador, cuarto y minuto · Directo 1\" tabindex=\"-1\" scrolling=\"no\" style=\"font-size:inherit;width:9em;max-width:100%;height:1.2em;border:0;vertical-align:-0.2em;pointer-events:none;\"></iframe>",
+    "titulo": "Spar Gran Canaria - Mipelletymas BF León | 80-51",
     "link": "https://www.heraldodeleon.es/deportes/baloncesto/spar-gran-canaria/20261219185000123340.html",
     "desc": "Baloncesto Femenino León viaja a las Islas Afortundas para enfrentarse, esta tarde a las 20&nbsp;horas, al Spar Gran Canaria. Un histórico del baloncesto femenino español que se encuentra a tan sólo…",
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/12/2026121219304295891.jpg",
@@ -69,15 +105,6 @@
     "img": "https://www.lanuevacronica.com/uploads/s1/36/62/39/1/alicia-gallego-upl-luis-mariano-santos-2027-leonesismo.jpeg",
     "tipo": "noticia",
     "pub": 1797705396,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Quicala: \"Sé que no he tenido continuidad, trabajo para mi mejor versión\"",
-    "link": "https://www.lanuevacronica.com/deportes/quicala-se-no-he-tenido-continuidad-trabajo-mi-mejor-version_208713_102.html",
-    "desc": "El extremo de la Deportiva explica que \"lo importante es mirar la tabla en mayo\" y que las expulsiones \"son la tónica de siempre, se nos tacha de agresivos y es muy fácil dejarnos con diez\"",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/61/57/1/la-deportiva-empato-sin-goles-en-el-toralin-ante-el-athletic-b-tras-volver-a-jugar-con-diez-quinito-48.jpeg",
-    "tipo": "noticia",
-    "pub": 1797704960,
     "fuente": "La Nueva Crónica"
   },
   {
@@ -279,15 +306,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Astorga abre un debate sobre la identidad leonesa con Alberto Flecha y Nacho Redondo",
-    "link": "https://www.heraldodeleon.es/comarcas/astorga/astorga-abre-debate-identidad-leonesa-alberto-flecha-nacho-redondo/20261219164717123480.html",
-    "desc": "La Biblioteca municipal acoge el 22 de diciembre la presentación de 'Un dueño para un paisaje', una obra publicada por Marciano Sonoro Ediciones que aborda la memoria rural, los desequilibrios…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/19/2026121916470394030.jpg",
-    "tipo": "noticia",
-    "pub": 1797695237,
-    "fuente": "Heraldo de León"
-  },
-  {
     "titulo": "Mañueco ya apunta a las municipales para aprovechar el \"momento dulce\" del PP: \"Esa marea azul tiene que continuar\"",
     "link": "https://www.elespanol.com/castilla-y-leon/region/20261219/manueco-apunta-municipales-aprovechar-momento-dulce-pp-marea-azul-continuar/1003744501075_0.html",
     "desc": "El presidente de Castilla y León llama a mantener la \"inercia\" de las generales durante la tradicional comida de Navidad del PP de Salamanca. Más información: Mañueco promete impulsar el acceso de…",
@@ -295,15 +313,6 @@
     "tipo": "noticia",
     "pub": 1797695116,
     "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "Alantre carga contra la Junta por \"hacer peligrar\" el futuro de la lengua leonesa",
-    "link": "https://www.heraldodeleon.es/leon/alantre/20261219164015123477.html",
-    "desc": "La formación leonesista se hace eco del&nbsp;informe&nbsp;del Consejo de Europa alertando de esta situación y exige a todas las instituciones que no eludan su responsabilidad en la conservación del…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/10/21/2026102114234685296.jpg",
-    "tipo": "noticia",
-    "pub": 1797694815,
-    "fuente": "Heraldo de León"
   },
   {
     "titulo": "Nafti: «Les doy un diez a mis chicos, más no puedo pedir»",
@@ -394,15 +403,6 @@
     "tipo": "noticia",
     "pub": 1797678585,
     "fuente": "Heraldo de León · León"
-  },
-  {
-    "titulo": "EN DIRECTO | Ponferradina-Bilbao Athletic",
-    "link": "https://www.elbierzodigital.com/directo-ponferradina-bilbao-athletic-2627/",
-    "desc": "&nbsp; La entrada EN DIRECTO | Ponferradina-Bilbao Athletic se publicó primero en El Bierzo Digital .",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/en-directo-ponferradina-bilbao-athletic-el-bierzo-digital.jpg",
-    "tipo": "noticia",
-    "pub": 1797678012,
-    "fuente": "El Bierzo Digital"
   },
   {
     "titulo": "El PSOE de Castilla y León crea una nueva Secretaría LGTBI + en su Ejecutiva liderada por el soriano Eder García",
@@ -697,16 +697,6 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/06/54/5/foto-turrado-cronica-nueva.jpeg"
   },
   {
-    "titulo": "Prueba de agudeza: despeje las X",
-    "link": "https://www.lanuevacronica.com/opinion/la-negrilla/prueba-agudeza-despeje_208598_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797562800,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "La Negrilla"
-  },
-  {
     "titulo": "Casas vacías en pueblos sin habitantes",
     "link": "https://www.lanuevacronica.com/opinion/el-editorial/casas-vacias-en-pueblos-sin-habitantes_208600_102.html",
     "desc": "",
@@ -723,6 +713,16 @@
     "tipo": "opinion",
     "pub": 1797562800,
     "fuente": "La Nueva Crónica · Opinión"
+  },
+  {
+    "titulo": "Prueba de agudeza: despeje las X",
+    "link": "https://www.lanuevacronica.com/opinion/la-negrilla/prueba-agudeza-despeje_208598_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797562800,
+    "fuente": "La Nueva Crónica · Opinión",
+    "autor": "La Negrilla"
   },
   {
     "titulo": "El caso Fuentona continúa bajo secreto judicial siete meses después de los registros en el Ayuntamiento de Soria",
