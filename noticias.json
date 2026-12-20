@@ -1,12 +1,174 @@
 [
   {
-    "titulo": "Encuentran el cadáver de una mujer en el río Bernesga a su paso por León",
+    "titulo": "Santa María estrena con éxito su rastrillo de antigüedades",
+    "link": "https://www.lanuevacronica.com/actualidad/santa-maria-estrena-con-exito-su-rastrillo-antiguedades_208760_102.html",
+    "desc": "Gran asistencia de comerciantes y público a la primera edición del Rastrillo Retro-Vintage",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/64/49/2/rastrillo-de-antiguedades-de-santa-maria-del-paramo.jpeg",
+    "tipo": "noticia",
+    "pub": 1797791073,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "El PSOE coyantino pide \"cambio político\" y homenajea a Andrea Fernández",
+    "link": "https://www.heraldodeleon.es/comarcas/coyanza/psoe-coyantino-homenajea-andrea-fernandez-pide-cambio-politico/20261220185508123650.html",
+    "desc": "María del Mar Bueres y Daniel Alonso apelaron a militantes y simpatizantes ante las elecciones locales de mayo, con el objetivo de superar los \"cuatro años perdidos\"&nbsp;de PP y UPL en Valencia de…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/20/2026122018534780129.jpg",
+    "tipo": "noticia",
+    "pub": 1797789308,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Cuatro accidentes de tráfico dejan seis heridos en la ciudad de León este domingo",
+    "link": "https://www.heraldodeleon.es/leon/cuatro-accidentes-trafico-dejan-seis-heridos-ciudad-leon-domingo/20261220184745123644.html",
+    "desc": "Una moto, un patinete y varios turismos se vieron implicados en los siniestros, registrados a lo largo de la jornada dominical en la capital",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/08/08/2025080808315466711.jpg",
+    "tipo": "noticia",
+    "pub": 1797788865,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Papá Noel recoge las cartas de los niños en El Corte Inglés de León",
+    "link": "https://www.lanuevacronica.com/actualidad/papa-noel-recoge-cartas-ninos-en-corte-ingles-leon_208758_102.html",
+    "desc": "El hombre mágico ha visitado el centro comercial leonés este domingo para compartir un rato con los más pequeños y conocer sus deseos antes de Nochebuena",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/64/41/6/papa-noel-navidad-en-el-corte-ingles-1.jpeg",
+    "tipo": "noticia",
+    "pub": 1797788716,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Ruiforco monta el belén con la Feve y edificios del municipio",
+    "link": "https://www.lanuevacronica.com/actualidad/ruiforco-monta-belen-con-feve-edificios-municipio_208757_102.html",
+    "desc": "El pesebre, titulado 'Dios con nosotros', fue presentado y bendecido este domingo por su creador, el párroco de Garrafe, José Ramón Gago, cura más joven de la Diócesis",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/64/27/0/belen-ruiforco-torio.jpeg",
+    "tipo": "noticia",
+    "pub": 1797788524,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Trasladan al Hospital a tres personas afectadas por un incendio en Ponferrada",
+    "link": "https://www.heraldodeleon.es/el-bierzo/trasladan-hospital-seis-hombre-intoxicado-incendio-vivienda-ponferrada/20261220184031123643.html",
+    "desc": "Otras tres personas fueron dadas de alta en el lugar y varios vecinos tuvieron que ser&nbsp;confinados&nbsp;mientras los bomberos trabajaban&nbsp;en la zona para extinguir las llamas originadas en…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/05/25/2026052514055262478.jpg",
+    "tipo": "noticia",
+    "pub": 1797788431,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "La Cataplasma: 'A casa por Navidad'",
+    "link": "https://www.lanuevacronica.com/extras/la-cataplasma/cataplasma-casa-por-navidad_208678_102.html",
+    "desc": "Fulgencio Fernández se asoma a una ventana en la que tendrán cabida los personajes que nunca llegaron a pensar que sus historias le podían llegar a interesar a alguien",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/59/99/1/frame-20cataplasma.jpeg",
+    "tipo": "noticia",
+    "pub": 1797788297,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La tradicional carrera del Pavo llena las calles de León de deporte y fiesta",
+    "link": "https://www.heraldodeleon.es/deportes/atletismo/tradicional-carrera-pavo-llena-calles-leon-deporte-fiesta/20261220183359123642.html",
+    "desc": "La LXXII edición de la prueba ciclista navideña se ha disputado esta mañana en la avenida Condesa de Sagasta bajo la organización del Team Legio",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/20/2026122018321940257.jpg",
+    "tipo": "noticia",
+    "pub": 1797788039,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "El CTA Ponferrada logra dos victorias en el Torneo Nacional de Navidad y el Trofeo Reny Picot",
+    "link": "https://www.elbierzodigital.com/el-cta-ponferrada-logra-dos-victorias-en-el-torneo-nacional-de-navidad-y-el-trofeo-reny-picot/",
+    "desc": "El Club de Tiro con Arco Ponferrada consiguió dos primeros puestos en el XXVI Torneo Nacional de Navidad y el XIII Trofeo Reny Picot , celebrados en la ciudad de Zamora. Los arqueros Izan Negro y…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/el-cta-ponferrada-logra-dos-victorias-en-el-torneo-nacional-de-navidad-y-el-trofeo-reny-picot-el-bierzo-digital.jpeg",
+    "tipo": "noticia",
+    "pub": 1797787490,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "Cuatro accidentes de tráfico dejan varios heridos este domingo en León",
+    "link": "https://www.lanuevacronica.com/sucesos/cuatro-accidentes-trafico-dejan-varios-heridos-este-domingo-en-leon_208755_102.html",
+    "desc": "Las colisiones se han producido en Fernández Ladreda, la rotonda de Carlos Pinilla, la avenida País Leonés y el Crucero, con motoristas, patinetes, furgonetas y turimos implicados",
+    "img": "https://www.lanuevacronica.com/uploads/s1/34/93/30/8/nuevo-accidente-en-la-avenida-reino-de-leon.jpeg",
+    "tipo": "noticia",
+    "pub": 1797786291,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Encuentran en el río el cadáver de la mujer que había desaparecido en León",
     "link": "https://www.lanuevacronica.com/sucesos/encuentran-cadaver-en-rio-bernesga-su-paso-por-leon_208748_102.html",
-    "desc": "Los Bomberos han recuperado ya el cuerpo del agua, a la espera de la identificación / Ha sido encontrado por Policía Nacional y Local en la ribera de Papalaguinda",
+    "desc": "Los Bomberos han recuperado el cuerpo del agua del Bernesga a las dos de la tarde / Ha sido localizado por Policía Nacional y Local tras el aviso de un testigo en la ribera de Papalaguinda",
     "img": "https://www.lanuevacronica.com/uploads/s1/36/63/99/1/cadaver-rio-bernesga-leon.jpeg",
     "tipo": "noticia",
-    "pub": 1797774956,
+    "pub": 1797786161,
     "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Félix Alonso, un leonés al frente de la selección de Jordania",
+    "link": "https://www.lanuevacronica.com/deportes/felix-alonso-leones-frente-seleccion-jordania_208751_102.html",
+    "desc": "El entrenador se convierte en seleccionador interino del combinado asiático, con el que intentará en febrero clasificarse para el Mundial de baloncesto de Catar",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/64/11/4/felixalonsocartagena.jpeg",
+    "tipo": "noticia",
+    "pub": 1797785264,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Arde una vivienda en pleno centro de Ponferrada",
+    "link": "https://www.lanuevacronica.com/sucesos/arde-vivienda-en-pleno-centro-ponferrada_208750_102.html",
+    "desc": "Los hechos ocurrrieron en la calle Río Selmo y varias personas han tenido que ser atendidas por inhalación de humo",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/64/09/3/whatsapp-image-2026-12-20-at-15-32-05.jpeg",
+    "tipo": "noticia",
+    "pub": 1797784638,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Bicho: \"No estuvimos bien, fueron mejores que nosotros\"",
+    "link": "https://www.lanuevacronica.com/deportes/bicho-no-estuvimos-bien-fueron-mejores-nosotros_208749_102.html",
+    "desc": "El capitán de la Cultural señala sobre su nueva posición que \"estoy intentando adaptarme, sé que puedo dar más. Atrás participas más, que a mí me gusta, delante pasas muchos minutos sin tocarla\"",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/63/36/0/cultural-aviles-36.jpeg",
+    "tipo": "noticia",
+    "pub": 1797784271,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La Cultural dará de baja a Jon García para ganar una ficha sénior",
+    "link": "https://www.lanuevacronica.com/deportes/cultural-dara-baja-jon-garcia-ganar-ficha-senior_208752_102.html",
+    "desc": "El mediapunta, al que le quedan varios meses de recuperación y que tiene otro año de contrato, no volverá a jugar en una temporada que cerrará con sólo 28 minutos disputados",
+    "img": "https://www.lanuevacronica.com/uploads/s1/34/16/69/4/jon-garcia.jpeg",
+    "tipo": "noticia",
+    "pub": 1797784123,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La Asociación Española Contra el Cáncer de León alerta de un error en sus participaciones de la Lotería de Navidad",
+    "link": "https://www.20minutos.es/castilla-y-leon/leon/asociacion-espanola-contra-cancer-leon-alerta-un-error-sus-participaciones-loteria-navidad_7075882_0.html",
+    "desc": "La Administración de Loterías ha asumido el error y la asociación asegura que las participaciones siguen siendo válidas, sin necesidad de cambiarlas.",
+    "img": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/20/6b27f975623be7-43840503.jpeg",
+    "tipo": "noticia",
+    "pub": 1797782589,
+    "fuente": "20minutos León"
+  },
+  {
+    "titulo": "Iván Andrés González se impone en el VII Torneo Internacional de Ajedrez Castillo de los Templarios",
+    "link": "https://www.elbierzodigital.com/ivan-andres-gonzalez-se-impone-en-el-vii-torneo-internacional-de-ajedrez-castillo-de-los-templarios/",
+    "desc": "El maestro FIDE asturiano Iván Andrés González se proclamó vencedor del VII Torneo Internacional de Ajedrez Castillo de los Templarios , celebrado el sábado en el interior de la fortaleza…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/ivan-andres-gonzalez-se-impone-en-el-vii-torneo-internacional-de-ajedrez-castillo-de-los-templarios-el-bierzo-digital-1.jpeg",
+    "tipo": "noticia",
+    "pub": 1797781278,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "Los bomberos rescatan a un hombre en un incendio en el centro de Ponferrada",
+    "link": "https://www.elbierzodigital.com/incendio-avenida-compostilla-ponferrada-diciembre-2026/",
+    "desc": "Los Bomberos de Ponferrada tuvieron que rescatar a un hombre tras incendiarse su casa en el centro de Ponferrada. El suceso tuvo lugar a primera hora de la tarde de este domingo en la calle Río…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/los-bomberos-rescatan-a-un-hombre-en-un-incendio-en-el-centro-de-ponferrada-el-bierzo-digital.jpeg",
+    "tipo": "noticia",
+    "pub": 1797779765,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "Los drones en la agricultura: del laboratorio al barro",
+    "link": "https://www.elespanol.com/castilla-y-leon/economia/el-campo/20261220/drones-agricultura-laboratorio-barro/1003744501514_0.html",
+    "desc": "El Itacyl refuerza su apuesta por la teledetección con la ayuda de drones para la monitorización de cultivos y el apoyo a la toma de decisiones agronómicas. Más información: Pedro (50), agricultor…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11428951.jpg?p=c:4000:2252:nowe:0:275/w:1706/h:960&h=969Yz3f6",
+    "tipo": "noticia",
+    "pub": 1797779357,
+    "fuente": "El Español · CyL"
   },
   {
     "titulo": "Las papeletas del Gordo de la Asociación contra el Cáncer llevan un número erróneo",
@@ -18,18 +180,9 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Bicho: \"No estuvimos bien, fueron mejores que nosotros\"",
-    "link": "https://www.lanuevacronica.com/deportes/bicho-no-estuvimos-bien-fueron-mejores-nosotros_208749_102.html",
-    "desc": "El capitán de la Cultural señala sobre su nueva posición que \"estoy intentando adaptarme, sé que puedo dar más. Atrás participas más, que a mí me gusta, delante pasas muchos minutos sin tocarla\"",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/63/36/0/cultural-aviles-36.jpeg",
-    "tipo": "noticia",
-    "pub": 1797773468,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "La Policía Nacional localiza el cuerpo sin vida de una persona en el río Bernesga",
-    "link": "https://www.heraldodeleon.es/leon/localizan-el/20261220142508123621.html",
-    "desc": "El hallazgo se ha producido a la altura de Papalaguinda y los Bomberos de León han intervenido para recuperar el cuerpo, cuya identidad no ha sido confirmada | Primeras informaciones apuntan a que…",
+    "titulo": "Localizan en el Bernesga el cuerpo sin vida de la mujer de 83 años desaparecida en León",
+    "link": "https://www.heraldodeleon.es/leon/policia-local-leon-localiza-rio-muerta-mujer-desaparecida/20261220142508123621.html",
+    "desc": "La Policía Local había desplegado durante la mañana un dispositivo de búsqueda de Matilde G.P., cuya desaparición se había comunicado el sábado. El cadáver fue encontrado en la zona de Papalaguinda…",
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/20/2026122014200064624.jpg",
     "tipo": "noticia",
     "pub": 1797773108,
@@ -54,24 +207,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "El tradicional frisuelo para las frías tardes del domingo en Vegacervera",
-    "link": "https://www.lanuevacronica.com/actualidad/tradicional-frisuelo-frias-tardes-domingo-en-vegacervera_208742_102.html",
-    "desc": "El bar El Camping ofrece uno de los productos más típicos del invierno, los frisuelos",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/63/89/7/vegacervera-camping.jpeg",
-    "tipo": "noticia",
-    "pub": 1797771062,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Vegas del Condado se suma al rechazo a la minería de fosfatos en León",
-    "link": "https://www.lanuevacronica.com/actualidad/vegas-condado-se-suma-rechazo-mineria-fosfatos-en-leon_208746_102.html",
-    "desc": "El Ayuntamiento aprueba por unanimidad una moción impulsada por Defensa del Territorio y ARBA, que ya ha recibido también el respaldo de Cistierna",
-    "img": "https://www.lanuevacronica.com/uploads/s1/15/63/10/vegas-condado-21-07-23-web.jpeg",
-    "tipo": "noticia",
-    "pub": 1797771020,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "La Casona de Murias de Paredes acoge el mercadillo navideño con productos artesanales",
     "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/casona-murias-paredes-acoge-mercadillo-navideno-productos-artesanales/20261220134811123614.html",
     "desc": "La jornada inaugural concluyó con una chocolatada y música de acordeón de Nacho Álvarez &nbsp;",
@@ -79,24 +214,6 @@
     "tipo": "noticia",
     "pub": 1797770891,
     "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "\"Recuperar un pendón es recuperar también la memoria de un pueblo\"",
-    "link": "https://www.lanuevacronica.com/lnc-culturas/recuperar-pendon-es-recuperar-tambien-memoria-pueblo_208739_102.html",
-    "desc": "Entrevista con el investigador leonés Jorge Martínez Montero, autor del libro 'Pendones y sus pueblos', una obra que profundiza en la historia de esta popular tradición",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/63/64/1/libro-jorge-pendones-leon.jpeg",
-    "tipo": "noticia",
-    "pub": 1797770489,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Umbral: \"Hasta que me echaron de León los falangistas y otros que no lo eran\"",
-    "link": "https://www.lanuevacronica.com/lnc-culturas/umbral-hasta-me-echaron-leon-falangistas-otros-no-eran_208737_102.html",
-    "desc": "'Francisco Umbral. Artículos periodísticos (1955-2007)' es un libro de Miguel Somovilla de reciente publicación en el que dedica un muy documentado capítulo a su paso por la ciudad y su relación con…",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/63/53/8/imagen-umbral-pag-2.jpeg",
-    "tipo": "noticia",
-    "pub": 1797770416,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "Adiós a Pepo, el último 'cowboy', John Wayne en Naredo",
@@ -180,24 +297,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "El PP carga contra el \"peligroso abandono\" del entorno de los Agustinos",
-    "link": "https://www.heraldodeleon.es/leon/pp-carga-peligros-abandono-entorno-colegio-agustinos/20261220124409123603.html",
-    "desc": "El portavoz municipal, David Fernández visitó la zona junto&nbsp;representantes de la comunidad educativa para constatar las quejas por \"registros y arquetas abiertos, grandes huecos en plena acera…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/20/2026122012435419495.jpg",
-    "tipo": "noticia",
-    "pub": 1797767049,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "La nieve obliga a utilizar cadenas en el puerto de San Glorio",
-    "link": "https://www.lanuevacronica.com/actualidad/nieve-obliga-utilizar-cadenas-en-puerto-san-glorio_208734_102.html",
-    "desc": "La provincia de León permanece este domingo en aviso amarillo por nevadas de 20 centímetros tras una noche marcada por la presencia de precipitaciones en la montaña leonesa",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/63/82/8/nieve-en-leon-1.jpeg",
-    "tipo": "noticia",
-    "pub": 1797766923,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "Detienen en Valladolid al asesino de un hombre en Ibiza: quemó la chabola en la que vivía la víctima con ella dentro",
     "link": "https://www.elespanol.com/castilla-y-leon/region/valladolid/20261220/detienen-valladolid-asesino-hombre-ibiza-quemo-chabola-vivia-victima-dentro/1003744501424_0.html",
     "desc": "También hay una segunda persona arrestada en calidad de presunto cómplice de los hechos. Más información: Entra en un supermercado de Valladolid, es reconocido por el vigilante, pero es capaz de…",
@@ -216,42 +315,6 @@
     "fuente": "El Español · CyL"
   },
   {
-    "titulo": "Pillado 'in fraganti' con 355 euros un ladrón en un bar de León",
-    "link": "https://www.lanuevacronica.com/sucesos/pillado-in-fraganti-con-355-euros-ladron-en-bar-leon_208738_102.html",
-    "desc": "El ahora detenido había roto el escaparate con una piqueta y accedido al interior del local, en el barrio de La Granja, cuando varios testigos alertaron a la Policía Nacional",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/63/59/3/ladron-bar-leon-policia-1.jpeg",
-    "tipo": "noticia",
-    "pub": 1797763956,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Detienen 'in fraganti' a un hombre robando en un bar de la calle Antonio Gamoneda de León",
-    "link": "https://www.heraldodeleon.es/leon/detienen-in-fraganti-hombre-robando-bar-calle-antonio-gamoneda/20261220114857123596.html",
-    "desc": "El detenido fue localizado escondido en la despensa del establecimiento portando&nbsp;la piqueta con la que fracturó la luna del establecimiento y en&nbsp;el cacheo de seguridad se…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/20/2026122011481440445.jpg",
-    "tipo": "noticia",
-    "pub": 1797763737,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Villafranca, la puerta berciana a la compostela",
-    "link": "https://www.heraldodeleon.es/el-bierzo/villafranca-puerta-berciana-compostela/20261220114057123593.html",
-    "desc": "Villafranca del Bierzo se prepara para vivir un nuevo Año Jacobeo, que se espera especial después de que el de 2021 se viviese en plena pandemia&nbsp;",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/20/2026122011353914715.jpg",
-    "tipo": "noticia",
-    "pub": 1797763257,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "El concierto benéfico de Aler en el Auditorio agota las entradas",
-    "link": "https://www.heraldodeleon.es/cultura/concierto-benefico-aler-auditorio-agota-entradas/20261220113008123579.html",
-    "desc": "El evento, organizado por el Conservatorio Profesional de Música de León a favor de lA Asociación Leonesa de Enfermedades Raras, tendrá lugar el lunes 21 de diciembre",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/20/2026122011293955121.jpg",
-    "tipo": "noticia",
-    "pub": 1797762608,
-    "fuente": "Heraldo de León"
-  },
-  {
     "titulo": "La otra puerta de la indulgencia ‘compostelana’",
     "link": "https://www.elbierzodigital.com/la-otra-puerta-de-la-indulgencia-compostelana/",
     "desc": "El 25 de julio de 2027, Día de Santiago , será domingo. Es la condición para que un año se convierta en Jacobeo . La Puerta Santa de la Catedral de Santiago permanecerá abierta y miles de fieles…",
@@ -259,15 +322,6 @@
     "tipo": "noticia",
     "pub": 1797762218,
     "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "La Diputación lanza ayudas de hasta 5.000 euros para colonias felinas",
-    "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/diputacion-lanza-ayudas-5000-euros-gestion-colonias-felinas/20261220112022123577.html",
-    "desc": "La institución provincial destinará un total de&nbsp;100.000 euros según el&nbsp;plan que&nbsp;se ha presentado a miembros de Pacma y&nbsp;la plataforma Sacrificio Cero",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/12/15/2025121508551613453.jpg",
-    "tipo": "noticia",
-    "pub": 1797762022,
-    "fuente": "Heraldo de León"
   },
   {
     "titulo": "Teresa, de 113 años, es la mujer más longeva de España y ha recibido un regalo muy especial de la Guardia Civil por Navidad",
@@ -286,24 +340,6 @@
     "tipo": "noticia",
     "pub": 1797761557,
     "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "Tres heridos de 65, 60 y 25 años en un accidente en la N-VI cerca de La Bañeza",
-    "link": "https://www.heraldodeleon.es/comarcas/la-baneza/tres-heridos-65-60-25-anos-accidente-n-vi-baneza/20261220111142123576.html",
-    "desc": "El suceso ocurrió a última hora del sábado y los heridos fueron trasladados al Complejo Asistencial de León y al Centro de Salud de La Bañeza",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/11/11/2025111110474689509.jpg",
-    "tipo": "noticia",
-    "pub": 1797761502,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "La Navidad en casa de Teresa, la abuela leonesa de España",
-    "link": "https://www.heraldodeleon.es/comarcas/paramo/navidad-casa-teresa-abuela-espana/20261220110443123575.html",
-    "desc": "La Guardia Civil felicita las fiestas&nbsp;a la mujer leonesa más longeva del país, la leonesa Teresa Fernández (113 años) y le regala&nbsp;una flor de Pascua, un joyero, un broche con la figura de…",
-    "img": "https://i.ytimg.com/vi/Xw1-0yRQUYQ/hqdefault.jpg",
-    "tipo": "noticia",
-    "pub": 1797761083,
-    "fuente": "Heraldo de León"
   },
   {
     "titulo": "Castilla y León instala 12 nuevas señales inteligentes para evitar accidentes con fauna silvestre",
@@ -333,6 +369,15 @@
     "fuente": "El Bierzo Digital"
   },
   {
+    "titulo": "La lluvia marcará la jornada del domingo en León con el aviso por vientos aún vigente",
+    "link": "https://www.heraldodeleon.es/leon/lluvia-marcara-jornada-domingo-leon-aviso-vientos-aun-vigente/20261220091911123564.html",
+    "desc": "Las temperaturas oscilarán entre una mínima de 3 °C y una máxima de 8 °C, con sensación térmica de entre −1 °C y 4 °C a lo largo de la jornada",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/12/15/2025121509543635023.jpg",
+    "tipo": "noticia",
+    "pub": 1797754751,
+    "fuente": "Heraldo de León · León"
+  },
+  {
     "titulo": "Ana, pescadera de un barrio obrero: \"Puedes ahorrarte hasta un 50% si compras el marisco antes del 23 de diciembre\"",
     "link": "https://www.elespanol.com/castilla-y-leon/region/valladolid/20261220/ana-pescadera-barrio-obrero-puedes-ahorrarte-compras-marisco-diciembre-trt/1003744497387_0.html",
     "desc": "Al frente de Fischen Laden Rondilla, recomienda organizar los encargos con tiempo, congelar determinados productos y no esperar al último día para llenar la cesta de la compra. Más información: Josi…",
@@ -340,15 +385,6 @@
     "tipo": "noticia",
     "pub": 1797754125,
     "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "Qué hacer en el Bierzo estas navidades",
-    "link": "https://www.elbierzodigital.com/que-hacer-en-el-bierzo-estas-navidades/",
-    "desc": "El Bierzo se ha convertido en los últimos años en un destino apetecible para disfrutar de las fiestas navideñas, ya sea visitando el amplio patrimonio natural, histórico e industrial que está ahí…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/luces-de-navidad-en-ponferrada-2026-el-bierzo-digital-28.jpeg",
-    "tipo": "noticia",
-    "pub": 1797753648,
-    "fuente": "El Bierzo Digital"
   },
   {
     "titulo": "Zamora se rearma frente al fuego: inversiones millonarias, nuevos parques de bomberos y pueblos más protegidos",
@@ -360,22 +396,13 @@
     "fuente": "El Español · CyL"
   },
   {
-    "titulo": "Ángel (50), lotero que ha dado el Gordo de Navidad dos veces: “Hemos repartido 14 grandes premios en 20 años”",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/valladolid/20261220/angel-lotero-dado-gordo-navidad-veces-repartido-grandes-premios-anos-trt/1003744496485_0.html",
-    "desc": "“Fue un décimo cada año, pero, con eso, valió para justificar el trabajo y la alegría de los clientes”, explica. Más información: Marcos (43), lotero que gana 90 céntimos por décimo de lotería de…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11425877.jpg?p=w:1706/h:960&h=OjrHSR9-",
-    "tipo": "noticia",
-    "pub": 1797746400,
-    "fuente": "El Español · CyL"
-  },
-  {
     "titulo": "¿Seré yo, Padre, seré yo?",
     "link": "https://www.lanuevacronica.com/opinion/sere-yo-padre-sere-yo_208723_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
     "pub": 1797739200,
-    "fuente": "La Nueva Crónica",
+    "fuente": "La Nueva Crónica · Opinión",
     "autor": "David Rubio",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/34/51/71/5/david-rubio.png"
   },
@@ -488,15 +515,6 @@
     "fuente": "La Nueva Crónica · Opinión"
   },
   {
-    "titulo": "El Clínica Ponferrada SDP completa el pleno de diciembre",
-    "link": "https://www.elbierzodigital.com/el-clinica-ponferrada-sdp-completa-el-pleno-de-diciembre/",
-    "desc": "El Clínica Ponferrada SDP cumplió su objetivo y sumó su tercera victoria en tres partidos en diciembre tras derrotar al Movistar Estudiantes en el Lydia Valentín por 84-63. El equipo blanquiazul,…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/clinica-ponferrada-sdp-cultural-leonesa-el-bierzo-digital-39.jpeg",
-    "tipo": "noticia",
-    "pub": 1797713756,
-    "fuente": "El Bierzo Digital"
-  },
-  {
     "titulo": "Invalidan 234 participaciones de Lotería de Navidad vendidas en un pueblo de Palencia: \"Nos hemos dado cuenta antes del sorteo\"",
     "link": "https://www.20minutos.es/castilla-y-leon/palencia/invalidan-234-participaciones-loteria-navidad-vendidas-un-pueblo-palencia-nos-hemos-dado-cuenta-antes-sorteo_7075589_0.html",
     "desc": "La Asociación de Familiares de Enfermos de Alzheimer de Guardo ha tenido que anular papeletas a partir del número 521 al no contar con el respaldo de un décimo.",
@@ -504,15 +522,6 @@
     "tipo": "noticia",
     "pub": 1797707372,
     "fuente": "20minutos CyL"
-  },
-  {
-    "titulo": "El Atlético Bembibre cae ante el Calasanz por dos errores defensivos",
-    "link": "https://www.elbierzodigital.com/el-atletico-bembibre-cae-ante-el-calasanz-por-dos-errores-defensivos/",
-    "desc": "El Atlético Bembibre cayó derrotado este sábado por 2-1 ante el Calasanz en el encuentro correspondiente a la decimosexta jornada del grupo VIII de Tercera Federación, disputado en Soria. El…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/bembibre-el-bierzo-digital.jpg",
-    "tipo": "noticia",
-    "pub": 1797703159,
-    "fuente": "El Bierzo Digital"
   },
   {
     "titulo": "El Hospital de León homenajea a los 107 profesionales jubilados durante 2026",
@@ -575,15 +584,6 @@
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/19/2026121912042974833.jpg",
     "tipo": "noticia",
     "pub": 1797678585,
-    "fuente": "Heraldo de León · León"
-  },
-  {
-    "titulo": "La capilla de Santa Nonia estrena rampa exterior para ganar en accesibilidad",
-    "link": "https://www.heraldodeleon.es/leon/capilla-santa-nonia-estrena-rampa-ganar-accesibilidad/20261219103952123375.html",
-    "desc": "Las cofradías del Dulce Nombre de Jesús Nazareno y Angustias y Soledad buscan facilitar el acceso al templo de personas con movilidad reducida, sillas de ruedas o carritos infantiles",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/19/2026121910322142305.jpg",
-    "tipo": "noticia",
-    "pub": 1797673192,
     "fuente": "Heraldo de León · León"
   },
   {
