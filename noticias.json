@@ -1,11 +1,47 @@
 [
   {
+    "titulo": "Los jóvenes del Mercado hacen un musical para ir a ver al papa León",
+    "link": "https://www.lanuevacronica.com/actualidad/jovenes-mercado-hacen-musical-ir-ver-papa-leon_208762_102.html",
+    "desc": "Últimos ensayos en la parroquia antes de llevar la obra '¿Él vive en ti?' a Santa Nonia el próximo domingo y a otros espacios de la capital y la provincia esta Navidad",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/64/61/6/musical-parroquia-del-mercado-leon-navidad-jmj-7.jpeg",
+    "tipo": "noticia",
+    "pub": 1797799420,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Cultural 89 - Tres Cantos 78: 'La Cultural come el turrón en 'playoff''",
+    "link": "https://www.lanuevacronica.com/deportes/cultural-89-tres-cantos-78-cultural-come-turron-en-playoff_208763_102.html",
+    "desc": "Con Anabitarte y Grela de líderes, y un buen partido de los 'centenarios' Bultó y Llamas, acaba con su mala racha tras ir siempre por delante y 'romper' el partido al final del tercer cuarto",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/65/05/6/cultural-tres-cantos-14.jpeg",
+    "tipo": "noticia",
+    "pub": 1797798593,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La Cultural dará de baja a Jon García para ganar una ficha sénior",
+    "link": "https://www.lanuevacronica.com/deportes/cultural-dara-baja-jon-garcia-ganar-ficha-senior_208752_102.html",
+    "desc": "El mediapunta, al que le quedan varios meses de recuperación y que tiene otro año de contrato, no volverá a jugar en una temporada que cerrará con sólo 28 minutos disputados",
+    "img": "https://www.lanuevacronica.com/uploads/s1/34/16/69/4/jon-garcia.jpeg",
+    "tipo": "noticia",
+    "pub": 1797798588,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Santa Nonia se llena de Navidad con un joven y muy vivo belén",
+    "link": "https://www.lanuevacronica.com/actualidad/santa-nonia-se-llena-navidad-con-joven-muy-vivo-belen_208761_102.html",
+    "desc": "El Grupo Joven de la Cofradía de Angustias y Soledad celebró su función de Navidad en la capilla en un ambiente íntimo, navideño, lleno de fe y con toques de humor",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/64/53/2/funcion-de-navidad-de-angustias-leon-3.jpeg",
+    "tipo": "noticia",
+    "pub": 1797794063,
+    "fuente": "La Nueva Crónica"
+  },
+  {
     "titulo": "Santa María estrena con éxito su rastrillo de antigüedades",
     "link": "https://www.lanuevacronica.com/actualidad/santa-maria-estrena-con-exito-su-rastrillo-antiguedades_208760_102.html",
     "desc": "Gran asistencia de comerciantes y público a la primera edición del Rastrillo Retro-Vintage",
     "img": "https://www.lanuevacronica.com/uploads/s1/36/64/49/2/rastrillo-de-antiguedades-de-santa-maria-del-paramo.jpeg",
     "tipo": "noticia",
-    "pub": 1797791073,
+    "pub": 1797793029,
     "fuente": "La Nueva Crónica"
   },
   {
@@ -126,15 +162,6 @@
     "fuente": "La Nueva Crónica"
   },
   {
-    "titulo": "La Cultural dará de baja a Jon García para ganar una ficha sénior",
-    "link": "https://www.lanuevacronica.com/deportes/cultural-dara-baja-jon-garcia-ganar-ficha-senior_208752_102.html",
-    "desc": "El mediapunta, al que le quedan varios meses de recuperación y que tiene otro año de contrato, no volverá a jugar en una temporada que cerrará con sólo 28 minutos disputados",
-    "img": "https://www.lanuevacronica.com/uploads/s1/34/16/69/4/jon-garcia.jpeg",
-    "tipo": "noticia",
-    "pub": 1797784123,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "La Asociación Española Contra el Cáncer de León alerta de un error en sus participaciones de la Lotería de Navidad",
     "link": "https://www.20minutos.es/castilla-y-leon/leon/asociacion-espanola-contra-cancer-leon-alerta-un-error-sus-participaciones-loteria-navidad_7075882_0.html",
     "desc": "La Administración de Loterías ha asumido el error y la asociación asegura que las participaciones siguen siendo válidas, sin necesidad de cambiarlas.",
@@ -216,15 +243,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Adiós a Pepo, el último 'cowboy', John Wayne en Naredo",
-    "link": "https://www.lanuevacronica.com/actualidad/adios-pepo-ultimo-cowboy-john-wayne-en-naredo_208741_102.html",
-    "desc": "José González Juárez fue un tipo irrepetible de verdad; Pepo el del Rancho Canadá, por ese nombre le conocía todo el mundo, fue un soñador de su forma de vida, en medio de la naturaleza, caballos…",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/63/85/8/cowboy-naredo-leon.jpeg",
-    "tipo": "noticia",
-    "pub": 1797770339,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "4.638 empleados fueron despedidos en León en 2025",
     "link": "https://www.lanuevacronica.com/actualidad/4638-empleados-fueron-despedidos-en-leon-en-2025_208744_102.html",
     "desc": "Los ceses aumentan un 48,8% desde la entrada en vigor de la última reforma laboral en 2022, que pretendía acabar con la temporalidad",
@@ -250,24 +268,6 @@
     "tipo": "noticia",
     "pub": 1797768924,
     "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "Buscan a Matilde García, una mujer de 83 años desaparecida en León",
-    "link": "https://www.lanuevacronica.com/sucesos/buscan-matilde-garcia-mujer-83-anos-desaparecida-en-leon_208740_102.html",
-    "desc": "La mujer salió sola de una residencia de mayores situada junto a El Corte Inglés este sábado a las 15:00 horas y desde entonces no se tienen noticias de su paradero",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/63/68/5/mujer-desaparecida-leon.jpeg",
-    "tipo": "noticia",
-    "pub": 1797768823,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "La Diputación de León destina 100.000 euros a los municipios para la gestión de las colonias felinas",
-    "link": "https://www.lanuevacronica.com/actualidad/diputacion-leon-destina-100000-euros-municipios-gestion-colonias-felinas_208743_102.html",
-    "desc": "Cada ayuntamiento recibirá un máximo de 5.000 euros para cumplir con sus obligaciones legales de implantar el método CER de captura, esterilización y retorno",
-    "img": "https://www.lanuevacronica.com/uploads/s1/24/71/38/2/colonia-gatos-leon.jpeg",
-    "tipo": "noticia",
-    "pub": 1797768764,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "Se busca a una mujer de 83 años desaparecida desde el sábado en León capital",
