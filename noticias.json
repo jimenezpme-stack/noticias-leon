@@ -1,20 +1,194 @@
 [
   {
-    "titulo": "Estévez: \"Es un golpe de realidad, si hay algún responsable soy yo\"",
-    "link": "https://www.lanuevacronica.com/deportes/estevez-es-golpe-realidad-si-hay-algun-responsable-soy-yo_208733_102.html",
-    "desc": "El entrenador de la Cultural pide \"ser más fuertes competitivamente\", señala que \"tenemos potencial y capacidad para revertir esto\" y lamenta que \"hemos tenido muchas llegadas pero poco remate\"",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/63/16/2/cultural-aviles-25.jpeg",
+    "titulo": "Qué hacer en el Bierzo estas navidades",
+    "link": "https://www.elbierzodigital.com/que-hacer-en-el-bierzo-estas-navidades/",
+    "desc": "El Bierzo se ha convertido en los últimos años en un destino apetecible para disfrutar de las fiestas navideñas, ya sea visitando el amplio patrimonio natural, histórico e industrial que está ahí…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/luces-de-navidad-en-ponferrada-2026-el-bierzo-digital-28.jpeg",
     "tipo": "noticia",
-    "pub": 1797716444,
+    "pub": 1797753648,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "García-Alix pasea su Leica por Pekín",
+    "link": "https://www.heraldodeleon.es/cultura/garcia-alix-pasea-leica-pekin/20261220085528123525.html",
+    "desc": "El fotógrafo leonés, Premio Nacional de Fotografía en 1999, publica doscientas imágenes inéditas en 35 mm. tomadas en la capital china entre 2007 y 2010&nbsp;",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/19/2026121919530816817.jpg",
+    "tipo": "noticia",
+    "pub": 1797753328,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "La Diputación señala 2027 como el año del despegue del Sipam de las Montañas de León: 1,4 millones para señalización, difusión y eventos",
+    "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/sipam/20261220085013121533.html",
+    "desc": "La singular y prestigiosa declaración de la FAO de Naciones Unidas duerme el sueño de los justos desde 2022 y ahora la institución provincial se prepara para ponerlo en valor y convertirlo en…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/19/2026121920042012053.webp",
+    "tipo": "noticia",
+    "pub": 1797753013,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Ángel (50), lotero que ha dado el Gordo de Navidad dos veces: “Hemos repartido 14 grandes premios en 20 años”",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/valladolid/20261220/angel-lotero-dado-gordo-navidad-veces-repartido-grandes-premios-anos-trt/1003744496485_0.html",
+    "desc": "“Fue un décimo cada año, pero, con eso, valió para justificar el trabajo y la alegría de los clientes”, explica. Más información: Marcos (43), lotero que gana 90 céntimos por décimo de lotería de…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11425877.jpg?p=w:1706/h:960&h=OjrHSR9-",
+    "tipo": "noticia",
+    "pub": 1797746400,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "¿Seré yo, Padre, seré yo?",
+    "link": "https://www.lanuevacronica.com/opinion/sere-yo-padre-sere-yo_208723_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797739200,
+    "fuente": "La Nueva Crónica",
+    "autor": "David Rubio",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/34/51/71/5/david-rubio.png"
+  },
+  {
+    "titulo": "Alas para la guerra",
+    "link": "https://www.lanuevacronica.com/opinion/alas-guerra_208718_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797738900,
+    "fuente": "La Nueva Crónica",
+    "autor": "Luis Grau Lobo",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/7/web-luis-gray.jpeg"
+  },
+  {
+    "titulo": "Pepo, será difícil olvidarte",
+    "link": "https://www.lanuevacronica.com/opinion/pepo-sera-dificil-olvidarte_208732_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797738600,
+    "fuente": "La Nueva Crónica",
+    "autor": "Fulgencio Fernández",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/44/fulgencio-web-1.jpeg"
+  },
+  {
+    "titulo": "Puertas azules",
+    "link": "https://www.lanuevacronica.com/opinion/puertas-azules_208729_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797738300,
+    "fuente": "La Nueva Crónica",
+    "autor": "Laly del Blanco Tejerina",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/84/41/3/imagen-159544846.jpeg"
+  },
+  {
+    "titulo": "El alumbrado del frío",
+    "link": "https://www.lanuevacronica.com/opinion/alumbrado-frio_208728_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797738000,
+    "fuente": "La Nueva Crónica",
+    "autor": "Julio Cayón",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/80/1/julio-cayon-webb.jpeg"
+  },
+  {
+    "titulo": "Brindar en días revueltos",
+    "link": "https://www.lanuevacronica.com/opinion/brindar-en-dias-revueltos_208727_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797737700,
+    "fuente": "La Nueva Crónica",
+    "autor": "Javier Cuesta",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/27/34/92/4/imagen-javier-cuesta.jpeg"
+  },
+  {
+    "titulo": "«Remigración»",
+    "link": "https://www.lanuevacronica.com/opinion/remigracion_208726_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797737400,
+    "fuente": "La Nueva Crónica",
+    "autor": "José Luis Gavilanes Laso",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/77/31/4/jose-luis-gavilanes-web.jpeg"
+  },
+  {
+    "titulo": "Vivir de la magia",
+    "link": "https://www.lanuevacronica.com/opinion/vivir-magia_208725_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797736800,
+    "fuente": "La Nueva Crónica",
+    "autor": "Darío Prieto",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/11/22/35/dario-prieto.jpeg"
+  },
+  {
+    "titulo": "Invierno",
+    "link": "https://www.lanuevacronica.com/opinion/invierno_208724_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797736500,
+    "fuente": "La Nueva Crónica",
+    "autor": "Ignacio Fernández Herrero",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/33/98/63/4/ignacio-fernandez-herrero-2026.jpeg"
+  },
+  {
+    "titulo": "'La invitación'",
+    "link": "https://www.lanuevacronica.com/opinion/la-invitacion_208716_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797736200,
+    "fuente": "La Nueva Crónica",
+    "autor": "Jorge Valle Álvarez",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/32/73/49/2/jorge-valle.jpeg"
+  },
+  {
+    "titulo": "El Gaudí que León supo recuperar",
+    "link": "https://www.lanuevacronica.com/opinion/tribuna-de-opinion/gaudi-leon-supo-recuperar_208719_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797735900,
+    "fuente": "La Nueva Crónica",
+    "autor": "Raúl Fernández Sobrino"
+  },
+  {
+    "titulo": "Castilla y León, una tierra que se brinda en mil matices",
+    "link": "https://www.lanuevacronica.com/actualidad/castilla-leon-tierra-se-brinda-en-mil-matices_208707_102.html",
+    "desc": "De las laderas del Bierzo a los viñedos del Duero, reúne 17 figuras de calidad y una gran diversidad vitivinícola con sello propio",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/62/36/9/la-tradicion-vitivinicola-la-innovacion-y-la-riqueza-de-variedades-autoctonas-definen-la-personalidad-de-los-vinos-de-castilla-y-leon.jpeg",
+    "tipo": "noticia",
+    "pub": 1797735900,
     "fuente": "La Nueva Crónica"
   },
   {
-    "titulo": "Cultural 1 - Avilés 3: 'Un final a la altura de un año para olvidar'",
-    "link": "https://www.lanuevacronica.com/deportes/cultural-1-aviles-3-final-altura-ano-olvidar_208731_102.html",
-    "desc": "La Cultural fue muy inferior a un gran Avilés y pone freno a su reacción tras verse 0-2 ya en una horrible primera parte y pese a ponerse pronto 1-2 gracias a un penalti en la segunda",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/63/21/6/cultural-aviles-28.jpeg",
+    "titulo": "Los vecinos de Alcuetas piden a la Junta mejorar el cruce de entrada al pueblo tras un accidente mortal",
+    "link": "https://www.lanuevacronica.com/actualidad/vecinos-alcuetas-piden-junta-mejorar-cruce-entrada-pueblo-accidente-mortal_208720_102.html",
+    "desc": "Piden a la Junta mejorar el único acceso antes de que la ampliación de la empresa instalada en el mismo multiplique el tráfico de camiones",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/62/52/7/la-zona-del-cruce-de-alcuetas.jpeg",
     "tipo": "noticia",
-    "pub": 1797715329,
+    "pub": 1797735600,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Las cucerías de Cantón",
+    "link": "https://www.lanuevacronica.com/actualidad/cucerias-canton_208703_102.html",
+    "desc": "El humorista gráfico Rubén Cantón responde a la pregunta de este sábado sobre una curiosidad de la provincia de León",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/60/55/9/20-12-2026-las-cucerias-de-canton.jpeg",
+    "tipo": "noticia",
+    "pub": 1797735600,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Calle del Reloj",
+    "link": "https://www.lanuevacronica.com/el-bierzo/calle-reloj_208695_102.html",
+    "desc": "'Tempus fugit, memoria manet'. (El tiempo vuela, la memoria permanece)",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/60/25/1/antiguo-palacio-de-los-condes-de-toreno-posteriormente-palacio-consistorial-casa-del-corregidos-y-real-carcel-actual-sede-del-museo-del-bierzo-1.jpeg",
+    "tipo": "noticia",
+    "pub": 1797735600,
     "fuente": "La Nueva Crónica"
   },
   {
@@ -25,15 +199,6 @@
     "tipo": "noticia",
     "pub": 1797714961,
     "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Ponferrada 84-63 Estudiantes: 'Otra exhibición para un cierre insuperable'",
-    "link": "https://www.lanuevacronica.com/deportes/ponferrada-84-63-estudiantes-otra-exhibicion-cierre-insuperable_208730_102.html",
-    "desc": "Logró su tercera victoria seguida el Clínica Ponferrada ante estudiantes por 84-63, de nuevo con Hurtado estelar",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/62/69/2/el-clinica-ponferrada-cerro-el-ano-con-tres-victorias-consecutivas-y-ver-cada-vez-mas-cerca-el-primer-objetivo-la-salvacion-redblanquiazul.jpeg",
-    "tipo": "noticia",
-    "pub": 1797714090,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "El Clínica Ponferrada SDP completa el pleno de diciembre",
@@ -72,15 +237,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Barcelona 43-29 Ademar: 'Lo de cada visita al Palau'",
-    "link": "https://www.lanuevacronica.com/deportes/barcelona-43-29-ademar-cada-visita-palau_208721_102.html",
-    "desc": "Perdió el Ademar (43-29) ante el siempre todopoderoso Barça, tras un inicio donde llegó a empatar, pero se le terminó haciendo cuesta arriba el partido",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/62/54/3/lindqvist-lanzando-a-porteria-en-uno-de-sus-cinco-goles-con-la-oposicion-de-mem-en-defensa-reportaje-grafico-barcelona.jpeg",
-    "tipo": "noticia",
-    "pub": 1797710379,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "Invalidan 234 participaciones de Lotería de Navidad vendidas en un pueblo de Palencia: \"Nos hemos dado cuenta antes del sorteo\"",
     "link": "https://www.20minutos.es/castilla-y-leon/palencia/invalidan-234-participaciones-loteria-navidad-vendidas-un-pueblo-palencia-nos-hemos-dado-cuenta-antes-sorteo_7075589_0.html",
     "desc": "La Asociación de Familiares de Enfermos de Alzheimer de Guardo ha tenido que anular papeletas a partir del número 521 al no contar con el respaldo de un décimo.",
@@ -97,33 +253,6 @@
     "tipo": "noticia",
     "pub": 1797706200,
     "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "UPL apuesta porque 2027 sea \"el año del leonesismo\"",
-    "link": "https://www.lanuevacronica.com/actualidad/upl-apuesta-porque-2027-sea-ano-leonesismo_208708_102.html",
-    "desc": "La formación celebró su comida de Navidad con la participación de 300 afiliados, cargos públicos y simpatizantes",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/62/39/1/alicia-gallego-upl-luis-mariano-santos-2027-leonesismo.jpeg",
-    "tipo": "noticia",
-    "pub": 1797705396,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Seis rutas para recorrer las huellas de la Guerra Civil en Puebla de Lillo",
-    "link": "https://www.lanuevacronica.com/actualidad/seis-rutas-recorrer-huellas-guerra-civil-en-puebla-lillo_208709_102.html",
-    "desc": "El municipio presentó este sábado 'Un paisaje de batalla', un proyecto que recorre los vestigios del Frente Norte",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/62/41/3/la-mesa-redonda-abordo-el-valor-del-patrimonio-belico-y-sus-posibilidades-de-conservacion-y-difusion-alberto-diez-valbuena.jpeg",
-    "tipo": "noticia",
-    "pub": 1797704803,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Los fuertes vientos de la borrasca Diane dejan una decena de incidencias en León",
-    "link": "https://www.lanuevacronica.com/actualidad/rachas-fuertes-vientos-dejan-decena-incidencias-en-leon_208714_102.html",
-    "desc": "Estas llamadas estaban relacionadas principalmente con obstáculos en la calzada y peligro de caídas de objetos",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/62/46/8/luces-viento-leon.jpeg",
-    "tipo": "noticia",
-    "pub": 1797703433,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "El Atlético Bembibre cae ante el Calasanz por dos errores defensivos",
@@ -162,33 +291,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Suspendida la Cabalgaza por la alerta de viento este sábado en León",
-    "link": "https://www.lanuevacronica.com/actualidad/suspendida-cabalgaza-por-alerta-viento-este-sabado-en-leon_208702_102.html",
-    "desc": "El desfile de Papá Noel, previsto para las 19:00 horas, no recorrerá finalmente las calles de la capital leonesa ante las condiciones meteorológicas adversas",
-    "img": "https://www.lanuevacronica.com/uploads/s1/26/62/22/8/desfile-de-la-cablagaza-en-leon-capital-saul-aren-25.jpeg",
-    "tipo": "noticia",
-    "pub": 1797701034,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Un incendio destruye la cubierta de una vivienda en Corullón",
-    "link": "https://www.lanuevacronica.com/el-bierzo/arde-casa-en-corullon_208698_102.html",
-    "desc": "Los bomberos de Ponferrada y de la Diputación de León lograron evitar que las llamas alcanzasen una cochera anexa en la que había un turismo",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/60/30/8/coru.jpeg",
-    "tipo": "noticia",
-    "pub": 1797700995,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Tres personas trasladadas al Hospital del Bierzo por una posible intoxicación de monóxido de carbono en Torre",
-    "link": "https://www.lanuevacronica.com/el-bierzo/tres-personas-trasladadas-hospital-bierzo-por-posible-intoxicacion-monoxido-carbono-en-torre_208710_102.html",
-    "desc": "El aviso se recibió a primera hora de este sábado en una vivienda de la avenida Santa Bárbara, donde un hombre de unos 90 años se encontraba indispuesto",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/62/45/3/ambulancia-4-1000x563-4-1000x563-4-1000x563-4-1000x563.jpeg",
-    "tipo": "noticia",
-    "pub": 1797700957,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "🔴 Directo | Cultural 1-3 Avilés | La Cultural cae con estrépito y cierra el año con las peores sensaciones",
     "link": "https://www.heraldodeleon.es/deportes/cultural/directo/20261219180402123503.html",
     "desc": "La Cultural confirma que no está para competir y que precisa una reconstrucción urgente",
@@ -196,24 +298,6 @@
     "tipo": "noticia",
     "pub": 1797699842,
     "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Ponferradina 0-0 Athletic B: 'Otro esfuerzo gigante por obra del CTA'",
-    "link": "https://www.lanuevacronica.com/deportes/ponferradina-0-0-athletic-b-otro-esfuerzo-gigante-por-obra-cta_208704_102.html",
-    "desc": "Empató la Deportiva ante el Athletic B (0-0) en otro partido donde acabó con diez tras la inexistente roja a Andújar, sin conceder, pero donde volvió a estar muy espesa en la parte ofensiva",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/60/58/1/la-deportiva-volvio-a-ver-como-se-le-escapaban-mas-puntos-en-casa-tras-la-polemica-roja-a-andujar-reportaje-grafico-quinito.jpeg",
-    "tipo": "noticia",
-    "pub": 1797698629,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Cultural - Tres Cantos: 'Una enfermería llena y una victoria necesaria'",
-    "link": "https://www.lanuevacronica.com/deportes/cultural-tres-cantos-enfermeria-llena-victoria-necesaria_208706_102.html",
-    "desc": "Con Baka descartado y la duda de tres titulares como Anabitarte, Grela y Vytautas, la Cultural busca este domingo romper su racha de cuatro derrotas seguidas y despedir el 2026 ganando al Tres Cantos",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/47/27/4/cultural-valladolid-2.jpeg",
-    "tipo": "noticia",
-    "pub": 1797698595,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "El PSOE de San Andrés abrirá en enero las primarias para elegir candidato a alcalde",
@@ -232,15 +316,6 @@
     "tipo": "noticia",
     "pub": 1797697943,
     "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Nafti: \"El compromiso ha vuelto a ser increíble, no se puede pedir más\"",
-    "link": "https://www.lanuevacronica.com/deportes/nafti-compromiso-ha-vuelto-ser-increible-no-se-puede-pedir-mas_208705_102.html",
-    "desc": "El técnico de la Deportiva explica que la roja a Andújar \"no la voy a valorar, es lo que quieren, la falta de nivel está a la altura de la falta de humildad\" y admite que \"en lo defensivo un…",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/62/18/9/la-deportiva-empato-sin-goles-en-el-toralin-ante-el-athletic-b-tras-volver-a-jugar-con-diez-quinito-81.jpeg",
-    "tipo": "noticia",
-    "pub": 1797697642,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "\"Defender el municipalismo es defender el leonesismo\": la UPL calienta motores para 2027",
@@ -306,6 +381,15 @@
     "fuente": "Heraldo de León"
   },
   {
+    "titulo": "Astorga abre un debate sobre la identidad leonesa con Alberto Flecha y Nacho Redondo",
+    "link": "https://www.heraldodeleon.es/comarcas/astorga/astorga-abre-debate-identidad-leonesa-alberto-flecha-nacho-redondo/20261219164717123480.html",
+    "desc": "La Biblioteca municipal acoge el 22 de diciembre la presentación de 'Un dueño para un paisaje', una obra publicada por Marciano Sonoro Ediciones que aborda la memoria rural, los desequilibrios…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/19/2026121916470394030.jpg",
+    "tipo": "noticia",
+    "pub": 1797695237,
+    "fuente": "Heraldo de León"
+  },
+  {
     "titulo": "Mañueco ya apunta a las municipales para aprovechar el \"momento dulce\" del PP: \"Esa marea azul tiene que continuar\"",
     "link": "https://www.elespanol.com/castilla-y-leon/region/20261219/manueco-apunta-municipales-aprovechar-momento-dulce-pp-marea-azul-continuar/1003744501075_0.html",
     "desc": "El presidente de Castilla y León llama a mantener la \"inercia\" de las generales durante la tradicional comida de Navidad del PP de Salamanca. Más información: Mañueco promete impulsar el acceso de…",
@@ -313,6 +397,24 @@
     "tipo": "noticia",
     "pub": 1797695116,
     "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "Alantre carga contra la Junta por \"hacer peligrar\" el futuro de la lengua leonesa",
+    "link": "https://www.heraldodeleon.es/leon/alantre/20261219164015123477.html",
+    "desc": "La formación leonesista se hace eco del&nbsp;informe&nbsp;del Consejo de Europa alertando de esta situación y exige a todas las instituciones que no eludan su responsabilidad en la conservación del…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/10/21/2026102114234685296.jpg",
+    "tipo": "noticia",
+    "pub": 1797694815,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "¡Gracias! León se vuelca con la música para dar la bienvenida a la Navidad",
+    "link": "https://www.heraldodeleon.es/leon/gracias-leon-vuelca-musica-dar-bienvenida-navidad-ordono-ii/20261219163922123376.html",
+    "desc": "Más de medio millar de personas acompañaron la iniciativa impulsada por Heraldo de León, M&amp;M Asesores, Rogelio Arquitectos y Reconocimientos León con una espectacular actuación del coro Cappella…",
+    "img": "https://i.ytimg.com/vi/XAUW6KBfCzI/hqdefault.jpg",
+    "tipo": "noticia",
+    "pub": 1797694762,
+    "fuente": "Heraldo de León · León"
   },
   {
     "titulo": "Nafti: «Les doy un diez a mis chicos, más no puedo pedir»",
@@ -405,6 +507,15 @@
     "fuente": "Heraldo de León · León"
   },
   {
+    "titulo": "EN DIRECTO | Ponferradina-Bilbao Athletic",
+    "link": "https://www.elbierzodigital.com/directo-ponferradina-bilbao-athletic-2627/",
+    "desc": "&nbsp; La entrada EN DIRECTO | Ponferradina-Bilbao Athletic se publicó primero en El Bierzo Digital .",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/en-directo-ponferradina-bilbao-athletic-el-bierzo-digital.jpg",
+    "tipo": "noticia",
+    "pub": 1797678012,
+    "fuente": "El Bierzo Digital"
+  },
+  {
     "titulo": "El PSOE de Castilla y León crea una nueva Secretaría LGTBI + en su Ejecutiva liderada por el soriano Eder García",
     "link": "https://www.elespanol.com/castilla-y-leon/region/20261219/psoe-castilla-leon-crea-nueva-secretaria-lgtbi-ejecutiva-liderada-soriano-eder-garcia/1003744500859_0.html",
     "desc": "El Comité Autonómico respalda la nueva área de diversidad e incorpora a Miguel Ángel Blanco en Agricultura y a Clara Martín, Alfonso Álvarez y Carlos Rodríguez a la dirección. Más información:…",
@@ -421,6 +532,24 @@
     "tipo": "noticia",
     "pub": 1797675741,
     "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "El Hospital El Bierzo realizó diez implantes de córnea en el tercer trimestre de 2026",
+    "link": "https://www.elbierzodigital.com/el-hospital-el-bierzo-realizo-diez-implantes-de-cornea-en-el-tercer-trimestre-de-2026/",
+    "desc": "Castilla y León registró 29 donantes de órganos durante el tercer trimestre de 2026, un 7,4% más que en el mismo periodo del año anterior, y realizó 60 trasplantes de órganos. Además, los hospitales…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2024/12/-el-bierzo-digital-105.jpg",
+    "tipo": "noticia",
+    "pub": 1797674878,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "Aviso amarillo por fuertes vientos en la provincia, con rachas de hasta 80 kilómetros por hora",
+    "link": "https://www.elbierzodigital.com/aviso-amarillo-por-fuertes-vientos-en-la-provincia-con-rachas-de-hasta-80-kilometros-por-hora/",
+    "desc": "La Agencia Estatal de Meteorología (Aemet) mantiene este sábado el aviso amarillo por fuertes vientos en toda Castilla y León , con rachas que podrán alcanzar los 80 kilómetros por hora en la…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/aviso-amarillo-por-fuertes-vientos-en-la-provincia-con-rachas-de-hasta-80-kilometros-por-hora-el-bierzo-digital.jpg",
+    "tipo": "noticia",
+    "pub": 1797674030,
+    "fuente": "El Bierzo Digital"
   },
   {
     "titulo": "La capilla de Santa Nonia estrena rampa exterior para ganar en accesibilidad",
@@ -545,7 +674,7 @@
     "fuente": "20minutos CyL"
   },
   {
-    "titulo": "\"Prohibido ponerse enfermo en Navidad\": una vecina de Eras de Renueva espera más de tres semanas para un consulta con su médico de cabecera",
+    "titulo": "\"Prohibido ponerse enfermo en Navidad\": más de tres semanas para una consulta",
     "link": "https://www.heraldodeleon.es/leon/prohibido-ponerse-enfermo-navidad-vecina-eras-renueva-espera-mas-tres-semanas-ver-medico-cabecera/20261218183041123356.html",
     "desc": "La usuaria de la sanidad pública, con síntomas de infección de orina, no encontró cita hasta el próximo 8 de enero ante lo que optó por acudir a&nbsp;Urgencias del Hospital de León, donde le…",
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/18/2026121818283852978.jpg",
@@ -561,15 +690,6 @@
     "tipo": "noticia",
     "pub": 1797613552,
     "fuente": "20minutos CyL"
-  },
-  {
-    "titulo": "Herido un motorista de unos 40 años tras sufrir una caída en León capital",
-    "link": "https://www.heraldodeleon.es/leon/herido-motorista-40-anos-sufrir-caida-leon-capital/20261218174543123342.html",
-    "desc": "l accidente se ha producido en el cruce de las calles Séneca y Cuchilleros y ha movilizado a la Policía Local, la Policía Nacional y Emergencias Sanitarias de Sacyl",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/09/18/2025091811032030892.jpg",
-    "tipo": "noticia",
-    "pub": 1797612343,
-    "fuente": "Heraldo de León · León"
   },
   {
     "titulo": "Ponferrada invita a las parejas a darse \"un beso como un castillo\" para impulsar el turismo",
@@ -798,55 +918,6 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/77/vicente-barriob.jpeg"
   },
   {
-    "titulo": "El dilema del verde mocoso",
-    "link": "https://www.lanuevacronica.com/opinion/dilema-verde-mocoso_208516_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797478800,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Álvaro Alonso",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/26/12/19/2/imagen-alvaro-alonso-copia.jpeg"
-  },
-  {
-    "titulo": "Hacia un cinturón leonesista",
-    "link": "https://www.lanuevacronica.com/opinion/la-negrilla/hacia-cinturon-leonesista_208521_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797476400,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "La Negrilla"
-  },
-  {
-    "titulo": "La viñeta de Cantón",
-    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_208517_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797476400,
-    "fuente": "La Nueva Crónica · Opinión"
-  },
-  {
-    "titulo": "La Navidad y los evangelios apócrifos",
-    "link": "https://www.lanuevacronica.com/especiales/navidad-evangelios-apocrifos_208507_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797476400,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Máximo Cayón"
-  },
-  {
-    "titulo": "Una Navidad cada vez más cara",
-    "link": "https://www.lanuevacronica.com/opinion/el-editorial/navidad-cada-vez-mas-cara_208520_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797476400,
-    "fuente": "La Nueva Crónica · Opinión"
-  },
-  {
     "titulo": "Villamanín no se la juega con el Gordo este año: adiós a las participaciones y un máximo de cuatro décimos por persona, ya agotados",
     "link": "https://www.20minutos.es/castilla-y-leon/villamanin-no-se-juega-con-gordo-adios-las-participaciones-un-maximo-cuatro-decimos-por-persona-ya-agotados_7074464_0.html",
     "desc": "La Comisión de Fiestas ha cambiado de número y también de administración.",
@@ -863,68 +934,6 @@
     "tipo": "noticia",
     "pub": 1797442806,
     "fuente": "20minutos CyL"
-  },
-  {
-    "titulo": "El PP venció, pero mengua",
-    "link": "https://www.elespanol.com/castilla-y-leon/opinion/20261216/pp-vencio-mengua/1003744495686_12.html",
-    "desc": "\"El PP gobernará, y Núñez Feijóo será previsiblemente investido presidente del Gobierno, pero a expensas de que Vox le preste en el Congreso los escaños que faltan\"",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11424073.jpg?p=w:1706/h:960&h=BdqxuHqB",
-    "tipo": "opinion",
-    "pub": 1797400800,
-    "fuente": "El Español · CyL",
-    "autor": "José Antonio Lobato",
-    "autorImg": "https://s3.elespanol.com/k/imgp/cms/elespanol/10806892.png?h=WADchMmD"
-  },
-  {
-    "titulo": "Librán por Navidad",
-    "link": "https://www.lanuevacronica.com/opinion/libran-por-navidad_208443_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797392700,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Xuasús González",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/48/xuasusb.jpeg"
-  },
-  {
-    "titulo": "El secreto mejor guardado",
-    "link": "https://www.lanuevacronica.com/opinion/secreto-mejor-guardado_208447_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797392700,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Eduardo Bajo A.",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/69/eduardo-bajob.jpeg"
-  },
-  {
-    "titulo": "La viñeta de Cantón",
-    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_208444_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797390000,
-    "fuente": "La Nueva Crónica · Opinión"
-  },
-  {
-    "titulo": "La seguridad vial más allá de las multas",
-    "link": "https://www.lanuevacronica.com/opinion/el-editorial/seguridad-vial-mas-alla-multas_208445_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797390000,
-    "fuente": "La Nueva Crónica · Opinión"
-  },
-  {
-    "titulo": "Se acerca el ciclo de los doce días",
-    "link": "https://www.lanuevacronica.com/opinion/se-acerca-ciclo-doce-dias_208427_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797390000,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "José Luis Puerto",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/98/98/1/03max201310242741.jpeg"
   },
   {
     "titulo": "Unión del Pueblo Leonés anula sus participaciones de Lotería de Navidad con el 81554 por un error tipográfico",
