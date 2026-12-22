@@ -6,16 +6,16 @@
       "ok": true,
       "items": 15,
       "nuevos": 15,
-      "ts": 1797910771,
-      "con_foto": 10
+      "ts": 1797936393,
+      "con_foto": 12
     },
     {
       "fuente": "La Nueva Crónica · Opinión",
       "url": "https://www.lanuevacronica.com/opinion",
       "ok": true,
       "items": 15,
-      "nuevos": 9,
-      "ts": 1797910771,
+      "nuevos": 12,
+      "ts": 1797936393,
       "con_foto": 0
     },
     {
@@ -24,7 +24,7 @@
       "ok": true,
       "items": 30,
       "nuevos": 30,
-      "ts": 1797910771,
+      "ts": 1797936393,
       "con_foto": 30
     },
     {
@@ -33,7 +33,7 @@
       "ok": true,
       "items": 20,
       "nuevos": 20,
-      "ts": 1797910771,
+      "ts": 1797936393,
       "con_foto": 20
     },
     {
@@ -41,18 +41,16 @@
       "url": "https://www.heraldodeleon.es/rss/leon/",
       "ok": true,
       "items": 20,
-      "nuevos": 19,
-      "ts": 1797910771,
+      "nuevos": 12,
+      "ts": 1797936393,
       "con_foto": 20
     },
     {
       "fuente": "El Español · CyL",
       "url": "https://www.elespanol.com/rss/castilla-y-leon/",
-      "ok": true,
-      "items": 30,
-      "nuevos": 30,
-      "ts": 1797910771,
-      "con_foto": 30
+      "ok": false,
+      "error": "https://www.elespanol.com/rss/castilla-y-leon/ -> HTTP Error 403: Forbidden",
+      "ts": 1797936393
     },
     {
       "fuente": "eldiario.es · CyL",
@@ -60,7 +58,7 @@
       "ok": true,
       "items": 32,
       "nuevos": 30,
-      "ts": 1797910771,
+      "ts": 1797936393,
       "con_foto": 30
     },
     {
@@ -68,9 +66,9 @@
       "url": "https://www.20minutos.es/rss/castilla-y-leon/leon/",
       "ok": true,
       "items": 26,
-      "nuevos": 5,
-      "ts": 1797910771,
-      "con_foto": 5
+      "nuevos": 4,
+      "ts": 1797936393,
+      "con_foto": 4
     },
     {
       "fuente": "20minutos CyL",
@@ -78,69 +76,68 @@
       "ok": true,
       "items": 26,
       "nuevos": 19,
-      "ts": 1797910771,
-      "con_foto": 24
+      "ts": 1797936393,
+      "con_foto": 23
     },
     {
       "fuente": "León4Sport",
       "url": "https://www.leon4sport.com/feed/",
       "ok": false,
-      "error": "omitida, se reintenta en 8h",
+      "error": "omitida, se reintenta en 1h",
       "ts": 1797893765
     },
     {
       "fuente": "Pueblo de León",
       "url": "https://www.puebledeleon.es/feed/",
       "ok": false,
-      "error": "omitida, se reintenta en 8h",
+      "error": "omitida, se reintenta en 1h",
       "ts": 1797893765
     },
     {
       "fuente": "León14 Actualidad",
       "url": "https://www.leon14actualidad.com/feed/",
       "ok": false,
-      "error": "omitida, se reintenta en 8h",
+      "error": "omitida, se reintenta en 1h",
       "ts": 1797893765
     },
     {
       "fuente": "Onda Regional",
       "url": "https://www.ondaregional.es/rss/",
       "ok": false,
-      "error": "omitida, se reintenta en 8h",
+      "error": "omitida, se reintenta en 1h",
       "ts": 1797893765
     },
     {
       "fuente": "Televisión CyL",
       "url": "https://www.rtvcyltv.es/rss/",
       "ok": false,
-      "error": "omitida, se reintenta en 8h",
+      "error": "omitida, se reintenta en 1h",
       "ts": 1797893765
     },
     {
       "fuente": "Alfarje",
       "url": "https://alfarje.com/feed/",
       "ok": false,
-      "error": "omitida, se reintenta en 8h",
+      "error": "omitida, se reintenta en 1h",
       "ts": 1797893765
     },
     {
       "fuente": "León Semanal",
       "url": "https://www.leonsemanal.com/feed/",
       "ok": false,
-      "error": "omitida, se reintenta en 8h",
+      "error": "omitida, se reintenta en 1h",
       "ts": 1797893765
     }
   ],
   "publicadas": 100,
   "reparto": {
     "La Nueva Crónica": 15,
-    "La Nueva Crónica · Opinión": 24,
-    "eldiario.es · CyL": 8,
-    "El Español · CyL": 9,
-    "El Bierzo Digital": 8,
-    "Heraldo de León": 15,
+    "La Nueva Crónica · Opinión": 27,
+    "Heraldo de León": 20,
+    "El Bierzo Digital": 10,
     "Heraldo de León · León": 8,
-    "20minutos León": 5,
+    "eldiario.es · CyL": 8,
+    "20minutos León": 4,
     "20minutos CyL": 8
   },
   "minimo_por_fuente": 8
