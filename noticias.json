@@ -1,5 +1,113 @@
 [
   {
+    "titulo": "La Cultural paga la cláusula y se hace con los servicios del extremo Álvaro Domínguez",
+    "link": "https://www.heraldodeleon.es/deportes/cultural/cultural-paga-clausula-hace-servicios-extremo-alvaro-dominguez/20261222232228123931.html",
+    "desc": "El futbolista madrileño, de 20 años, firma por lo que resta de temporada y dos campañas más tras destacar en el Navalcarnero, con el que ha disputado 16 partidos y repartido dos asistencias.",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/22/2026122223205116077.webp",
+    "tipo": "noticia",
+    "pub": 1797978148,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Álvaro Domínguez como primer refuerzo de invierno",
+    "link": "https://www.lanuevacronica.com/deportes/alvaro-dominguez-como-primer-refuerzo-invierno_208891_102.html",
+    "desc": "La Cultural hace oficial la llegada del extremo sub23 procedente del Navalcarnero, tras pagar traspaso, firmando hasta 2029",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/67/77/9/alvaro-dominguez-llega-a-la-cultural-procedente-del-navalcarnero-hasta-2029-navalcarnero.gif",
+    "tipo": "noticia",
+    "pub": 1797971680,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La sentencia de la Trama Eólica protagoniza el Pleno en Castilla y León",
+    "link": "https://www.eldiario.es/castilla-y-leon/politica/sentencia-trama-eolica-protagoniza-pleno-castilla-leon_1_13754819.html",
+    "desc": "La resolución judicial en la que se condenó a excargos de la Junta y empresarios ha centrado las preguntas de control Los jueces de la Trama Eólica dejan en libertad al ex alto cargo de Castilla y…",
+    "img": "https://static.eldiario.es/clip/eb852c7a-4554-44bd-8dbc-7d623a48bf54_16-9-discover-aspect-ratio_default_0.jpg",
+    "tipo": "noticia",
+    "pub": 1797971099,
+    "fuente": "eldiario.es · CyL"
+  },
+  {
+    "titulo": "El consejero de Agricultura de Vox en Castilla y León desata una guerra contra los trabajadores de gestión ambiental",
+    "link": "https://www.eldiario.es/castilla-y-leon/politica/consejero-agricultura-vox-castilla-leon-desata-guerra-trabajadores-gestion-ambiental_1_13754624.html",
+    "desc": "El pasado viernes, el director general de Caza, Pesca y Medio Rural, acudió a la sede de la Fundación Patrimonio Natural y anunció que los trabajos vinculados a su departamento los llevará a cabo…",
+    "img": "https://static.eldiario.es/clip/f7f2d50b-512a-46b2-b439-ebbf7b10722b_16-9-discover-aspect-ratio_default_0_x1016y276.jpg",
+    "tipo": "noticia",
+    "pub": 1797968521,
+    "fuente": "eldiario.es · CyL"
+  },
+  {
+    "titulo": "Los trabajadores de Patrimonio Natural alertan del futuro del urogallo de Valsemana",
+    "link": "https://www.lanuevacronica.com/actualidad/trabajadores-patrimonio-natural-alertan-futuro-urogallo-valsemana_208893_102.html",
+    "desc": "La Junta trasladará a Tragsa desde enero los trabajos de gestión de especies y biodiversidad, mientras la plantilla teme un ERE",
+    "img": "https://www.lanuevacronica.com/uploads/s1/28/01/38/2/imagen-urogallo04122016-1-1-1-1-4-1000x563.jpeg",
+    "tipo": "noticia",
+    "pub": 1797966872,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Sanidad reconoce dificultades para cubrir las guardias de la UCI del Hospital El Bierzo",
+    "link": "https://www.elbierzodigital.com/sanidad-reconoce-dificultades-para-cubrir-las-guardias-de-la-uci-del-hospital-el-bierzo/",
+    "desc": "La falta de profesionales para cubrir las guardias de las unidades de cuidados intensivos (UCI) de los hospitales del Bierzo y de León volvió este martes al debate de las Cortes de Castilla y León.…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/sanidad-reconoce-dificultades-para-cubrir-las-guardias-de-la-uci-del-hospital-el-bierzo-el-bierzo-digital.jpg",
+    "tipo": "noticia",
+    "pub": 1797966707,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "León, entre las siete provincias que se quedan sin grandes premios en la Lotería de Navidad",
+    "link": "https://www.lanuevacronica.com/actualidad/leon-entre-siete-provincias-se-quedan-sin-grandes-premios-en-loteria-navidad_208892_102.html",
+    "desc": "El tercer premio dejó 30 millones en Valcabado del Páramo, aunque los 600 décimos estaban consignados por una administración de Benavente",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/67/18/2/celebracion-del-tercer-premio-de-la-loteria-de-navidad-en-valcabado-del-paramo-6.jpeg",
+    "tipo": "noticia",
+    "pub": 1797965447,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "El PSOE exige responsabilidades por la anulación del nombramiento de la gerente de Atención Primaria de León",
+    "link": "https://www.lanuevacronica.com/actualidad/psoe-exige-responsabilidades-por-anulacion-nombramiento-gerente-atencion-primaria-leon_208889_102.html",
+    "desc": "Vázquez recuerda que la sentencia no es firme y que estudia un recurso de casación, mientras Fernández denuncia la falta de criterios en la convocatoria",
+    "img": "https://www.lanuevacronica.com/uploads/s1/35/29/76/6/whatsapp-image-2026-10-06-at-17-37-48.jpeg",
+    "tipo": "noticia",
+    "pub": 1797963884,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Sanidad reconoce problemas para cubrir las guardias de las UCI de León",
+    "link": "https://www.lanuevacronica.com/actualidad/sanidad-reconoce-problemas-cubrir-guardias-uci-leon_208888_102.html",
+    "desc": "UPL reclama más profesionales \"contratados dignamente\" y \"menos gestores a dedo\" mientras el consejero defiende la colaboración entre hospitales",
+    "img": "https://www.lanuevacronica.com/uploads/s1/34/29/98/0/sanidad-hospital-leon.jpeg",
+    "tipo": "noticia",
+    "pub": 1797963369,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Vázquez garantiza que la UCI del Hospital del Bierzo no cerrará pese a las dificultades para cubrir las guardias",
+    "link": "https://www.lanuevacronica.com/el-bierzo/vazquez-garantiza-uci-hospital-bierzo-no-cerrara-pese-dificultades-cubrir-guardias_208887_102.html",
+    "desc": "El consejero de Sanidad reconoce que ha tenido que recurrir a intensivistas de otros hospitales porque la mitad de la plantilla está exenta de realizar guardias por edad",
+    "img": "https://www.lanuevacronica.com/uploads/s1/30/87/60/5/05max202512716289.jpeg",
+    "tipo": "noticia",
+    "pub": 1797962793,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Carracedelo reúne deporte, magia y actividades infantiles en su Navidad",
+    "link": "https://www.lanuevacronica.com/el-bierzo/carracedelo-reune-deporte-magia-actividades-infantiles-en-su-navidad_208844_102.html",
+    "desc": "El municipio celebrará una nueva edición de su San Silvestre, un torneo de fútbol sala, talleres para los más pequeños y la tradicional Cabalgata de Reyes, entre otras propuestas",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/66/50/9/programa-navideno-2026.png",
+    "tipo": "noticia",
+    "pub": 1797962656,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Una Navidad con la forma de yincana familiar en el Palacín de León",
+    "link": "https://www.lanuevacronica.com/lnc-culturas/navidad-con-forma-yincana-familiar-en-palacin-leon_208874_102.html",
+    "desc": "Las actividades están enmarcadas en la programación navideña del Ayuntamiento",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/67/42/3/el-cartel-de-las-actividades-organizadas-por-la-concejalia-de-accion-y-promocion-cultural-del-ayuntamiento-de-leon.jpeg",
+    "tipo": "noticia",
+    "pub": 1797962156,
+    "fuente": "La Nueva Crónica"
+  },
+  {
     "titulo": "8 software de facturación para cumplir con las obligaciones",
     "link": "https://www.elbierzodigital.com/8-software-de-facturacion-para-cumplir-con-las-obligaciones/",
     "desc": "Hasta hace poco, cumplir con la facturación era poner bien los datos en la factura y presentar el IVA a tiempo. Eso ha cambiado. Ahora la ley se fija también en el programa con el que emites cada…",
@@ -9,22 +117,13 @@
     "fuente": "El Bierzo Digital"
   },
   {
-    "titulo": "Luisa Arias, elegida Personaje Bañezano del Año 2026",
-    "link": "https://www.lanuevacronica.com/actualidad/luisa-arias-elegida-personaje-banezano-ano-2026_208885_102.html",
-    "desc": "El Adelanto Bañezano reconoce la trayectoria de la maestra y su implicación con la vida social, educativa y cultural de la ciudad",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/67/70/8/luisa-arias-elegida-personaje-banezano-del-ano-2026.jpeg",
+    "titulo": "La 'prioridad nacional' de PP y Vox para acceder a vivienda pública en Castilla y León vulnera la legislación europea",
+    "link": "https://www.eldiario.es/castilla-y-leon/politica/prioridad-nacional-pp-vox-acceder-vivienda-publica-castilla-leon-vulnera-legislacion-europea_1_13753418.html",
+    "desc": "Dos comisarios europeos ya han advertido que en la UE existe un \"principio de no discriminación por nacionalidad\" y que se puede pedir un requisito máximo de cinco años de empadronamiento El…",
+    "img": "https://static.eldiario.es/clip/a11c5e6f-1d05-4d63-b864-7d1736aed7ce_16-9-discover-aspect-ratio_default_0_x1290y332.jpg",
     "tipo": "noticia",
-    "pub": 1797960698,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Arantxa Espadas y Bosco, los mejores escaparates navideños de Ponferrada",
-    "link": "https://www.lanuevacronica.com/el-bierzo/arantxa-espadas-bosco-mejores-escaparates-navidenos-ponferrada_208868_102.html",
-    "desc": "La floristería logra el primer premio, dotado con 1.000 euros, y la tienda de complementos de la calle Ancha se lleva los 500 euros del segundo entre 45 propuestas presentadas",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/66/98/8/premiados.jpeg",
-    "tipo": "noticia",
-    "pub": 1797960557,
-    "fuente": "La Nueva Crónica"
+    "pub": 1797960268,
+    "fuente": "eldiario.es · CyL"
   },
   {
     "titulo": "Papá Noel aparca su trineo en Fernando Miranda",
@@ -126,33 +225,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Una Navidad con la forma de yincana familiar en el Palacín de León",
-    "link": "https://www.lanuevacronica.com/lnc-culturas/navidad-con-forma-yincana-familiar-en-palacin-leon_208874_102.html",
-    "desc": "Las actividades están enmarcadas en la programación navideña del Ayuntamiento",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/67/42/3/el-cartel-de-las-actividades-organizadas-por-la-concejalia-de-accion-y-promocion-cultural-del-ayuntamiento-de-leon.jpeg",
-    "tipo": "noticia",
-    "pub": 1797956100,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Papá Noel visita a los hijos de los trabajadores de la Universidad de León",
-    "link": "https://www.lanuevacronica.com/actualidad/papa-noel-visita-hijos-trabajadores-universidad-leon_208875_102.html",
-    "desc": "Los niños entregaron sus cartas y recibieron un regalo por adelantado",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/67/49/0/un-instante-de-la-visita-de-papa-noel-a-la-universidad-de-leon.jpeg",
-    "tipo": "noticia",
-    "pub": 1797955418,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "\"Nos ha tocado a todos\": 30 millones de euros de alegría en Valcabado del Páramo",
-    "link": "https://www.lanuevacronica.com/actualidad/nos-ha-tocado-todos-30-millones-euros-alegria-en-valcabado-paramo_208872_102.html",
-    "desc": "Pilar y Óscar, que regentan el único bar de esta localidad leonesa de apenas 300 habitantes, han vendido 600 décimos del tercer premio de la Lotería de Navidad con un premio de 50.000 euros por boleto",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/67/43/9/frame-22loteria.jpeg",
-    "tipo": "noticia",
-    "pub": 1797954918,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "El PP de Ponferrada y los periodistas brindan por un año de buenas noticias",
     "link": "https://www.elbierzodigital.com/el-pp-de-ponferrada-y-los-periodistas-brindan-por-un-ano-de-buenas-noticias/",
     "desc": "El Partido Popular de Ponferrada mantuvo su tradicional cita navideña con profesionales de los medios de comunicación locales en un encuentro marcado por la cercanía y el ambiente distendido. La…",
@@ -160,15 +232,6 @@
     "tipo": "noticia",
     "pub": 1797954527,
     "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "El Musac refuerza su programa de visitas guiadas por Navidad",
-    "link": "https://www.lanuevacronica.com/lnc-culturas/musac-refuerza-su-programa-visitas-guiadas-por-navidad_208873_102.html",
-    "desc": "Recorridos guiados y talleres familiares en torno a la exposición 'Spazio libero' de Michelangelo Pistoletto centran la oferta cultural del museo",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/67/39/8/una-parte-de-la-exposicion-de-michelangelo-pistoletto-en-el-musac-fernando-otero.jpeg",
-    "tipo": "noticia",
-    "pub": 1797953632,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "Dónde está Benavente, el municipio en el que ha caído el Tercer premio de la Lotería de Navidad 2026",
@@ -205,15 +268,6 @@
     "tipo": "noticia",
     "pub": 1797948411,
     "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Cuatro proyectos bercianos reciben el respaldo de Asodebi y CaixaBank para impulsar el emprendimiento rural",
-    "link": "https://www.lanuevacronica.com/el-bierzo/cuatro-proyectos-bercianos-reciben-respaldo-asodebi-caixabank-impulsar-emprendimiento-rural_208840_102.html",
-    "desc": "Olibier Bierzo, Silverback, Librería Yupi y Forestbierzo HZH son las iniciativas ganadoras de la sexta edición de 'Tierra de Oportunidades', que recibió 12 propuestas en la comarca",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/67/00/4/asodebi.jpeg",
-    "tipo": "noticia",
-    "pub": 1797948068,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "Un balcón de Cabrera Alta y el escaparate de Inevitable, los más navideños de Astorga",
@@ -268,15 +322,6 @@
     "tipo": "noticia",
     "pub": 1797946173,
     "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Golpe al orujo: la Guardia Civil de León interviene más de 210 litros de aguardiente de procedencia ilegal",
-    "link": "https://www.lanuevacronica.com/sucesos/golpe-orujo-guardia-civil-leon-interviene-mas-210-litros-aguardiente-procedencia-ilegal_208871_102.html",
-    "desc": "Además, dos establecimientos hosteleros fueron denunciados por venderlo",
-    "img": "https://www.lanuevacronica.com/uploads/s1/89/61/3/17-07-19-aguardiente-precintado-gc17719.jpeg",
-    "tipo": "noticia",
-    "pub": 1797945367,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "Arantxa Espadas y Bosco ponen la mejor Navidad en sus escaparates",
@@ -396,24 +441,6 @@
     "fuente": "El Bierzo Digital"
   },
   {
-    "titulo": "🔴 Directo | El GORDO se va al 11076 y la suerte pasa de largo en León",
-    "link": "https://www.heraldodeleon.es/leon/directo-sorteo-navidad-leon-suena-gordo/20261222080502123785.html",
-    "desc": "Aranda de Duero (Burgos), Cádiz, Málaga, Plasencia (Cáceres) se llevan 'El Gordo' de la Navidad&nbsp;| 41078, segundo premio | 65539, el tercero | 83256 y el 63042, los cuartos | 46081, 80438,…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/22/2026122209261767928.jpg",
-    "tipo": "noticia",
-    "pub": 1797942002,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Cayetana Álvarez de Toledo presidirá el Congreso y Rollán seguirá al frente del Senado",
-    "link": "https://www.heraldodeleon.es/actualidad/nacional/cayetana-alvarez-toledo-presidira-congreso-rollan-seguira-frente-senado/20261222131039123861.html",
-    "desc": "El PP acuerda con Vox el control de las Mesas de las dos cámaras parlamentarias y asegura los apoyos necesarios para situar a ambos dirigentes en sus respectivas presidencias",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2024/12/21/2024122118430241530.jpg",
-    "tipo": "noticia",
-    "pub": 1797941439,
-    "fuente": "Heraldo de León"
-  },
-  {
     "titulo": "El tercer premio de la Lotería de Navidad, el 65.539, cae íntegro en Benavente",
     "link": "https://www.eldiario.es/castilla-y-leon/tercer-premio-gordo-navidad-65-539-cae-integro-benavente_1_13753496.html",
     "desc": "La Administración número 1 de la villa zamorana tenía consignadas las 205 series del número premiado, que parte se han vendido en ventanilla y otra parte ha viajado a localidades de las provincias…",
@@ -450,15 +477,6 @@
     "fuente": "Heraldo de León · León"
   },
   {
-    "titulo": "La agrupación de baloncesto femenino más importante de Castilla y León reparte casi 9 millones de euros",
-    "link": "https://www.eldiario.es/castilla-y-leon/sociedad/agrupacion-baloncesto-femenino-importante-castilla-leon-reparte-9-millones-euros_1_13752877.html",
-    "desc": "Pucela Basket ha repartido cerca de 1.400 décimos en papeletas de participación Buscador - Premios de la Lotería de Navidad 2026: lista de números premiados La agrupaci&oacute;n de baloncesto…",
-    "img": "https://static.eldiario.es/clip/e10fad91-8085-47d0-b0ea-3eeceef744b7_16-9-discover-aspect-ratio_default_0.jpg",
-    "tipo": "noticia",
-    "pub": 1797934835,
-    "fuente": "eldiario.es · CyL"
-  },
-  {
     "titulo": "Javier Cendón se incorpora a la dirección del Grupo Socialista en el Congreso",
     "link": "https://www.heraldodeleon.es/leon/javier-cendon-incorpora-direccion-grupo-socialista-congreso/20261222110033123828.html",
     "desc": "El secretario general del PSOE de León figura entre los integrantes del equipo que coordinará la actividad parlamentaria socialista en la Cámara Baja durante la nueva legislatura, cuya estructura…",
@@ -484,15 +502,6 @@
     "tipo": "noticia",
     "pub": 1797931441,
     "fuente": "Heraldo de León · León"
-  },
-  {
-    "titulo": "Castilla y León duplica las ayudas a pacientes y acompañantes que acudan al hospital en otra provincia",
-    "link": "https://www.eldiario.es/castilla-y-leon/sociedad/castilla-leon-duplica-ayudas-pacientes-acompanantes-acudan-hospital-provincia_1_13752670.html",
-    "desc": "La prestación por desplazamiento pasará de 0,09 a 0,18 euros por kilómetro recorrido Los presupuestos de Castilla y León para 2027: 28,7 millones para el hospital de Aranda, 23 para el de Palencia y…",
-    "img": "https://static.eldiario.es/clip/4055f609-50ae-4c60-9c24-57dee8b342e4_16-9-discover-aspect-ratio_default_0.jpg",
-    "tipo": "noticia",
-    "pub": 1797929426,
-    "fuente": "eldiario.es · CyL"
   },
   {
     "titulo": "La Justicia vuelve a dar la razón a los conductores por los peajes en el Huerna",
@@ -603,15 +612,6 @@
     "fuente": "La Nueva Crónica · Opinión"
   },
   {
-    "titulo": "El Gobierno en funciones deniega la consulta popular a Treviño sobre su integración en Álava",
-    "link": "https://www.eldiario.es/castilla-y-leon/politica/gobierno-funciones-deniega-consulta-popular-trevino-integracion-alava_1_13752380.html",
-    "desc": "Los informes recabados por el Ejecutivo en funciones concluyen que no se cumplen dos de los cuatro requisitos para autorizarla Vox Castilla y León denuncia ante el Consejo Superior de Deportes la…",
-    "img": "https://static.eldiario.es/clip/efa4b044-420e-4d74-9e44-a6e656072800_16-9-discover-aspect-ratio_default_0.jpg",
-    "tipo": "noticia",
-    "pub": 1797889092,
-    "fuente": "eldiario.es · CyL"
-  },
-  {
     "titulo": "La Cultural se instala en la mediocridad",
     "link": "https://www.lanuevacronica.com/opinion/cultural-se-instala-en-mediocridad_208770_102.html",
     "desc": "",
@@ -645,8 +645,8 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/00/33/2/alfredo-fuertes-3.jpeg"
   },
   {
-    "titulo": "La otra cara del adiós a la temporalidad",
-    "link": "https://www.lanuevacronica.com/opinion/el-editorial/otra-cara-adios-temporalidad_208767_102.html",
+    "titulo": "La viñeta de Cantón",
+    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_208769_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
@@ -654,8 +654,8 @@
     "fuente": "La Nueva Crónica · Opinión"
   },
   {
-    "titulo": "La viñeta de Cantón",
-    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_208769_102.html",
+    "titulo": "La otra cara del adiós a la temporalidad",
+    "link": "https://www.lanuevacronica.com/opinion/el-editorial/otra-cara-adios-temporalidad_208767_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
