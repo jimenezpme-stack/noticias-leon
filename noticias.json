@@ -1,5 +1,110 @@
 [
   {
+    "titulo": "El gordo y el flaco",
+    "link": "https://www.lanuevacronica.com/opinion/gordo-flaco_208831_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797909600,
+    "fuente": "La Nueva Crónica",
+    "autor": "Máximo Álvarez Rodríguez",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/59/4/maximob.jpeg"
+  },
+  {
+    "titulo": "Retazos navideños",
+    "link": "https://www.lanuevacronica.com/opinion/retazos-navidenos_208830_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797909000,
+    "fuente": "La Nueva Crónica",
+    "autor": "Maximino Cañón",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/24/26/86/4/imagen-maximino-canon-png.png"
+  },
+  {
+    "titulo": "Accidentes, bajas y bulos",
+    "link": "https://www.lanuevacronica.com/opinion/tribuna-de-opinion/accidentes-bajas-bulos_208829_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797908700,
+    "fuente": "La Nueva Crónica",
+    "autor": "Elena Blasco Martín"
+  },
+  {
+    "titulo": "La viñeta de Cantón",
+    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_208836_102.html",
+    "desc": "",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/66/35/3/22-12-2026-canton.jpeg",
+    "tipo": "opinion",
+    "pub": 1797908400,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La prevención como prioridad en León",
+    "link": "https://www.lanuevacronica.com/opinion/el-editorial/prevencion-como-prioridad-en-leon_208835_102.html",
+    "desc": "El cáncer y las enfermedades cardiovasculares están detrás de más de la mitad de los fallecimientos que se registran en la provincia, cuya realidad demográfica exige especial atención por parte de…",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797908400,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "¿Por qué habrá más funcionarios del grupo A1 en la derecha?",
+    "link": "https://www.lanuevacronica.com/opinion/por-habra-mas-funcionarios-grupo-a1-en-derecha_208834_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1797908400,
+    "fuente": "La Nueva Crónica",
+    "autor": "La Negrilla"
+  },
+  {
+    "titulo": "Eolas se sumerge en el agrohorror con David Roas: \"La risa y el miedo trabajan de forma muy parecida\"",
+    "link": "https://www.lanuevacronica.com/lnc-culturas/eolas-se-sumerge-en-agrohorror-con-david-roas-risa-miedo-trabajan-forma-muy-parecida_208825_102.html",
+    "desc": "El escritor catalán presentó la semana pasada en San Feliz de Torío su más reciente publicación, 'Territorios', y es uno de los impulsores de la nueva colección del sello leonés",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/66/27/9/un-instante-de-la-puesta-de-largo-de-territorios-de-david-roas-que-estuvo-acompanado-de-natalia-alvarez-mendez-l-n-c.jpeg",
+    "tipo": "noticia",
+    "pub": 1797908400,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Daniel Verbis: \"El espectador es soberano para sacar sus propias interpretaciones\"",
+    "link": "https://www.lanuevacronica.com/lnc-culturas/daniel-verbis-espectador-es-soberano-sacar-sus-propias-interpretaciones_208824_102.html",
+    "desc": "La muestra que podrá visitarse hasta el 16 de enero en la galería Ármaga propone un recorrido por algunas de las obras que el artista considera más relevantes de su trayectoria",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/66/18/8/verbis-ante-su-serie-el-que-guarda-su-boca-guarda-su-alma-vicente-garcia.jpeg",
+    "tipo": "noticia",
+    "pub": 1797908400,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La 'Vieya' recorre este miércoles las calles de Trobajo del Camino para anunciar la Navidad más leonesa",
+    "link": "https://www.lanuevacronica.com/actualidad/vieya-recorre-este-miercoles-calles-trobajo-camino-anunciar-navidad-mas-leonesa_208823_102.html",
+    "desc": "La cabalgata, que se celebra a partir de las 18:30 horas, partirá del pabellón Camino de Santiago en una cita que reivindica las tradiciones de la tierra",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/57/95/8/san-andres-navidad.png",
+    "tipo": "noticia",
+    "pub": 1797908400,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Cambio de estilo en el festival Winterpueblos: se celebra este sábado en un pueblo de León",
+    "link": "https://www.lanuevacronica.com/actualidad/cambio-estilo-en-festival-winterpueblos-se-celebra-este-sabado-en-pueblo-leon_208815_102.html",
+    "desc": "Nueva música para esta edición con el objetivo de acercarse a públicos de todas las edades",
+    "img": "https://www.lanuevacronica.com/uploads/s1/26/65/30/2/winterpueblosalmanzafiesta.jpeg",
+    "tipo": "noticia",
+    "pub": 1797908400,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "El talento local gana protagonismo en el Centro del Clima de La Vid",
+    "link": "https://www.lanuevacronica.com/actualidad/talento-local-gana-protagonismo-en-centro-clima-vid_208807_102.html",
+    "desc": "La última exposición reunió el 57,87% de las visitas, un resultado que el Consistorio quiere prolongar sin renunciar a la dimensión científica",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/65/81/1/el-centro-del-clima-se-ha-convertido-en-un-espacio-de-referencia-para-la-actividad-cultural-estefania-nino.jpeg",
+    "tipo": "noticia",
+    "pub": 1797904800,
+    "fuente": "La Nueva Crónica"
+  },
+  {
     "titulo": "El Gobierno en funciones deniega la consulta popular a Treviño sobre su integración en Álava",
     "link": "https://www.eldiario.es/castilla-y-leon/politica/gobierno-funciones-deniega-consulta-popular-trevino-integracion-alava_1_13752380.html",
     "desc": "Los informes recabados por el Ejecutivo en funciones concluyen que no se cumplen dos de los cuatro requisitos para autorizarla Vox Castilla y León denuncia ante el Consejo Superior de Deportes la…",
@@ -72,15 +177,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "San Pedro Bercianos aúna arte urbano, gastronomía e historia local en una jornada cultural",
-    "link": "https://www.lanuevacronica.com/lnc-culturas/san-pedro-bercianos-auna-arte-urbano-gastronomia-historia-local-en-jornada-cultural_208809_102.html",
-    "desc": "Suco y Peripecia Creativa organizan este próximo sábado 26 de diciembre una cita que combina visitas guiadas, talleres y una comida popular",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/65/85/5/san-pedro-bercianos-auna-arte-urbano-gastronomia-e-historia-local-en-una-jornada-cultural.jpeg",
-    "tipo": "noticia",
-    "pub": 1797878054,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "El cáncer se consolida como la principal causa de muerte entre los leoneses",
     "link": "https://www.lanuevacronica.com/actualidad/cancer-se-consolida-como-principal-causa-muerte-entre-leoneses_208819_102.html",
     "desc": "Si se le suman las enfermedades cardiacas, ambas supusieron el 52,4% de las 6.051 muertes que se registraron en la provincia en 2025, un ligero descenso respecto al año anterior",
@@ -108,24 +204,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Activos y Felices presenta su villancico de 2026 desde el Polígono X",
-    "link": "https://www.lanuevacronica.com/actualidad/activos-felices-presenta-su-villancico-2026-poligono_208821_102.html",
-    "desc": "La iniciativa forma parte de la actividad que la organización desarrolla a lo largo del año para acompañar a las personas mayores",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/66/12/8/activos-y-felices.jpeg",
-    "tipo": "noticia",
-    "pub": 1797872184,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "El candidato del PP a la alcaldía de León acusa a Diez de parecerse a Sánchez",
-    "link": "https://www.lanuevacronica.com/actualidad/candidato-pp-alcaldia-leon-acusa-diez-parecerse-sanchez_208818_102.html",
-    "desc": "David Fernández critica al regidor por \"disparar el gasto sin control ni planificación\" ante una liquidación de más de 640.000 euros por trabajos de limpieza municipales",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/66/08/0/pp-leon-ayuntamiento-david-fernandez.jpeg",
-    "tipo": "noticia",
-    "pub": 1797871410,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "Carolo gana el MVP de la quiniela de Heraldo de León",
     "link": "https://www.heraldodeleon.es/deportes/futbol/carolo-gana-mvp-quiniela-heraldo-leon/20261221174009123777.html",
     "desc": "El vencedor de la quiniela de Heraldo de León logra el mejor resultado de la jornada con seis de diez aciertos posibles y consigue el 'premio de la jornada'",
@@ -142,24 +220,6 @@
     "tipo": "noticia",
     "pub": 1797870878,
     "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Jesús Divino Obrero enciende la Navidad en el barrio de El Ejido de León",
-    "link": "https://www.lanuevacronica.com/actualidad/jesus-divino-obrero-enciende-navidad-en-barrio-ejido-leon_208816_102.html",
-    "desc": "La hermandad inauguró el pasado viernes el belén en la iglesia parroquial, con un acto que incluyó concierto de villancicos y chocolatada",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/66/00/5/belen-jesus-divino-obrero-1.jpeg",
-    "tipo": "noticia",
-    "pub": 1797870500,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Ola de actos vandálicos en este pueblo de León: destrozan marquesinas, decorado navideño y señales",
-    "link": "https://www.lanuevacronica.com/actualidad/ola-actos-vandalicos-en-este-pueblo-leon-destrozan-marquesinas-decorado-navideno-senales_208814_102.html",
-    "desc": "Estos incidentes se han registrado en unos pocos días y desde el Ayuntamiento han puesto los hechos en conocimiento de la Guardia Civil",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/65/98/9/vandalismopueblo.jpeg",
-    "tipo": "noticia",
-    "pub": 1797869819,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "El nuevo mapa de autobuses mantendrá las paradas en 410 municipios de Castilla y León y llegará a pueblos pequeños",
@@ -216,15 +276,6 @@
     "fuente": "El Bierzo Digital"
   },
   {
-    "titulo": "José Vega celebra cien años de vida y una gran familia en Astorga",
-    "link": "https://www.lanuevacronica.com/actualidad/jose-vega-celebra-cien-anos-vida-gran-familia-en-astorga_208811_102.html",
-    "desc": "El Ayuntamiento astorgano rinde un sentido y sencillo homenaje a un querido vecino de la ciudad que dedicó buena parte de su vida profesional al oficio de carnicero",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/65/94/9/jose-vega-celebra-cien-anos-de-vida-y-una-gran-familia-en-astorga.jpeg",
-    "tipo": "noticia",
-    "pub": 1797866488,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "Mañueco, rotundo tras el indulto del Gobierno de Sánchez al exfiscal general: “Es faltar el respeto a la Justicia”",
     "link": "https://www.elespanol.com/castilla-y-leon/region/20261221/manueco-rotundo-indulto-gobierno-sanchez-exfiscal-general-faltar-respeto-justicia/1003744502557_0.html",
     "desc": "El presidente de la Junta de Castilla y León ha defendido la necesidad de “recuperar la confianza en nuestras instituciones y garantizar el pleno respeto al Estado de derecho”. Más información:…",
@@ -279,15 +330,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Mansurle aprueba un presupuesto de 1,33 millones de euros para 2027",
-    "link": "https://www.lanuevacronica.com/actualidad/mansurle-aprueba-presupuesto-133-millones-euros-2027_208808_102.html",
-    "desc": "La Mancomunidad de Municipios del Sur de León destinará 202.000 euros a inversiones y solicitará una ayuda a la Junta de Castilla y León para adquirir un nuevo camión",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/65/83/3/mansurle-aprueba-un-presupuesto-de-1-33-millones-de-euros-para-2027.jpeg",
-    "tipo": "noticia",
-    "pub": 1797863356,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "Detenida en León la cuñada del ganadero asesinado en Ribadesella en 2025",
     "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/detenida-leon-cunada-ganadero-asesinado-ribadesella-2025/20261221152431123765.html",
     "desc": "La Guardia Civil arresta a Magdalena Berjón en la provincia leonesa y a su hermana, María del Mar Berjón, viuda de José Antonio Otero Toraño, en la localidad asturiana de Cueves, dentro de una…",
@@ -321,6 +363,24 @@
     "img": "https://i.ytimg.com/vi/tSBRqQl51Ek/hqdefault.jpg",
     "tipo": "noticia",
     "pub": 1797862351,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Los niños no quieren escribir y sus padres no saben cómo ayudarles: el problema que alerta a los investigadores",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/leon/20261221/ninos-no-quieren-escribir-padres-saben-ayudarles-problema-alerta-investigadores/1003744502449_0.html",
+    "desc": "Un estudio de la Universidad de León, con más de 1.400 escolares y sus familias, revela las dificultades de los padres para ayudar a sus hijos con las tareas de escritura y reclama una mayor…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11429457.jpg?p=c:3599:2025:nowe:224:589/w:1706/h:960&h=XIY6Zdb0",
+    "tipo": "noticia",
+    "pub": 1797861894,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "Los alumnos del Gil y Carrasco se unen a AECC para pintar de navidad el Hospital del Bierzo",
+    "link": "https://www.heraldodeleon.es/el-bierzo/alumnos-gil-carrasco-unen-aecc-pintar-navidad-hospital-bierzo/20261221150037123758.html",
+    "desc": "El coro del instituto ofreció un recital musical en la sala de respiro oncohematológico&nbsp;",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/21/2026122115001497868.jpg",
+    "tipo": "noticia",
+    "pub": 1797861637,
     "fuente": "Heraldo de León"
   },
   {
@@ -841,67 +901,6 @@
     "fuente": "La Nueva Crónica · Opinión",
     "autor": "Jesús Coca Aguilera",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/09/70/3/jesus-coca-03-08-23.jpeg"
-  },
-  {
-    "titulo": "Réquiem por un jardín oculto",
-    "link": "https://www.lanuevacronica.com/opinion/requiem-por-jardin-oculto_208596_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797565200,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "José Álvarez Guerra",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/31/7/jose-alvarez-guerrab.jpeg"
-  },
-  {
-    "titulo": "Lo que sobra de la extra",
-    "link": "https://www.lanuevacronica.com/opinion/sobra-extra_208595_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797564000,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Juan Pablo García Valadés",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/84/05/5/juan-pablo-garcia-valades-3.jpeg"
-  },
-  {
-    "titulo": "Agroalimentación",
-    "link": "https://www.lanuevacronica.com/opinion/agroalimentacion_208594_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797563400,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "José Antonio Turrado",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/06/54/5/foto-turrado-cronica-nueva.jpeg"
-  },
-  {
-    "titulo": "Prueba de agudeza: despeje las X",
-    "link": "https://www.lanuevacronica.com/opinion/la-negrilla/prueba-agudeza-despeje_208598_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797562800,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "La Negrilla"
-  },
-  {
-    "titulo": "Casas vacías en pueblos sin habitantes",
-    "link": "https://www.lanuevacronica.com/opinion/el-editorial/casas-vacias-en-pueblos-sin-habitantes_208600_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797562800,
-    "fuente": "La Nueva Crónica · Opinión"
-  },
-  {
-    "titulo": "La viñeta de Cantón",
-    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_208601_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797562800,
-    "fuente": "La Nueva Crónica · Opinión"
   },
   {
     "titulo": "La Catedral de Burgos termina la restauración del sepulcro del arcediano Fuente Pelayo y halla una cámara debajo",
