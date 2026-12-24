@@ -1,5 +1,113 @@
 [
   {
+    "titulo": "Solidaridad y cariño en la cena de Nochebuena del comedor social",
+    "link": "https://www.heraldodeleon.es/leon/cena-nochebuena-inicia-menus-especiales-navidad-comedor-social-leon/20261224202204124241.html",
+    "desc": "La Asociación Leonesa de Caridad quiere compartir con los usuarios un menú festivo para acompañar a las personas sin recursos y en situación de soledad en estas fechas familiares",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/24/2026122420175360300.jpg",
+    "tipo": "noticia",
+    "pub": 1798140124,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Multitudinaria 'Tardebuena' en León",
+    "link": "https://www.heraldodeleon.es/leon/leon-desborda-todas-previsiones-tardebuena-multitudinaria/20261224185520124214.html",
+    "desc": "La Plaza Mayor se ha convertido este 24 de diciembre en el epicentro de una celebración que ha llenado también la Plaza de Regla, el Barrio Húmedo y el Barrio Romántico, entre sesiones de DJ y…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/24/2026122418530222548.jpg",
+    "tipo": "noticia",
+    "pub": 1798134920,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "La niebla engelante dificultará el tráfico en Castilla y León esta Nochebuena: la visibilidad no alcanzará los 100 metros",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/20261224/niebla-engelante-dificultara-trafico-castilla-leon-nochebuena-visibilidad-no-alcanzara-metros/1003744507208_0.html",
+    "desc": "La Aemet ha activado el aviso a amarillo en zonas de meseta de hasta en seis provincias de la Comunidad. Más información: El lugar más frío de España es un puerto de Castilla y León con 6,2 grados…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/10811127.jpg?p=w:1706/h:960&h=1UQg9xIx",
+    "tipo": "noticia",
+    "pub": 1798133529,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "León afronta una Nochebuena con nieblas densas y riesgo de placas de hielo",
+    "link": "https://www.heraldodeleon.es/leon/leon-afronta-nochebuena-nieblas-densas-riesgo-placas-hielo/20261224182452124213.html",
+    "desc": "El aviso amarillo de la Aemet comenzará a las 22.00 horas y afectará a seis provincias de Castilla y León, con visibilidad inferior a los 100 metros en zonas de meseta",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/08/2026120813055132039.jpg",
+    "tipo": "noticia",
+    "pub": 1798133092,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Activada la alerta amarilla por nieblas de cara al día de Navidad",
+    "link": "https://www.lanuevacronica.com/actualidad/activada-alerta-amarilla-por-nieblas-cara-dia-navidad_208999_102.html",
+    "desc": "Las nieblas podrían ser engelantes durante la madrugada en las zonas de meseta",
+    "img": "https://www.lanuevacronica.com/uploads/s1/21/96/24/4/niebla27-12-2019-1-1-1.jpeg",
+    "tipo": "noticia",
+    "pub": 1798131385,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La Bañeza comparte la Escoba de Oro con los trabajadores de limpieza en su encuentro navideño",
+    "link": "https://www.lanuevacronica.com/actualidad/baneza-comparte-escoba-oro-con-trabajadores-limpieza-en-su-encuentro-navideno_208998_102.html",
+    "desc": "El alcalde, Javier Carrera, agradece el esfuerzo de la plantilla y repasa las mejoras del servicio, como la nueva maquinaria, el quinto contenedor y los futuros puntos limpios móviles",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/70/00/7/image.jpeg",
+    "tipo": "noticia",
+    "pub": 1798130995,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "El Ademar confirma la salida de Luis Puertas y asegura que le ofreció seguir en el club en otro puesto",
+    "link": "https://www.lanuevacronica.com/deportes/ademar-confirma-salida-luis-puertas-asegura-ofrecio-seguir-en-club-en-otro-puesto_208994_102.html",
+    "desc": "La directiva defiende que el cese responde a \"criterios deportivos\" para buscar un revulsivo ante la situación clasificatoria y asegura que ya trabaja en la incorporación de un nuevo técnico",
+    "img": "https://www.lanuevacronica.com/uploads/s1/32/00/43/1/puertas27225.jpeg",
+    "tipo": "noticia",
+    "pub": 1798130421,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Susto en la Catedral de León: los bomberos acuden a la Pulchra tras activarse una alarma",
+    "link": "https://www.lanuevacronica.com/sucesos/susto-en-catedral-leon-bomberos-acuden-pulchra-activarse-alarma_208996_102.html",
+    "desc": "Efectivos del cuerpo y Policía Local acudieron a la zona tras activarse de forma automática una de las alarmas contraincendios",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/69/96/7/los-bomberos-de-leon-dentro-de-la-catedral.jpeg",
+    "tipo": "noticia",
+    "pub": 1798129778,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "¿Qué habrá sido del plinton?",
+    "link": "https://www.lanuevacronica.com/a-la-contra-2/que-habra-sido-plinton_208997_102.html",
+    "desc": "La última de La Nueva Crónica",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/69/98/1/imagen-sau6128.jpeg",
+    "tipo": "noticia",
+    "pub": 1798129696,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "El alcalde de León felicita la Navidad a los vecinos en la previa de un año \"especialmente importante para la ciudad\"",
+    "link": "https://www.lanuevacronica.com/actualidad/alcalde-leon-felicita-navidad-vecinos-en-previa-ano-especialmente-importante-ciudad_208993_102.html",
+    "desc": "José Antonio Diez espera poder continuar al frente del ayuntamiento \"y dar continuidad al proyecto iniciado hace ocho años\"",
+    "img": "https://www.lanuevacronica.com/uploads/s1/34/88/27/2/el-alcalde-de-leon-jose-antonio-diez.jpeg",
+    "tipo": "noticia",
+    "pub": 1798127741,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Herido un ciclista tras chocar contra un turismo en el Puente Villarente",
+    "link": "https://www.lanuevacronica.com/sucesos/herido-ciclista-chocar-contra-turismo-en-puente-villarente_208992_102.html",
+    "desc": "El accidente tuvo lugar alrededor de las 13.19 horas de este jueves y el afectado es un varón de unos 45 años, según el 112 de Castilla y León",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/69/25/7/112-la-nueva-cronica-4-1000x563-4-1000x563-4-1000x563-4-1000x563-4-1000x563-4-1000x563.jpeg",
+    "tipo": "noticia",
+    "pub": 1798127347,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Piden la apertura permanente de 27 camas en el hospital Monte San Isidro",
+    "link": "https://www.lanuevacronica.com/actualidad/uso-pide-cese-gerentes-sanitarios-leon-respalda-mocion-por-monte-san-isidro_208991_102.html",
+    "desc": "USO reclama además un plan de reforma para el Santa Isabel y transparencia en el reparto de la productividad variable",
+    "img": "https://www.lanuevacronica.com/uploads/s1/88/84/5/monte-san-isidro-01-07-2019.jpeg",
+    "tipo": "noticia",
+    "pub": 1798126532,
+    "fuente": "La Nueva Crónica"
+  },
+  {
     "titulo": "Pollán sale en defensa del general Asarta por su \"Viva España\" en el Congreso: \"¿A qué degradación hemos llegado?\"",
     "link": "https://www.elespanol.com/castilla-y-leon/region/20261224/pollan-sale-defensa-general-asarta-viva-espana-congreso-degradacion-llegado/1003744507093_0.html",
     "desc": "El vicepresidente de la Junta de Castilla y León cuestiona las críticas al discurso con el que el diputado de Vox ha abierto la nueva legislatura. Más información: Asarta, diputado de mayor edad:…",
@@ -280,33 +388,6 @@
     "fuente": "El Bierzo Digital"
   },
   {
-    "titulo": "La San Silvestre de León se consolida como referente a nivel nacional",
-    "link": "https://www.lanuevacronica.com/deportes/san-silvestre-leon-se-consolida-como-referente-nivel-nacional_208988_102.html",
-    "desc": "La leonesa Marta García y Mariano García buscarán revalidar su triunfo en una carrera con grandes nombres y casi 10.000 corredores",
-    "img": "https://www.lanuevacronica.com/uploads/s1/31/18/21/8/san-silvestre-leon-9.jpeg",
-    "tipo": "noticia",
-    "pub": 1798107583,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "La Guardia Civil detiene a un conductor con 99 gramos de hachís en la AP-71",
-    "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/guardia-civil-detiene-conductor-ap-71-localizar-99-gramos-hachis/20261224111048124182.html",
-    "desc": "La droga fue encontrada en un bolsillo de la chaqueta del conductor durante un control de vehículos en la autopista",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/24/2026122411075656330.jpg",
-    "tipo": "noticia",
-    "pub": 1798107048,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Detenido un conductor en la autopista entre León y Astorga con 99 gramos de hachís escondidos en la chaqueta",
-    "link": "https://www.lanuevacronica.com/sucesos/detenido-conductor-en-autopista-entre-leon-astorga-con-99-gramos-hachis-escondidos-en-chaqueta_208987_102.html",
-    "desc": "Agentes de la Usecic y del Servicio Cinológico de la Guardia Civil localizaron la droga durante un punto de verificación de vehículos en la autopista; el conductor reconoció que era suya",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/69/93/5/image.jpeg",
-    "tipo": "noticia",
-    "pub": 1798106885,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "San Isidro confía en abrir la temporada de esquí el día 26 con hasta diez kilómetros de pistas",
     "link": "https://www.elbierzodigital.com/san-isidro-confia-en-abrir-la-temporada-de-esqui-el-dia-26-con-hasta-diez-kilometros-de-pistas/",
     "desc": "La estación invernal de San Isidro se prepara para dar comienzo a la temporada de esquí este sábado, 26 de diciembre , aunque la apertura estará condicionada por la evolución meteorológica de los…",
@@ -314,33 +395,6 @@
     "tipo": "noticia",
     "pub": 1798106771,
     "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "Rosana y sus hijos, Diego y Álvaro, regalan música y recuerdos a las personas con demencia de Zamora",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/zamora/20261224/rosana-hijos-diego-alvaro-regalan-musica-recuerdos-personas-demencia-zamora/1003744506609_0.html",
-    "desc": "Una madre y sus dos hijos comparten una emotiva jornada de villancicos, violín y violonchelo con los usuarios del centro terapéutico Ciudad Jardín de AFA. Más información: Cerebros con alzhéimer y…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11431998.jpg?p=w:1706/h:960&h=BY75c4Xk",
-    "tipo": "noticia",
-    "pub": 1798106604,
-    "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "Dos accidentes de tráfico en Ponferrada y Cacabelos dejan cuatro personas heridas",
-    "link": "https://www.heraldodeleon.es/el-bierzo/dos-accidentes-trafico-ponferrada-cacabelos-dejan-cuatro-personas-afectadas/20261224110101124180.html",
-    "desc": "Los siniestros se produjeron este miércoles en la comarca del Bierzo; en Ponferrada, una furgoneta comenzó a arder tras colisionar contra un turismo en la N-6, mientras que en Cacabelos chocaron dos…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/08/20/2025082011572650502.jpg",
-    "tipo": "noticia",
-    "pub": 1798106461,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Denuncian que Valdevimbre limite la comida a las colonias felinas al horario nocturno",
-    "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/denuncian-que-valdevimbre-restrinja-alimentacion-colonias-felinas-horario-nocturno/20261224105913124179.html",
-    "desc": "Pacma y Sacrificio Cero León reclaman al Ayuntamiento que elimine la limitación horaria, que establece el suministro de comida y agua entre las 20:00 y las 8:00 horas",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/03/18/2026031812081232366.jpg",
-    "tipo": "noticia",
-    "pub": 1798106353,
-    "fuente": "Heraldo de León"
   },
   {
     "titulo": "La base de Cueto recibirá 3,35 millones para reforzar sus cuadrillas contra incendios",
@@ -352,58 +406,13 @@
     "fuente": "El Bierzo Digital"
   },
   {
-    "titulo": "La joya del siglo XV con la que Mañueco felicita la Navidad y su guiño a un santo vallisoletano",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/20261224/joya-siglo-xv-manueco-felicita-navidad-guino-santo-vallisoletano/1003744506556_0.html",
-    "desc": "El presidente de la Junta rescata una pintura del retablo de Santa María de Arbás, en Mayorga, en el año del tercer centenario de la canonización de Santo Toribio de Mogrovejo. Más información:…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11431947.jpg?p=w:1706/h:960&h=Y5hMREw0",
-    "tipo": "noticia",
-    "pub": 1798105683,
-    "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "Denuncian que Valdevimbre solo permita alimentar a las colonias felinas en horario nocturno",
-    "link": "https://www.lanuevacronica.com/actualidad/denuncian-valdevimbre-solo-permita-alimentar-colonias-felinas-en-horario-nocturno_208986_102.html",
-    "desc": "Presentan sendos escritos ante el Ayuntamiento para exigir la retirada de una medida que consideran \"contraria al bienestar animal\"",
-    "img": "https://www.lanuevacronica.com/uploads/s1/24/71/38/2/colonia-gatos-leon.jpeg",
-    "tipo": "noticia",
-    "pub": 1798105611,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "UPL pide priorizar los productos de León, Zamora y Salamanca en Navidad",
     "link": "https://www.heraldodeleon.es/leon/upl-pide-priorizar-productos-leon-zamora-salamanca-compras-navidenas/20261224104435124178.html",
     "desc": "La formación leonesista reivindica el consumo de alimentos elaborados con materias primas de las tres provincias para apoyar a agricultores, ganaderos e industrias agroalimentarias y contribuir a…",
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/04/21/2025042109075315859.jpg",
     "tipo": "noticia",
     "pub": 1798105475,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "La Cabra Mecánica llega este sábado a Ponferrada con su gira de 2026",
-    "link": "https://www.elbierzodigital.com/la-cabra-mecanica-llega-este-sabado-a-ponferrada-con-su-gira-de-2026/",
-    "desc": "La Cabra Mecánica actuará este sábado, 26 de diciembre , en Ponferrada dentro de la gira que está llevando al grupo por distintos escenarios de la península durante 2026. La cita será en la Sala H ,…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/la-cabra-mecanica-llega-este-sabado-a-ponferrada-con-su-gira-de-2026-el-bierzo-digital.jpg",
-    "tipo": "noticia",
-    "pub": 1798105295,
-    "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "UPL llama a los leoneses a consumir productos locales en Navidad",
-    "link": "https://www.lanuevacronica.com/actualidad/upl-llama-leoneses-consumir-productos-locales-en-navidad_208985_102.html",
-    "desc": "UPL anima a consumir productos elaborados en León, Zamora y Salamanca con materias primas procedentes de las explotaciones de las tres provincias para defender a sus agricultores y ganaderos",
-    "img": "https://www.lanuevacronica.com/uploads/s1/23/69/35/8/productos-leon-premios-121019-2.jpeg",
-    "tipo": "noticia",
-    "pub": 1798105293,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Belén Sánchez Campos: \"Me interesa detenerme en los pequeños fragmentos\"",
-    "link": "https://www.lanuevacronica.com/lnc-culturas/belen-sanchez-campos-me-interesa-detenerme-en-pequenos-fragmentos_208964_102.html",
-    "desc": "La fotógrafa leonesa expone en la galería Espacio E durante el presente mes de diciembre una muestra de imágenes a las que se han añadido franjas de color lacado",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/69/21/8/imagen-pablo-y-bele-n-explican-la-idea-creativa-de-su-experiencia.jpeg",
-    "tipo": "noticia",
-    "pub": 1798104722,
-    "fuente": "La Nueva Crónica"
+    "fuente": "Heraldo de León · León"
   },
   {
     "titulo": "¡Cuelga tu felicitación en el ramo leonés de Heraldo de León!",
@@ -464,13 +473,22 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/26/49/50/9/javier-callado-2025.jpeg"
   },
   {
+    "titulo": "A Jesús Courel",
+    "link": "https://www.lanuevacronica.com/el-bierzo/jesus-courel_208967_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798083300,
+    "fuente": "La Nueva Crónica · Opinión"
+  },
+  {
     "titulo": "Obituario",
     "link": "https://www.lanuevacronica.com/opinion/obituario_208977_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
     "pub": 1798083000,
-    "fuente": "La Nueva Crónica",
+    "fuente": "La Nueva Crónica · Opinión",
     "autor": "Vicente de Barrio",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/77/vicente-barriob.jpeg"
   },
@@ -481,7 +499,7 @@
     "img": null,
     "tipo": "opinion",
     "pub": 1798082400,
-    "fuente": "La Nueva Crónica",
+    "fuente": "La Nueva Crónica · Opinión",
     "autor": "Secundino Llorente",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/33/07/37/3/secundino.jpeg"
   },
@@ -492,7 +510,7 @@
     "img": null,
     "tipo": "opinion",
     "pub": 1798081800,
-    "fuente": "La Nueva Crónica",
+    "fuente": "La Nueva Crónica · Opinión",
     "autor": "Álvaro Alonso",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/26/12/19/2/imagen-alvaro-alonso-copia.jpeg"
   },
@@ -500,19 +518,10 @@
     "titulo": "La viñeta de Cantón",
     "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_208982_102.html",
     "desc": "",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/69/53/1/24-12-2026-canton.jpeg",
-    "tipo": "opinion",
-    "pub": 1798081200,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "La lucha contra el fuego no admite descansos",
-    "link": "https://www.lanuevacronica.com/opinion/el-editorial/lucha-contra-fuego-no-admite-descansos_208981_102.html",
-    "desc": "La inversión de 12,6 millones que la Junta ha aprobado para renovar las cuadrillas helitransportadas y nocturnas de cuatro bases de León supone un paso más hacia la consolidación de un operativo…",
     "img": null,
     "tipo": "opinion",
     "pub": 1798081200,
-    "fuente": "La Nueva Crónica"
+    "fuente": "La Nueva Crónica · Opinión"
   },
   {
     "titulo": "Das más vueltas que la Diputación con los cuadros de sus presidentes",
@@ -521,8 +530,17 @@
     "img": null,
     "tipo": "opinion",
     "pub": 1798081200,
-    "fuente": "La Nueva Crónica",
+    "fuente": "La Nueva Crónica · Opinión",
     "autor": "La Negrilla"
+  },
+  {
+    "titulo": "La lucha contra el fuego no admite descansos",
+    "link": "https://www.lanuevacronica.com/opinion/el-editorial/lucha-contra-fuego-no-admite-descansos_208981_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798081200,
+    "fuente": "La Nueva Crónica · Opinión"
   },
   {
     "titulo": "El Sindicato de Bomberos de Valladolid despliega una pancarta para denunciar su precaria situación",
@@ -558,15 +576,6 @@
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/12/24/2025122419170251658.jpg",
     "tipo": "noticia",
     "pub": 1798041923,
-    "fuente": "Heraldo de León · León"
-  },
-  {
-    "titulo": "Papá Noel y los moteros solidarios llevan la Navidad a los niños del Hospital",
-    "link": "https://www.heraldodeleon.es/leon/papa-noel-moteros-solidarios-llevan-navidad-ninos-hospital-leon/20261223152406124103.html",
-    "desc": "La tradicional visita ha reunido a Policía Nacional, Guardia Civil, Policía Local, Bomberos y asociaciones ciudadanas en una jornada de regalos y sorpresas | Los personajes de Star Wars se han…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/23/2026122315134180269.jpg",
-    "tipo": "noticia",
-    "pub": 1798035846,
     "fuente": "Heraldo de León · León"
   },
   {
@@ -830,17 +839,6 @@
     "fuente": "La Nueva Crónica · Opinión",
     "autor": "Jorge Brugos",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/50/81/4/jorge-brugos.jpeg"
-  },
-  {
-    "titulo": "Feliz Navidad",
-    "link": "https://www.lanuevacronica.com/opinion/feliz-navidad_208765_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797822600,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Alfredo E. Fuertes",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/00/33/2/alfredo-fuertes-3.jpeg"
   },
   {
     "titulo": "La Asociación Española Contra el Cáncer de León alerta de un error en sus participaciones de la Lotería de Navidad",
