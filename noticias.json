@@ -515,15 +515,6 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/26/12/19/2/imagen-alvaro-alonso-copia.jpeg"
   },
   {
-    "titulo": "La viñeta de Cantón",
-    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_208982_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1798081200,
-    "fuente": "La Nueva Crónica · Opinión"
-  },
-  {
     "titulo": "Das más vueltas que la Diputación con los cuadros de sus presidentes",
     "link": "https://www.lanuevacronica.com/opinion/la-negrilla/das-mas-vueltas-diputacion-con-cuadros-sus-presidentes_208980_102.html",
     "desc": "",
@@ -536,6 +527,15 @@
   {
     "titulo": "La lucha contra el fuego no admite descansos",
     "link": "https://www.lanuevacronica.com/opinion/el-editorial/lucha-contra-fuego-no-admite-descansos_208981_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798081200,
+    "fuente": "La Nueva Crónica · Opinión"
+  },
+  {
+    "titulo": "La viñeta de Cantón",
+    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_208982_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
