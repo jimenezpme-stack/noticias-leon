@@ -1,5 +1,23 @@
 [
   {
+    "titulo": "El Castle Fest sirve las gomiuvas con ritmo electrónico",
+    "link": "https://www.elbierzodigital.com/el-castle-fest-sirve-las-gomiuvas-con-ritmo-electronico/",
+    "desc": "La Nochevieja se adelantó unos días en Ponferrada. La avenida del Castillo se llenó de música, baile y ambiente festivo desde las 21.00 horas de este sábado con la celebración de la cuarta edición…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/el-castle-fest-sirve-las-gomiuvas-con-ritmo-electronico-el-bierzo-digital.jpg",
+    "tipo": "noticia",
+    "pub": 1798323314,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "El Pajariel se convierte en la Puerta del Sol berciana para despedir 2026",
+    "link": "https://www.elbierzodigital.com/el-pajariel-se-convierte-en-la-puerta-del-sol-para-despedir-2026/",
+    "desc": "El frío no pudo con la tradición. Multitud de personas volvieron a subir al monte Pajariel para despedir el año de una manera muy especial y dar la bienvenida a 2027. Con las uvas preparadas y…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/campanadas-en-el-pajariel-el-bierzo-digital-4.jpeg",
+    "tipo": "noticia",
+    "pub": 1798321882,
+    "fuente": "El Bierzo Digital"
+  },
+  {
     "titulo": "La Corre y Come de Vegas del Condado bate su récord de participación",
     "link": "https://www.lanuevacronica.com/deportes/corre-come-vegas-condado-bate-su-record-participacion_209037_102.html",
     "desc": "Mario Ferreras y Pilar de la Fuente fueron los más rápidos de una prueba con 234 participantes y en la que Alicia García se volvió a subir al pódium como en las nueve ediciones anteriores",
@@ -396,24 +414,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Los jabalíes vuelven a Campo por Navidad",
-    "link": "https://www.elbierzodigital.com/los-jabalies-vuelven-a-campo-por-navidad/",
-    "desc": "La Navidad también parece haber despertado el apetito de los jabalíes en Campo. Cuatro ejemplares volvieron a dejarse ver durante la noche, coincidiendo con el paseo de Oto junto a su propietario…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/los-jabalies-vuelven-a-campo-por-navidad-el-bierzo-digital.jpg",
-    "tipo": "noticia",
-    "pub": 1798279698,
-    "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "\"Solo queremos poner la luz de la Navidad en las noches oscuras\"",
-    "link": "https://www.lanuevacronica.com/lnc-culturas/solo-queremos-poner-luz-navidad-en-noches-oscuras_209025_102.html",
-    "desc": "Un buen número de Casas de Luz (de Navidad) se aparecen en el horizonte de las carreteras, algunas espectaculares, como las de Llama o Villanueva de las Manzanas",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/70/32/7/la-espectacular-decoracion-que-desde-hace-unos-anos-prepara-durante-meses-sara-en-llama-para-ir-mejorando-y-anadiendo-algo-cada-navidad.jpeg",
-    "tipo": "noticia",
-    "pub": 1798279655,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "La educación en León pierde terreno: la obtención del título de ESO cae al 74% y sitúa a la provincia entre las peores de España",
     "link": "https://www.heraldodeleon.es/leon/educacion-leon-pierde-terreno-obtencion-titulo-cae-74-situa-provincia-entre-peores-espana/20261226085624124212.html",
     "desc": "La provincia cae hasta el puesto 48 de los 52 territorios analizados y solo presenta mejores resultados que Segovia, Teruel, Melilla y Ceuta, tras perder 7,6 puntos en un curso",
@@ -640,15 +640,6 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/26/12/19/2/imagen-alvaro-alonso-copia.jpeg"
   },
   {
-    "titulo": "La lucha contra el fuego no admite descansos",
-    "link": "https://www.lanuevacronica.com/opinion/el-editorial/lucha-contra-fuego-no-admite-descansos_208981_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1798081200,
-    "fuente": "La Nueva Crónica · Opinión"
-  },
-  {
     "titulo": "La viñeta de Cantón",
     "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_208982_102.html",
     "desc": "",
@@ -666,6 +657,15 @@
     "pub": 1798081200,
     "fuente": "La Nueva Crónica · Opinión",
     "autor": "La Negrilla"
+  },
+  {
+    "titulo": "La lucha contra el fuego no admite descansos",
+    "link": "https://www.lanuevacronica.com/opinion/el-editorial/lucha-contra-fuego-no-admite-descansos_208981_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798081200,
+    "fuente": "La Nueva Crónica · Opinión"
   },
   {
     "titulo": "El Sindicato de Bomberos de Valladolid despliega una pancarta para denunciar su precaria situación",
