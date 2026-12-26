@@ -1,5 +1,94 @@
 [
   {
+    "titulo": "Clinvanjó",
+    "link": "https://www.lanuevacronica.com/opinion/clinvanjo_209021_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798256700,
+    "fuente": "La Nueva Crónica",
+    "autor": "Marta Redondo",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/82/58/1/marfte-redondo-2.jpeg"
+  },
+  {
+    "titulo": "Los mismos de siempre y alguno nuevo",
+    "link": "https://www.lanuevacronica.com/opinion/mismos-siempre-alguno-nuevo_209020_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798256700,
+    "fuente": "La Nueva Crónica",
+    "autor": "Ángel Suárez Corrons",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/22/43/58/0/angel-suarez-2024.jpeg"
+  },
+  {
+    "titulo": "Blanca Navidad",
+    "link": "https://www.lanuevacronica.com/opinion/blanca-navidad_209018_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798256400,
+    "fuente": "La Nueva Crónica",
+    "autor": "Marta Muñiz Rueda",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/32/98/30/2/marta-muniz.gif"
+  },
+  {
+    "titulo": "Mujeres mayores en los pueblos: cuando la soledad tiene género",
+    "link": "https://www.lanuevacronica.com/opinion/mujeres-mayores-en-pueblos-cuando-soledad-tiene-genero_209019_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798255800,
+    "fuente": "La Nueva Crónica",
+    "autor": "Marina Diez",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/29/72/00/2/imagen-marina-diez.gif"
+  },
+  {
+    "titulo": "La historia de Gordón toma la palabra",
+    "link": "https://www.lanuevacronica.com/actualidad/historia-gordon-toma-palabra_209012_102.html",
+    "desc": "a Pola y Ciñera recuperan su memoria colectiva con paneles sobre su historia más reciente",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/70/13/9/imagen-de-la-nueva-estructura-colocada-en-la-localidad-de-la-pola-e-nino.jpeg",
+    "tipo": "noticia",
+    "pub": 1798254300,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La viñeta de Los Compadres Leoneses",
+    "link": "https://www.lanuevacronica.com/opinion/compadres-leoneses/vineta-compadres-leoneses_209023_102.html",
+    "desc": "",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/70/26/4/26-diciembre.jpeg",
+    "tipo": "opinion",
+    "pub": 1798254000,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Doble reto demográfico para la ciudad de León",
+    "link": "https://www.lanuevacronica.com/opinion/el-editorial/doble-reto-demografico-ciudad-leon_209022_102.html",
+    "desc": "La recuperación de población durante tres años no debería ocultar la necesidad de políticas que permitan retener a los jóvenes, garantizar el relevo generacional y atender a una sociedad cada vez…",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798254000,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Los personajes del tío Ful: Julio, coronel 'en la reserva'",
+    "link": "https://www.lanuevacronica.com/extras/los-personajes-de-ful/personajes-tio-ful-julio-coronel-en-reserva_209016_102.html",
+    "desc": "Coronel en la reserva, licenciado en Derecho para ejercer mejor su oficio, leonés por decisión propia, guardia civil de una saga familiar que no sabe hasta dónde llega, un tipo que ancaja bien",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/70/21/5/frame-26personaje.jpeg",
+    "tipo": "noticia",
+    "pub": 1798254000,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "León encadena tres años ganando vecinos pero es la segunda capital más envejecida",
+    "link": "https://www.lanuevacronica.com/actualidad/leon-encadena-tres-anos-ganando-vecinos-pero-es-segunda-capital-mas-envejecida_209015_102.html",
+    "desc": "La capital logra encadenar ya tres años con más empadronados mientras su edad mediana sigue aumentando y lo mismo ocurre con el porcentaje de residentes nacidos en el extranjero",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/70/17/9/vista-general-de-la-ciudad-de-leon-tomada-desde-la-cubierta-de-la-catedral.jpeg",
+    "tipo": "noticia",
+    "pub": 1798254000,
+    "fuente": "La Nueva Crónica"
+  },
+  {
     "titulo": "Herido un varón tras sufrir una salida de vía en Laguna de Negrillos",
     "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/herido-varon-50-anos-sufrir-salida-via-vehiculo-laguna-negrillos/20261225212559124288.html",
     "desc": "El vehículo quedó ladeado de forma inestable, por lo que se solicitó la intervención de los bomberos",
@@ -72,24 +161,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "El Ademar cesa a Luis Puertas",
-    "link": "https://www.lanuevacronica.com/deportes/ademar-cesa-luis-puertas_208973_102.html",
-    "desc": "La mala primera vuelta hace que el triunfo frente al Sevilla no 'salve la cabeza' del técnico, que reconoce tras la victoria que le han trasladado que no continuará al frente del equipo",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/69/51/1/puertasademar.jpeg",
-    "tipo": "noticia",
-    "pub": 1798217463,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "La Deportiva, en el top 3 con más puntos en año natural en Primera Federación",
-    "link": "https://www.lanuevacronica.com/deportes/deportiva-en-top-3-con-mas-puntos-en-ano-natural-en-primera-federacion_208958_102.html",
-    "desc": "Desde la jornada 18 de la temporada pasada y sumando las primeras 17 de la presente, los de Mehdi Nafti suman 67 puntos, solo superados por los 69 del Lugo y los 71 del Villarreal B, cerrando el…",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/42/26/6/ponferradina-logrones-20.jpeg",
-    "tipo": "noticia",
-    "pub": 1798217452,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "Un impulso de 750 euros para las nuevas familias de La Robla",
     "link": "https://www.lanuevacronica.com/actualidad/impulso-750-euros-nuevas-familias-robla_209011_102.html",
     "desc": "El Ayuntamiento hace entrega de las ayudas municipales por nacimiento o adopción",
@@ -144,24 +215,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "La Navidad deja cinco heridos en varias agresiones en León y La Bañeza",
-    "link": "https://www.lanuevacronica.com/actualidad/navidad-deja-cinco-heridos-en-varias-agresiones-en-leon-baneza_209005_102.html",
-    "desc": "Cuatro incidentes registrados en distintos puntos de la capital leonesa y otro en La Bañeza dejan cinco personas heridas durante la madrugada y la mañana de este viernes",
-    "img": "https://www.lanuevacronica.com/uploads/s1/26/68/72/9/policia-humedo.jpeg",
-    "tipo": "noticia",
-    "pub": 1798202333,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "León activa la alerta amarilla por temperaturas de hasta seis grados bajo cero",
-    "link": "https://www.lanuevacronica.com/actualidad/leon-activa-alerta-amarilla-por-temperaturas-hasta-seis-grados-bajo-cero_209008_102.html",
-    "desc": "La Aemet advierte de fuertes heladas en la Cordillera Cantábrica a partir de la medianoche de este viernes",
-    "img": "https://www.lanuevacronica.com/uploads/s1/26/71/49/9/frio-leon-2024.jpeg",
-    "tipo": "noticia",
-    "pub": 1798202324,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "Ana Redondo señala al Rey por no acordarse de las mujeres que han sido asesinadas por violencia de género",
     "link": "https://www.elespanol.com/castilla-y-leon/region/20261225/ana-redondo-azuza-rey-no-acordarse-mujeres-asesinadas-violencia-genero/1003744507428_0.html",
     "desc": "La ministra de Igualdad en funciones lamenta el olvido de esta \"problemática de convivencia de máxima relevancia\" durante el discurso de Nochebuena del monarca. Más información: Fernández Mañueco…",
@@ -207,15 +260,6 @@
     "fuente": "20minutos CyL"
   },
   {
-    "titulo": "León, a la cola de la comunidad en vacunación contra la gripe entre los mayores",
-    "link": "https://www.lanuevacronica.com/actualidad/leon-cola-comunidad-en-vacunacion-contra-gripe-entre-mayores_209007_102.html",
-    "desc": "Más de 80.700 leoneses mayores de 60 años llegan a Navidad sin vacunarse, casi la mitad de este colectivo y el peor porcentaje de toda la Comunidad",
-    "img": "https://www.lanuevacronica.com/uploads/s1/20/89/32/8/vacunacion-gripe-leon.jpeg",
-    "tipo": "noticia",
-    "pub": 1798197787,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "Agresiones, peleas y varios heridos en una Nochebuena complicada en León",
     "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/agresiones-peleas-varios-heridos-nochebuena-complicada-provincia/20261225122118124266.html",
     "desc": "El 112 gestionó diez intervenciones entre León, Ponferrada y La Bañeza, con varios heridos, dos de ellos trasladados al Hospital del Bierzo durante la mañana de este viernes",
@@ -225,15 +269,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Cuatro agresiones nocturnas por Nochebuena en La Placa o la zona del intercambiador de Ponferrada",
-    "link": "https://www.lanuevacronica.com/el-bierzo/cuatro-agresiones-nocturnas-por-nochebuena-en-placa-zona-intercambiador-ponferrada_209006_102.html",
-    "desc": "Dos jóvenes de unos 20 años tuvieron que ser trasladados al Hospital del Bierzo tras un incidente en la avenida de Compostilla",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/70/06/9/ambulancia-4-1000x563-4-1000x563-4-1000x563-4-1000x563.jpeg",
-    "tipo": "noticia",
-    "pub": 1798197522,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "Incibe auxilia a una menor víctima de ciberacoso y suplantación de identidad",
     "link": "https://www.heraldodeleon.es/leon/incibe-auxilia-menor-victima-ciberacoso-suplantacion-identidad/20261225120722124265.html",
     "desc": "La joven, con gran presencia en redes sociales, sufría una campaña de hostigamiento digital que incluía la difusión de datos personales y la creación de perfiles falsos",
@@ -241,15 +276,6 @@
     "tipo": "noticia",
     "pub": 1798196842,
     "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Incibe ayuda a una menor víctima de ciberacoso y suplantación de identidad",
-    "link": "https://www.lanuevacronica.com/actualidad/incibe-ayuda-menor-victima-ciberacoso-suplantacion-identidad_209004_102.html",
-    "desc": "La joven, con una importante presencia en redes sociales, sufrió la difusión de datos personales y la creación de perfiles falsos tras un conflicto escolar",
-    "img": "https://www.lanuevacronica.com/uploads/s1/34/55/92/0/incibeleon.jpeg",
-    "tipo": "noticia",
-    "pub": 1798196633,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "Detenida una persona por la agresión a una pareja en Ponferrada",
@@ -297,24 +323,6 @@
     "fuente": "El Español · CyL"
   },
   {
-    "titulo": "El belén más tardío de la provincia de León abre sus puertas",
-    "link": "https://www.lanuevacronica.com/actualidad/belen-mas-tardio-provincia-leon-abre-sus-puertas_209003_102.html",
-    "desc": "Con una superficie total de 48 metros cuadrados, la muestra expone un montaje tradicional de musgo y arena con una selección de figuras de los talleres de Olot de gran formato",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/70/03/3/imagen-del-belen-monumental-de-valencia-de-don-juan.jpeg",
-    "tipo": "noticia",
-    "pub": 1798194613,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Papá Noel reparte regalos mientras la tierra vuelve a temblar en el Bierzo",
-    "link": "https://www.lanuevacronica.com/el-bierzo/papa-noel-reparte-regalos-mientras-tierra-vuelve-temblar-en-bierzo_209002_102.html",
-    "desc": "El Instituto Geográfico Nacional registra un seísmo de magnitud 2,1 al sureste de Priaranza, que se suma a los más de 70 detectados desde mediados de octubre",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/70/05/3/seismo-bierzo.jpeg",
-    "tipo": "noticia",
-    "pub": 1798194560,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "León, pendiente de la A-76, la AP-66 y las mejoras en la red ferroviaria",
     "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/leon-pendiente-76-ap-66-mejoras-red-ferroviaria/20261225111821124260.html",
     "desc": "La provincia leonesa centra parte de sus principales reivindicaciones en la mejora de las conexiones ferroviarias, el desarrollo de la A-76 hacia Orense y el futuro de la AP-66, cuya concesión hasta…",
@@ -342,6 +350,24 @@
     "fuente": "Heraldo de León"
   },
   {
+    "titulo": "2026: los 25 grandes hitos del deporte",
+    "link": "https://www.heraldodeleon.es/deportes/mas-deporte/2026-24-grandes-hitos-deporte-leones/20261225101819124256.html",
+    "desc": "En un año de turbulencias para Cultural y Ponferradina destaca el éxito del BF León y las Andreas",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/25/2026122510180436510.jpg",
+    "tipo": "noticia",
+    "pub": 1798190299,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "León no se libra de las alertas en Navidad: aviso amarillo por nieblas y frío",
+    "link": "https://www.heraldodeleon.es/leon/leon-libra-alertas-navidad-aviso-amarillo-nieblas-frio/20261225100935124254.html",
+    "desc": "La Aemet mantiene la atención sobre la Meseta leonesa por las nieblas y activa esta medianoche nuevos avisos amarillos por frío en zonas de montaña, con mínimas de hasta -6 grados",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/25/2026122510020482326.jpg",
+    "tipo": "noticia",
+    "pub": 1798189775,
+    "fuente": "Heraldo de León"
+  },
+  {
     "titulo": "Fernández Mañueco respalda la llamada a la convivencia de Felipe VI para lograr una \"España unida y fuerte\"",
     "link": "https://www.elespanol.com/castilla-y-leon/region/20261225/fernandez-manueco-respalda-llamada-convivencia-felipe-vi-lograr-espana-unida-fuerte/1003744507278_0.html",
     "desc": "El presidente castellano y leonés apela a afrontar el \"tiempo de cambio\" con concordia. Más información: La joya del siglo XV con la que Mañueco felicita la Navidad y su guiño a un santo vallisoletano",
@@ -349,6 +375,33 @@
     "tipo": "noticia",
     "pub": 1798188469,
     "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "Los cerca de 300 riders de León se van a la huelga en Navidad y dejan a la provincia sin reparto a domicilio",
+    "link": "https://www.heraldodeleon.es/leon/cerca-300-riders-leon-van-huelga-navidad-dejan-provincia-reparto-domicilio/20261225094718124252.html",
+    "desc": "Los repartidores están llamados a secundar los paros este 25 de diciembre y el próximo 1 de enero para denunciar la precariedad laboral y reclamar mejoras salariales y condiciones de trabajo dignas",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/25/2026122509465899253.jpg",
+    "tipo": "noticia",
+    "pub": 1798188438,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "La alarma de incendios de la Catedral moviliza a Bomberos y Policía Local",
+    "link": "https://www.heraldodeleon.es/leon/alarma-incendios-catedral-leon-moviliza-bomberos-policia-local/20261225091800124248.html",
+    "desc": "El aviso automático se activó a última hora de este jueves en el claustro del templo y obligó a desplazar una dotación con un camión escalera y un vehículo ligero para comprobar las instalaciones",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/25/2026122509134641302.jpg",
+    "tipo": "noticia",
+    "pub": 1798187880,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Felipe VI llama a \"superar divisiones\" que impiden avanzar y \"desfiguran\"",
+    "link": "https://www.heraldodeleon.es/actualidad/nacional/felipe-vi-llama-superar-divisiones-que-impiden-avanzar-desfiguran-sociedad/20261225093545124250.html",
+    "desc": "Emplaza a las fuerzas políticas a un “pacto de convivencia” porque “todos” son “necesarios” y señala que \"a la hora de la verdad\" España es \"un gran equipo que se crece ante las dificultades\"",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/25/2026122509350985675.jpg",
+    "tipo": "noticia",
+    "pub": 1798187745,
+    "fuente": "Heraldo de León"
   },
   {
     "titulo": "Priaranza registra un nuevo terremoto de magnitud 2,1 en el día de Navidad",
@@ -376,6 +429,15 @@
     "tipo": "noticia",
     "pub": 1798178400,
     "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "Solidaridad y cariño en la cena de Nochebuena del comedor social",
+    "link": "https://www.heraldodeleon.es/leon/cena-nochebuena-inicia-menus-especiales-navidad-comedor-social-leon/20261224202204124241.html",
+    "desc": "La Asociación Leonesa de Caridad quiere compartir con los usuarios un menú festivo para acompañar a las personas sin recursos y en situación de soledad en estas fechas familiares",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/24/2026122420175360300.jpg",
+    "tipo": "noticia",
+    "pub": 1798140124,
+    "fuente": "Heraldo de León"
   },
   {
     "titulo": "Multitudinaria 'Tardebuena' en León",
@@ -798,65 +860,6 @@
     "fuente": "La Nueva Crónica · Opinión",
     "autor": "Maximino Cañón",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/24/26/86/4/imagen-maximino-canon-png.png"
-  },
-  {
-    "titulo": "Accidentes, bajas y bulos",
-    "link": "https://www.lanuevacronica.com/opinion/tribuna-de-opinion/accidentes-bajas-bulos_208829_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797908700,
-    "fuente": "La Nueva Crónica · Opinión"
-  },
-  {
-    "titulo": "¿Por qué habrá más funcionarios del grupo A1 en la derecha?",
-    "link": "https://www.lanuevacronica.com/opinion/por-habra-mas-funcionarios-grupo-a1-en-derecha_208834_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797908400,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "La Negrilla"
-  },
-  {
-    "titulo": "La prevención como prioridad en León",
-    "link": "https://www.lanuevacronica.com/opinion/el-editorial/prevencion-como-prioridad-en-leon_208835_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797908400,
-    "fuente": "La Nueva Crónica · Opinión"
-  },
-  {
-    "titulo": "La viñeta de Cantón",
-    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_208836_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797908400,
-    "fuente": "La Nueva Crónica · Opinión"
-  },
-  {
-    "titulo": "La Cultural se instala en la mediocridad",
-    "link": "https://www.lanuevacronica.com/opinion/cultural-se-instala-en-mediocridad_208770_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797824700,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "José Miguel Giráldez",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/45/41/jose-miguel-giraldezb.jpeg"
-  },
-  {
-    "titulo": "La procesión del silencio (y del jamón)",
-    "link": "https://www.lanuevacronica.com/opinion/procesion-silencio-y-jamon_208766_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797823200,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Jorge Brugos",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/50/81/4/jorge-brugos.jpeg"
   },
   {
     "titulo": "La Asociación Española Contra el Cáncer de León alerta de un error en sus participaciones de la Lotería de Navidad",

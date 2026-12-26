@@ -6,16 +6,16 @@
       "ok": true,
       "items": 15,
       "nuevos": 15,
-      "ts": 1798242857,
-      "con_foto": 15
+      "ts": 1798257172,
+      "con_foto": 10
     },
     {
       "fuente": "La Nueva Crónica · Opinión",
       "url": "https://www.lanuevacronica.com/opinion",
       "ok": true,
       "items": 15,
-      "nuevos": 15,
-      "ts": 1798242857,
+      "nuevos": 9,
+      "ts": 1798257172,
       "con_foto": 0
     },
     {
@@ -24,7 +24,7 @@
       "ok": true,
       "items": 30,
       "nuevos": 30,
-      "ts": 1798242857,
+      "ts": 1798257172,
       "con_foto": 28
     },
     {
@@ -33,7 +33,7 @@
       "ok": true,
       "items": 20,
       "nuevos": 20,
-      "ts": 1798242857,
+      "ts": 1798257172,
       "con_foto": 20
     },
     {
@@ -42,7 +42,7 @@
       "ok": true,
       "items": 20,
       "nuevos": 14,
-      "ts": 1798242857,
+      "ts": 1798257172,
       "con_foto": 20
     },
     {
@@ -51,7 +51,7 @@
       "ok": true,
       "items": 30,
       "nuevos": 30,
-      "ts": 1798242857,
+      "ts": 1798257172,
       "con_foto": 30
     },
     {
@@ -60,7 +60,7 @@
       "ok": true,
       "items": 24,
       "nuevos": 22,
-      "ts": 1798242857,
+      "ts": 1798257172,
       "con_foto": 22
     },
     {
@@ -69,7 +69,7 @@
       "ok": true,
       "items": 26,
       "nuevos": 3,
-      "ts": 1798242857,
+      "ts": 1798257172,
       "con_foto": 3
     },
     {
@@ -78,67 +78,67 @@
       "ok": true,
       "items": 26,
       "nuevos": 19,
-      "ts": 1798242857,
+      "ts": 1798257172,
       "con_foto": 22
     },
     {
       "fuente": "León4Sport",
       "url": "https://www.leon4sport.com/feed/",
       "ok": false,
-      "error": "omitida, se reintenta en 9h",
+      "error": "omitida, se reintenta en 5h",
       "ts": 1798229255
     },
     {
       "fuente": "Pueblo de León",
       "url": "https://www.puebledeleon.es/feed/",
       "ok": false,
-      "error": "omitida, se reintenta en 9h",
+      "error": "omitida, se reintenta en 5h",
       "ts": 1798229255
     },
     {
       "fuente": "León14 Actualidad",
       "url": "https://www.leon14actualidad.com/feed/",
       "ok": false,
-      "error": "omitida, se reintenta en 9h",
+      "error": "omitida, se reintenta en 5h",
       "ts": 1798229255
     },
     {
       "fuente": "Onda Regional",
       "url": "https://www.ondaregional.es/rss/",
       "ok": false,
-      "error": "omitida, se reintenta en 9h",
+      "error": "omitida, se reintenta en 5h",
       "ts": 1798229255
     },
     {
       "fuente": "Televisión CyL",
       "url": "https://www.rtvcyltv.es/rss/",
       "ok": false,
-      "error": "omitida, se reintenta en 9h",
+      "error": "omitida, se reintenta en 5h",
       "ts": 1798229255
     },
     {
       "fuente": "Alfarje",
       "url": "https://alfarje.com/feed/",
       "ok": false,
-      "error": "omitida, se reintenta en 9h",
+      "error": "omitida, se reintenta en 5h",
       "ts": 1798229255
     },
     {
       "fuente": "León Semanal",
       "url": "https://www.leonsemanal.com/feed/",
       "ok": false,
-      "error": "omitida, se reintenta en 9h",
+      "error": "omitida, se reintenta en 5h",
       "ts": 1798229255
     }
   ],
   "publicadas": 100,
   "reparto": {
-    "eldiario.es · CyL": 8,
-    "La Nueva Crónica · Opinión": 28,
-    "El Español · CyL": 8,
-    "Heraldo de León": 14,
-    "El Bierzo Digital": 8,
     "La Nueva Crónica": 15,
+    "eldiario.es · CyL": 8,
+    "La Nueva Crónica · Opinión": 22,
+    "El Español · CyL": 8,
+    "Heraldo de León": 20,
+    "El Bierzo Digital": 8,
     "20minutos CyL": 8,
     "Heraldo de León · León": 8,
     "20minutos León": 3
