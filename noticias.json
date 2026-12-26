@@ -1,5 +1,86 @@
 [
   {
+    "titulo": "La Corre y Come de Vegas del Condado bate su récord de participación",
+    "link": "https://www.lanuevacronica.com/deportes/corre-come-vegas-condado-bate-su-record-participacion_209037_102.html",
+    "desc": "Mario Ferreras y Pilar de la Fuente fueron los más rápidos de una prueba con 234 participantes y en la que Alicia García se volvió a subir al pódium como en las nueve ediciones anteriores",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/71/32/3/corre-y-come-vegas-26.jpeg",
+    "tipo": "noticia",
+    "pub": 1798313131,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Una San Silvestre con 9.000 corredores, buen tiempo y gran cartel",
+    "link": "https://www.lanuevacronica.com/deportes/san-silvestre-con-9000-corredores-buen-tiempo-gran-cartel_209041_102.html",
+    "desc": "La carrera de León de este domingo vuelve a emitirse por RTVE Play y apunta a récord con 9.000 dorsales entre los 3.000 de la versión competitiva de las 17:15 horas y los de la corta de 2'5 kilómetros",
+    "img": "https://www.lanuevacronica.com/uploads/s1/31/18/12/2/san-silvestre-leon-3.jpeg",
+    "tipo": "noticia",
+    "pub": 1798313120,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "El insustituible Vázquez y los otros tres intocables de Estévez",
+    "link": "https://www.lanuevacronica.com/deportes/insustituible-vazquez-otros-tres-intocables-estevez_209036_102.html",
+    "desc": "El central es el único jugador de la Cultural que ha sido titular en los 17 partidos de liga / Tras el cambio de técnico Parera, Oier y Maestre salieron también siempre de inicio y Jaso no jugó ni…",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/15/28/7/cultural-zamora-27.jpeg",
+    "tipo": "noticia",
+    "pub": 1798309104,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Un hombre de 85 años, inconsciente tras ser atropellado por un camión en Villamorico",
+    "link": "https://www.lanuevacronica.com/actualidad/hombre-85-anos-inconsciente-ser-atropellado-por-camion-en-villamorico_209038_102.html",
+    "desc": "El accidente se ha producido en la calle Bodegas y Sacyl ha movilizado una UVI móvil para atender al herido",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/71/35/8/imagen-de-archivo-de-un-camino-cercano-al-lugar-del-accidente.jpeg",
+    "tipo": "noticia",
+    "pub": 1798309040,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Muere un hombre de 85 años atropellado por un camión en Villamorico",
+    "link": "https://www.lanuevacronica.com/actualidad/muere-hombre-85-anos-atropellado-por-camion-en-villamorico_209040_102.html",
+    "desc": "El accidente se ha producido en la calle Bodegas y los sanitarios desplazados hasta el lugar solo han podido confirmar su fallecimiento",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/71/35/8/imagen-de-archivo-de-un-camino-cercano-al-lugar-del-accidente.jpeg",
+    "tipo": "noticia",
+    "pub": 1798308999,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Fallece un octogenario en un atropello mortal en Villamorico",
+    "link": "https://www.heraldodeleon.es/comarcas/paramo/fallece-octogenario-atropello-mortal-villamorico/20261226183350124334.html",
+    "desc": "El hombre, de unos 85 años, quedó inconsciente tras el impacto de un camión y los servicios sanitarios confirmaron su fallecimiento a su llegada al lugar",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/02/05/2026020508363429349.jpg",
+    "tipo": "noticia",
+    "pub": 1798306430,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Víctor Borges marca el ritmo de la San Silvestre de Toral, que reúne a 180 participantes",
+    "link": "https://www.elbierzodigital.com/victor-borges-marca-el-ritmo-de-la-san-silvestre-de-toral-que-reune-a-180-participantes/",
+    "desc": "Toral de los Vados despidió el año este sábado, 26 de diciembre, con deporte y ambiente festivo en su tradicional San Silvestre , que reunió a unos 180 participantes que se calzaron sus zapatillas…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/victor-borges-marca-el-ritmo-de-la-san-silvestre-de-toral-que-reune-a-180-participantes-el-bierzo-digital.jpeg",
+    "tipo": "noticia",
+    "pub": 1798306110,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "El Ramo Leonés y la solidaridad protagonizan la Navidad de la Cofradía del Perdón",
+    "link": "https://www.heraldodeleon.es/sociedad/ramo-leones-solidaridad-protagonizan-navidad-cofradia-perdon/20261226182736124333.html",
+    "desc": "La penitencial celebrará este domingo a partir de las 12:30 horas la Festividad de la Sagrada Familia en San Francisco de la Vega, con una eucaristía cuya colecta se destinará a la Asociación…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/26/2026122618265414372.jpg",
+    "tipo": "noticia",
+    "pub": 1798306056,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Juan Ojanguren y Marina Guerra reinan en la Transobarriba",
+    "link": "https://www.lanuevacronica.com/deportes/juan-ojanguren-marina-guerra-reinan-en-transobarriba_209035_102.html",
+    "desc": "La IV edición de la prueba de Valdefresno reunió a 161 participantes entre las carreras y la marcha nórdica, que fueron a beneficio de Proyecto Joven",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/71/23/3/san-silvestre-transobarriba-2026-12.jpeg",
+    "tipo": "noticia",
+    "pub": 1798302763,
+    "fuente": "La Nueva Crónica"
+  },
+  {
     "titulo": "El Ademar firma la peor primera vuelta desde su debut en Asobal",
     "link": "https://www.lanuevacronica.com/deportes/ademar-firma-peor-primera-vuelta-su-debut-en-asobal_209031_102.html",
     "desc": "Los 10 puntos del equipo leonés, que ha sacado 1 de 16 contra los ocho primeros, sólo superan a los 8 de la campaña 1994/95 que acabó en un descenso salvado en los despachos",
@@ -18,10 +99,10 @@
     "fuente": "El Bierzo Digital"
   },
   {
-    "titulo": "Una mujer resulta herida tras salirse de la vía con su coche en la zona de las piscinas del Plantío",
+    "titulo": "Una conductora choca contra un pivote en la avenida del Bierzo tras sufrir un desmayo",
     "link": "https://www.elbierzodigital.com/una-mujer-resulta-herida-tras-salirse-de-la-via-con-su-coche-en-la-zona-de-las-piscinas-del-plantio/",
-    "desc": "Una mujer ha resultado herida este sábado tras sufrir una salida de vía con su vehículo en las inmediaciones de las piscinas municipales del Plantío , en Ponferrada. Los hechos se produjeron en…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/borrador-automatico-el-bierzo-digital-6.jpg",
+    "desc": "Una mujer sufrió un incidente este sábado tras perder el control del vehículo que conducía y chocar contra un pivote en la avenida del Bierzo , en las inmediaciones de las piscinas climatizadas de…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/una-mujer-resulta-herida-tras-salirse-de-la-via-con-su-coche-en-la-zona-de-las-piscinas-del-plantio-el-bierzo-digital.jpg",
     "tipo": "noticia",
     "pub": 1798298234,
     "fuente": "El Bierzo Digital"
@@ -34,15 +115,6 @@
     "tipo": "noticia",
     "pub": 1798297159,
     "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "La viñeta de Los Compadres Leoneses",
-    "link": "https://www.lanuevacronica.com/opinion/compadres-leoneses/vineta-compadres-leoneses_209023_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1798295020,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "La plataforma de FEVE en León exige que \"se cumplan las promesas\" para el regreso del tren al centro de la ciudad",
@@ -142,15 +214,6 @@
     "tipo": "noticia",
     "pub": 1798288183,
     "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "La historia de Gordón toma la palabra",
-    "link": "https://www.lanuevacronica.com/actualidad/historia-gordon-toma-palabra_209012_102.html",
-    "desc": "La Pola y Ciñera recuperan su memoria colectiva con paneles sobre su historia más reciente",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/70/13/9/imagen-de-la-nueva-estructura-colocada-en-la-localidad-de-la-pola-e-nino.jpeg",
-    "tipo": "noticia",
-    "pub": 1798288095,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "Unirse para tener más oportunidades: la lucha contra la recaída de la leucemia infantil",
@@ -351,76 +414,13 @@
     "fuente": "La Nueva Crónica"
   },
   {
-    "titulo": "Tres puntos de Castilla y León se congelan y marcan las temperaturas más bajas de España",
-    "link": "https://www.elespanol.com/castilla-y-leon/sociedad/medio-ambiente/20261226/puntos-castilla-leon-congelan-marcan-temperaturas-bajas-espana/1003744507715_0.html",
-    "desc": "Sanabria, Robleda-Cervantes y Alcañices, en Zamora, y Cuéllar, en Segovia, han registrado las temperaturas mínimas en esta madrugada del sábado. Más información: Un punto de Castilla y León registra…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/10021079.jpg?p=c:859:484:nowe:171:380/w:1706/h:960&h=vBrrS7rP",
+    "titulo": "La educación en León pierde terreno: la obtención del título de ESO cae al 74% y sitúa a la provincia entre las peores de España",
+    "link": "https://www.heraldodeleon.es/leon/educacion-leon-pierde-terreno-obtencion-titulo-cae-74-situa-provincia-entre-peores-espana/20261226085624124212.html",
+    "desc": "La provincia cae hasta el puesto 48 de los 52 territorios analizados y solo presenta mejores resultados que Segovia, Teruel, Melilla y Ceuta, tras perder 7,6 puntos en un curso",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/24/2026122414524573270.jpg",
     "tipo": "noticia",
-    "pub": 1798279491,
-    "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "San Isidro inaugura la temporada de esquí con diez kilómetros disponibles",
-    "link": "https://www.heraldodeleon.es/deportes/mas-deporte/san-isidro-inaugura-temporada-esqui-diez-kilometros-disponibles/20261226101932124291.html",
-    "desc": "La estación leonesa abre este sábado diez pistas en los sectores de Cebolledo, Riopinos y Requejines, con espesores de nieve de hasta 50 centímetros, mientras Leitariegos sigue a la espera de nuevas…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/26/2026122610163985624.jpg",
-    "tipo": "noticia",
-    "pub": 1798278692,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Villadangos licita el mantenimiento de su polígono por 788.000 euros",
-    "link": "https://www.heraldodeleon.es/comarcas/paramo/villadangos-licita-mantenimiento-poligono-industrial-788000-euros/20261226105047124272.html",
-    "desc": "El contrato, convocado por la Entidad Urbanística de Conservación, cuenta con un presupuesto máximo anual de 262.956,98 euros (sin IVA) durante tres años, prorrogables por uno más, e incluye…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/03/09/2026030911484765106.jpg",
-    "tipo": "noticia",
-    "pub": 1798278647,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "El orgullo de mantener el legado y la cocina del gran Manolo en Riello",
-    "link": "https://www.lanuevacronica.com/lnc-culturas/orgullo-mantener-legado-cocina-gran-manolo-en-riello_209024_102.html",
-    "desc": "El Rincón de Manolo es un clásico de la mejor cocina casera en Omaña, ahora en manos de los hijos del recordado Manolo",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/70/28/9/imagen-del-interior-del-rincon-de-manolo.jpeg",
-    "tipo": "noticia",
-    "pub": 1798278479,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "El CRA El Redondal felicita la Navidad con un villancico creado por alumnos y profesores",
-    "link": "https://www.elbierzodigital.com/el-cra-el-redondal-felicita-la-navidad-con-un-villancico-creado-por-alumnos-y-profesores/",
-    "desc": "El Colegio Rural Agrupado (CRA) El Redondal , con cabecera en Matachana , ha querido felicitar la Navidad de una manera especial: con un villancico propio, titulado Con esa estrella , en el que se…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/el-cra-el-redondal-felicita-la-navidad-con-un-villancico-creado-por-alumnos-y-profesores-el-bierzo-digital.jpg",
-    "tipo": "noticia",
-    "pub": 1798278161,
-    "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "La alerta amarilla por frío pone en aviso a parte de la provincia de León",
-    "link": "https://www.heraldodeleon.es/leon/alerta-amarilla-frio-pone-aviso-parte-provincia-leon/20261226103222124292.html",
-    "desc": "La capital leonesa queda al margen del aviso de la AEMET, aunque afrontará un sábado marcado por las bajas temperaturas, las nieblas y posibles heladas débiles",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/12/26/2025122608464376354.jpg",
-    "tipo": "noticia",
-    "pub": 1798277542,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "El prior de los Dominicos, Manuel Ángel Martínez, realizará la ofrenda floral en el homenaje a Unamuno",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/salamanca/20261226/prior-dominicos-manuel-angel-martinez-realizara-ofrenda-floral-homenaje-unamuno/1003744507684_0.html",
-    "desc": "Salamanca homenajea, cada 31 de diciembre, al exrector de la Universidad de Salamanca, filósofo, intelectual y político, con motivo de su fallecimiento. Más información: Enrique Cabero realizará la…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11153585.jpg?p=w:1706/h:960&h=2ADAnYu1",
-    "tipo": "noticia",
-    "pub": 1798277083,
-    "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "El Colegio Las Alamedas de Dehesas estrena zona de juegos infantiles tras su reparación integral",
-    "link": "https://www.elbierzodigital.com/el-colegio-las-alamedas-de-dehesas-estrena-zona-de-juegos-infantiles-tras-su-reparacion-integral/",
-    "desc": "La zona de juegos infantiles del Colegio Las Alamedas de Dehesas ha sido objeto de una reparación integral por parte de la Brigada de Mantenimiento de Parques Infantiles del Ayuntamiento de…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/el-colegio-las-alamedas-de-dehesas-estrena-zona-de-juegos-infantiles-tras-su-reparacion-integral-el-bierzo-digital.jpg",
-    "tipo": "noticia",
-    "pub": 1798277053,
-    "fuente": "El Bierzo Digital"
+    "pub": 1798271784,
+    "fuente": "Heraldo de León · León"
   },
   {
     "titulo": "Clinvanjó",
@@ -440,7 +440,7 @@
     "img": null,
     "tipo": "opinion",
     "pub": 1798256700,
-    "fuente": "La Nueva Crónica",
+    "fuente": "La Nueva Crónica · Opinión",
     "autor": "Ángel Suárez Corrons",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/22/43/58/0/angel-suarez-2024.jpeg"
   },
@@ -451,7 +451,7 @@
     "img": null,
     "tipo": "opinion",
     "pub": 1798256400,
-    "fuente": "La Nueva Crónica",
+    "fuente": "La Nueva Crónica · Opinión",
     "autor": "Marta Muñiz Rueda",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/32/98/30/2/marta-muniz.gif"
   },
@@ -462,13 +462,22 @@
     "img": null,
     "tipo": "opinion",
     "pub": 1798255800,
-    "fuente": "La Nueva Crónica",
+    "fuente": "La Nueva Crónica · Opinión",
     "autor": "Marina Diez",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/29/72/00/2/imagen-marina-diez.gif"
   },
   {
     "titulo": "Doble reto demográfico para la ciudad de León",
     "link": "https://www.lanuevacronica.com/opinion/el-editorial/doble-reto-demografico-ciudad-leon_209022_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798254000,
+    "fuente": "La Nueva Crónica · Opinión"
+  },
+  {
+    "titulo": "La viñeta de Los Compadres Leoneses",
+    "link": "https://www.lanuevacronica.com/opinion/compadres-leoneses/vineta-compadres-leoneses_209023_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
@@ -545,15 +554,6 @@
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/24/2026122418530222548.jpg",
     "tipo": "noticia",
     "pub": 1798134920,
-    "fuente": "Heraldo de León · León"
-  },
-  {
-    "titulo": "León afronta una Nochebuena con nieblas densas y riesgo de placas de hielo",
-    "link": "https://www.heraldodeleon.es/leon/leon-afronta-nochebuena-nieblas-densas-riesgo-placas-hielo/20261224182452124213.html",
-    "desc": "El aviso amarillo de la Aemet comenzará a las 22.00 horas y afectará a seis provincias de Castilla y León, con visibilidad inferior a los 100 metros en zonas de meseta",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/08/2026120813055132039.jpg",
-    "tipo": "noticia",
-    "pub": 1798133092,
     "fuente": "Heraldo de León · León"
   },
   {
@@ -640,6 +640,15 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/26/12/19/2/imagen-alvaro-alonso-copia.jpeg"
   },
   {
+    "titulo": "La lucha contra el fuego no admite descansos",
+    "link": "https://www.lanuevacronica.com/opinion/el-editorial/lucha-contra-fuego-no-admite-descansos_208981_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798081200,
+    "fuente": "La Nueva Crónica · Opinión"
+  },
+  {
     "titulo": "La viñeta de Cantón",
     "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_208982_102.html",
     "desc": "",
@@ -657,15 +666,6 @@
     "pub": 1798081200,
     "fuente": "La Nueva Crónica · Opinión",
     "autor": "La Negrilla"
-  },
-  {
-    "titulo": "La lucha contra el fuego no admite descansos",
-    "link": "https://www.lanuevacronica.com/opinion/el-editorial/lucha-contra-fuego-no-admite-descansos_208981_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1798081200,
-    "fuente": "La Nueva Crónica · Opinión"
   },
   {
     "titulo": "El Sindicato de Bomberos de Valladolid despliega una pancarta para denunciar su precaria situación",
