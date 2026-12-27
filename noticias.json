@@ -1,5 +1,262 @@
 [
   {
+    "titulo": "La Nochevieja llega antes para los más pequeños de Sariegos",
+    "link": "https://www.heraldodeleon.es/alfoz/sariegos/nochevieja-llega-antes-mas-pequenos-sariegos/20261227103909124349.html",
+    "desc": "El municipio celebrará el 29 de diciembre una fiesta infantil con cotillón, uvas y minidisco, a la que se sumarán un taller navideño y el concierto de la Coral de la Escuela Municipal de Música",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/27/2026122710353982799.jpg",
+    "tipo": "noticia",
+    "pub": 1798364349,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Tragedia en las carreteras de Segovia: un fallecido tras sufrir una salida de vía en Mozoncillo",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/segovia/20261227/tragedia-carreteras-segovia-fallecido-sufrir-salida-via-mozoncillo/1003744508056_0.html",
+    "desc": "El suceso se ha producido a las 05:26 horas de este domingo, 27 de diciembre. Más información: Un fallecido tras un choque frontal entre un turismo y una furgoneta en la provincia de Segovia",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/9177070.jpg?p=w:1706/h:960&h=s_TQ7MUV",
+    "tipo": "noticia",
+    "pub": 1798364161,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "León afronta un domingo frío con nubes y posibles heladas",
+    "link": "https://www.heraldodeleon.es/leon/leon-afronta-domingo-frio-nubes-posibles-heladas/20261227103011124347.html",
+    "desc": "Según la Agencia Estatal de Meteorología (AEMET), la jornada estará marcada por cielos poco nubosos al inicio, aumento de las nubes durante el día y posibles heladas débiles, con temperaturas que…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/08/2026120813055056247.jpg",
+    "tipo": "noticia",
+    "pub": 1798363811,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Más de 500 participantes llenan Astorga de deporte y ambiente navideño",
+    "link": "https://www.heraldodeleon.es/comarcas/astorga/mas-500-corredores-llenan-astorga-deporte-ambiente-navideno/20261227101358124340.html",
+    "desc": "La 'Carrera de Navidad 2026' combinó competición y caminata solidaria, con cerca de 250 inscritos en cada modalidad, y destinó su recaudación a Salud Mental León en Astorga",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/27/2026122710113213386.jpg",
+    "tipo": "noticia",
+    "pub": 1798362838,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "'Jabato' toma el relevo de Luis Puertas en el Ademar para afrontar una exigente segunda vuelta",
+    "link": "https://www.heraldodeleon.es/deportes/ademar/jabato-toma-relevo-luis-puertas-ademar-afrontar-exigente-segunda-vuelta/20261227100650124339.html",
+    "desc": "El técnico Javier Fernández López dirigirá al conjunto leonés tras una primera mitad de temporada marcada por las dificultades deportivas y las carencias de plantilla | El nuevo entrenador, campeón…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/27/2026122710031185900.jpg",
+    "tipo": "noticia",
+    "pub": 1798362410,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "El cartero real desfilará por las calles de Salamanca para recoger la ilusión de los más pequeños: fecha y hora",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/salamanca/20261227/cartero-real-desfilara-calles-salamanca-recoger-ilusion-pequenos-fecha-hora/1003744508042_0.html",
+    "desc": "En una actividad que llenará de magia las calles de la capital y que está organizada por el Ayuntamiento de Salamanca y la Hermandad de Jesús Despojado. Más información: Salamanca prepara una gran…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/10839787.jpg?p=w:1706/h:960&h=SHUKj40n",
+    "tipo": "noticia",
+    "pub": 1798362298,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "Martínez pide que CyL tenga “voz propia” en el nuevo PSOE para que la España interior no sea “la gran olvidada”",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/zamora/20261227/martinez-pide-cyl-voz-propia-nuevo-psoe-espana-interior-no-gran-olvidada/1003744508022_0.html",
+    "desc": "El secretario autonómico del PSOE ha puesto el acento en el “rearme ideológico” y evita el debate sobre las fechas del próximo Congreso Federal. Más información: Martínez pide al PSOECyL mantener…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432824.jpg?p=w:1706/h:960&h=OQNkOCyD",
+    "tipo": "noticia",
+    "pub": 1798360876,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "León se prepara para una San Silvestre de récord con 9.000 participantes",
+    "link": "https://www.heraldodeleon.es/deportes/mas-deporte/leon-prepara-san-silvestre-record-9000-corredores-tres-salidas/20261227093834124337.html",
+    "desc": "La prueba se celebra este domingo 27 de diciembre con recorridos de 2,5 y 7 kilómetros, salidas desde Ramón y Cajal y llegada en el aparcamiento del Palacio de los Deportes",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/12/28/2025122819073033153.jpg",
+    "tipo": "noticia",
+    "pub": 1798360714,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Un ciberataque obliga a la ITV de León a trabajar con \"lápiz y papel\" y provoca retrasos a decenas de conductores",
+    "link": "https://www.heraldodeleon.es/leon/ciberataque-obliga-itv-leon-trabajar-lapiz-papel-provoca-retrasos-decenas-conductores/20261227092836124336.html",
+    "desc": "Los problemas informáticos han dejado fuera de servicio los ordenadores de la estación, obligando a los trabajadores a tramitar manualmente las inspecciones y afectando a decenas de conductores.",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/27/2026122709231875911.jpg",
+    "tipo": "noticia",
+    "pub": 1798360116,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "«A mí no me parece»: crecer con altas capacidades en el Bierzo",
+    "link": "https://www.elbierzodigital.com/a-mi-no-me-parece-crecer-con-altas-capacidades-en-el-bierzo/",
+    "desc": "En casa hacía preguntas constantemente, era curiosa, observadora y especialmente sensible. Aunque obtenía buenos resultados académicos y tenía muy buena memoria, no había aprendido a leer antes que…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-09.21.24-el-bierzo-digital.jpeg",
+    "tipo": "noticia",
+    "pub": 1798359525,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "Dos personas heridas, una de ellas grave, al caerles encima una loseta de granito en Santa Marta de Tormes",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/salamanca/20261227/personas-heridas-grave-caerles-encima-loseta-granito-santa-marta-tormes/1003744508015_0.html",
+    "desc": "El suceso se ha producido a las 18:47 horas de esta tarde del sábado, 26 de diciembre. Más información: Hallan inconsciente y herida a una persona tras una pelea de madrugada en la Gran Vía de…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432818.jpg?p=w:1706/h:960&h=AYl9VJPA",
+    "tipo": "noticia",
+    "pub": 1798357885,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "Un fallecido al ser atropellado por un camión en un pueblo de León",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/leon/20261227/fallecido-atropellado-camion-pueblo-leon/1003744508013_0.html",
+    "desc": "El suceso se ha producido a las 17:45 de la tarde de este sábado, 26 de diciembre. Más información: Tragedia en la provincia de León: muere una mujer en la colisión de un turismo y un camión en la…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/10889567.jpg?p=w:1706/h:960&h=BZLb6cK0",
+    "tipo": "noticia",
+    "pub": 1798357004,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "Un máster para sujetar el guevo izquierdo",
+    "link": "https://www.lanuevacronica.com/opinion/master-sujetar-guevo-izquierdo_209045_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798344000,
+    "fuente": "La Nueva Crónica",
+    "autor": "Fulgencio Fernández",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/44/fulgencio-web-1.jpeg"
+  },
+  {
+    "titulo": "Esperando a los 'barbastros'",
+    "link": "https://www.lanuevacronica.com/opinion/esperando-barbastros_209048_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798343100,
+    "fuente": "La Nueva Crónica",
+    "autor": "Javier Cuesta",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/27/34/92/4/imagen-javier-cuesta.jpeg"
+  },
+  {
+    "titulo": "El brindis",
+    "link": "https://www.lanuevacronica.com/opinion/brindis_209043_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798343100,
+    "fuente": "La Nueva Crónica",
+    "autor": "Darío Prieto",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/11/22/35/dario-prieto.jpeg"
+  },
+  {
+    "titulo": "Cuaderno de bitácora",
+    "link": "https://www.lanuevacronica.com/opinion/cuaderno-bitacora_209050_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798342800,
+    "fuente": "La Nueva Crónica",
+    "autor": "Laly del Blanco Tejerina",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/84/41/3/imagen-159544846.jpeg"
+  },
+  {
+    "titulo": "Resaca sin 'parné'",
+    "link": "https://www.lanuevacronica.com/opinion/resaca-sin-parne_209047_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798342800,
+    "fuente": "La Nueva Crónica",
+    "autor": "Julio Cayón",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/80/1/julio-cayon-webb.jpeg"
+  },
+  {
+    "titulo": "La Navidad de… Feijóo y Sánchez",
+    "link": "https://www.lanuevacronica.com/opinion/navidad-de-feijoo-sanchez_209034_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798342800,
+    "fuente": "La Nueva Crónica",
+    "autor": "Luis Grau Lobo",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/7/web-luis-gray.jpeg"
+  },
+  {
+    "titulo": "Los robots asesinos",
+    "link": "https://www.lanuevacronica.com/opinion/robots-asesinos_209049_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798342500,
+    "fuente": "La Nueva Crónica",
+    "autor": "José Luis Gavilanes Laso",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/77/31/4/jose-luis-gavilanes-web.jpeg"
+  },
+  {
+    "titulo": "\"Queremos llevar el nombre de Ponferrada a lo más alto\"",
+    "link": "https://www.lanuevacronica.com/el-bierzo/queremos-llevar-nombre-ponferrada-mas-alto_208182_102.html",
+    "desc": "Carlos Cortina, concejal de Fiestas y Urbanismo en el Ayuntamiento de Ponferrada",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/48/05/5/cortina.jpeg",
+    "tipo": "noticia",
+    "pub": 1798341900,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Píldoras de humor y muerte",
+    "link": "https://www.lanuevacronica.com/el-bierzo/pildoras-humor-muerte_208852_102.html",
+    "desc": "La escritora villafranquina Ana María Campelo llega a las librerías con un libro de relatos que nos permitirá conocer a la autora a través de textos de distintos perfiles",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/66/65/4/foto-portada-pildoras.jpeg",
+    "tipo": "noticia",
+    "pub": 1798341900,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La montaña que todavía habla de la guerra",
+    "link": "https://www.lanuevacronica.com/actualidad/montana-todavia-habla-guerra_209033_102.html",
+    "desc": "Puebla de Lillo pone en valor las antiguas posiciones defensivas del Frente Norte con un proyecto que combina memoria, patrimonio y naturaleza",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/70/80/3/vista-del-fortin-de-la-granda-con-el-susaron-al-fondo-nestor-viejo.jpeg",
+    "tipo": "noticia",
+    "pub": 1798340700,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La viñeta de Los Compadres Leoneses",
+    "link": "https://www.lanuevacronica.com/opinion/compadres-leoneses/vineta-compadres-leoneses_209044_102.html",
+    "desc": "",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/71/42/5/27-12-2026-compadres-leoneses.jpeg",
+    "tipo": "opinion",
+    "pub": 1798340400,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Feve debe pasar de las promesas a los hechos",
+    "link": "https://www.lanuevacronica.com/opinion/el-editorial/feve-debe-pasar-promesas-hechos_209046_102.html",
+    "desc": "Tras década y media de despropósitos, el cambio en el Gobierno debe convertir el respaldo del PP a los usuarios de la vía estrecha en acciones concretas que permitan el regreso de los trenes hasta…",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798340400,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Bustillo del Páramo se gana un hueco en la Navidad leonesa",
+    "link": "https://www.lanuevacronica.com/actualidad/bustillo-paramo-se-gana-hueco-en-navidad-leonesa_208928_102.html",
+    "desc": "La Junta Vecinal y los vecinos suman esfuerzos para convertir el pueblo en un atractivo navideño, con una decoración que crece cada año y que tiene detrás meses de trabajo",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/68/14/6/bustillo-del-paramo-se-gana-un-hueco-en-la-navidad-leonesa.jpeg",
+    "tipo": "noticia",
+    "pub": 1798340400,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Todas las versiones de Casa Botines: el Museo más camaleónico",
+    "link": "https://www.lanuevacronica.com/lnc-culturas/todas-versiones-casa-botines-museo-mas-camaleonico_209042_102.html",
+    "desc": "El edificio de Gaudí demuestra en los últimos años una gran versatilidad: de exponer las joyas de la Virgen del Mercado a acoger el anuncio del concierto estrella en el próximo Mono Loco Fest",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/71/40/7/whatsapp-image-2026-12-21-at-13-04-42.jpeg",
+    "tipo": "noticia",
+    "pub": 1798340400,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Parques que hacen ciudad, vida que hacen los parques",
+    "link": "https://www.lanuevacronica.com/lnc-culturas/parques-hacen-ciudad-vida-hacen-parques_209039_102.html",
+    "desc": "Amable Rodríguez, jefe del Servicio Municipal de Jardines durante buena parte de la segunda mitad del siglo XX, fue el diseñador y director de la ejecución de muchos de los espacios verdes que hoy…",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/71/36/9/amable-rodriguez-en-una-imagen-de-archivo.jpeg",
+    "tipo": "noticia",
+    "pub": 1798340400,
+    "fuente": "La Nueva Crónica"
+  },
+  {
     "titulo": "El Castle Fest sirve las gomiuvas con ritmo electrónico",
     "link": "https://www.elbierzodigital.com/el-castle-fest-sirve-las-gomiuvas-con-ritmo-electronico/",
     "desc": "La Nochevieja se adelantó unos días en Ponferrada. La avenida del Castillo se llenó de música, baile y ambiente festivo desde las 21.00 horas de este sábado con la celebración de la cuarta edición…",
@@ -16,51 +273,6 @@
     "tipo": "noticia",
     "pub": 1798321882,
     "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "La Corre y Come de Vegas del Condado bate su récord de participación",
-    "link": "https://www.lanuevacronica.com/deportes/corre-come-vegas-condado-bate-su-record-participacion_209037_102.html",
-    "desc": "Mario Ferreras y Pilar de la Fuente fueron los más rápidos de una prueba con 234 participantes y en la que Alicia García se volvió a subir al pódium como en las nueve ediciones anteriores",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/71/32/3/corre-y-come-vegas-26.jpeg",
-    "tipo": "noticia",
-    "pub": 1798313131,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Una San Silvestre con 9.000 corredores, buen tiempo y gran cartel",
-    "link": "https://www.lanuevacronica.com/deportes/san-silvestre-con-9000-corredores-buen-tiempo-gran-cartel_209041_102.html",
-    "desc": "La carrera de León de este domingo vuelve a emitirse por RTVE Play y apunta a récord con 9.000 dorsales entre los 3.000 de la versión competitiva de las 17:15 horas y los de la corta de 2'5 kilómetros",
-    "img": "https://www.lanuevacronica.com/uploads/s1/31/18/12/2/san-silvestre-leon-3.jpeg",
-    "tipo": "noticia",
-    "pub": 1798313120,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "El insustituible Vázquez y los otros tres intocables de Estévez",
-    "link": "https://www.lanuevacronica.com/deportes/insustituible-vazquez-otros-tres-intocables-estevez_209036_102.html",
-    "desc": "El central es el único jugador de la Cultural que ha sido titular en los 17 partidos de liga / Tras el cambio de técnico Parera, Oier y Maestre salieron también siempre de inicio y Jaso no jugó ni…",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/15/28/7/cultural-zamora-27.jpeg",
-    "tipo": "noticia",
-    "pub": 1798309104,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Un hombre de 85 años, inconsciente tras ser atropellado por un camión en Villamorico",
-    "link": "https://www.lanuevacronica.com/actualidad/hombre-85-anos-inconsciente-ser-atropellado-por-camion-en-villamorico_209038_102.html",
-    "desc": "El accidente se ha producido en la calle Bodegas y Sacyl ha movilizado una UVI móvil para atender al herido",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/71/35/8/imagen-de-archivo-de-un-camino-cercano-al-lugar-del-accidente.jpeg",
-    "tipo": "noticia",
-    "pub": 1798309040,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Muere un hombre de 85 años atropellado por un camión en Villamorico",
-    "link": "https://www.lanuevacronica.com/actualidad/muere-hombre-85-anos-atropellado-por-camion-en-villamorico_209040_102.html",
-    "desc": "El accidente se ha producido en la calle Bodegas y los sanitarios desplazados hasta el lugar solo han podido confirmar su fallecimiento",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/71/35/8/imagen-de-archivo-de-un-camino-cercano-al-lugar-del-accidente.jpeg",
-    "tipo": "noticia",
-    "pub": 1798308999,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "Fallece un octogenario en un atropello mortal en Villamorico",
@@ -88,24 +300,6 @@
     "tipo": "noticia",
     "pub": 1798306056,
     "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Juan Ojanguren y Marina Guerra reinan en la Transobarriba",
-    "link": "https://www.lanuevacronica.com/deportes/juan-ojanguren-marina-guerra-reinan-en-transobarriba_209035_102.html",
-    "desc": "La IV edición de la prueba de Valdefresno reunió a 161 participantes entre las carreras y la marcha nórdica, que fueron a beneficio de Proyecto Joven",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/71/23/3/san-silvestre-transobarriba-2026-12.jpeg",
-    "tipo": "noticia",
-    "pub": 1798302763,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "El Ademar firma la peor primera vuelta desde su debut en Asobal",
-    "link": "https://www.lanuevacronica.com/deportes/ademar-firma-peor-primera-vuelta-su-debut-en-asobal_209031_102.html",
-    "desc": "Los 10 puntos del equipo leonés, que ha sacado 1 de 16 contra los ocho primeros, sólo superan a los 8 de la campaña 1994/95 que acabó en un descenso salvado en los despachos",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/69/78/3/ademar-sevilla-14.jpeg",
-    "tipo": "noticia",
-    "pub": 1798302348,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "Castilla y León pasa de ser la comunidad con más borracheras a la tercera con menos",
@@ -189,15 +383,6 @@
     "fuente": "El Bierzo Digital"
   },
   {
-    "titulo": "La Junta invertirá en mejorar la base contra incendios de Cueto dentro de un plan de 4,15 millones",
-    "link": "https://www.lanuevacronica.com/el-bierzo/junta-invertira-en-mejorar-base-contra-incendios-cueto-dentro-plan-415-millones_209028_102.html",
-    "desc": "La localidad berciana es uno de los nueve emplazamientos de Castilla y León incluidos en un proyecto de renovación de infraestructuras para los equipos de extinción, con un plazo de ejecución de…",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/70/50/2/incendio-25819-1-1-4-1000x563-4-1000x563.jpeg",
-    "tipo": "noticia",
-    "pub": 1798289361,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "Más del 18 % de las 14.321 empresas creadas en Castilla y León en los últimos cinco años han cesado su actividad",
     "link": "https://www.elespanol.com/castilla-y-leon/economia/empresas/20261226/empresas-creadas-castilla-leon-ultimos-anos-cesado-actividad/1003744507810_0.html",
     "desc": "La mayor ‘tasa de mortalidad’ en Castilla y León se sitúa en el sector Comercio, con el 23,8 por ciento, por delante de Energía. Más información: El 17% de las empresas creadas en los últimos cinco…",
@@ -214,15 +399,6 @@
     "tipo": "noticia",
     "pub": 1798289016,
     "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Herido un hombre de 75 años en un accidente de tráfico en León",
-    "link": "https://www.lanuevacronica.com/actualidad/herido-hombre-75-anos-en-accidente-trafico-en-leon_209030_102.html",
-    "desc": "Dos turismos han colisionado en la calle Reyes Leoneses y ha sido necesaria la intervención de los servicios sanitarios",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/54/75/2/zona-de-la-avenida-de-los-reyes-leoneses-donde-ocurrio-el-atropello.jpeg",
-    "tipo": "noticia",
-    "pub": 1798288448,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "La DGT prohibirá las cadenas y exigirá neumáticos de invierno en dos autovías de León",
@@ -333,105 +509,22 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Castilla y León busca universitarios y profesionales para formar gestores en I+D+i con el programa Gestidi",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/20261226/castilla-leon-busca-universitarios-profesionales-formar-gestores-idi-programa-gestidi/1003744507736_0.html",
-    "desc": "La Consejería de Economía y Hacienda convoca, a través del ICECYL, la 14ª edición del Programa cuyo plazo de inscripción está abierto hasta el próximo 13 de enero. Más información: Castilla y León…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/9897457.jpg?p=c:1814:1021:nowe:70:473/w:1706/h:960&h=vDFC5oya",
+    "titulo": "La alerta amarilla por frío pone en aviso a parte de la provincia de León",
+    "link": "https://www.heraldodeleon.es/leon/alerta-amarilla-frio-pone-aviso-parte-provincia-leon/20261226103222124292.html",
+    "desc": "La capital leonesa queda al margen del aviso de la AEMET, aunque afrontará un sábado marcado por las bajas temperaturas, las nieblas y posibles heladas débiles",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/12/26/2025122608464376354.jpg",
     "tipo": "noticia",
-    "pub": 1798282295,
-    "fuente": "El Español · CyL"
+    "pub": 1798277542,
+    "fuente": "Heraldo de León · León"
   },
   {
-    "titulo": "Ponferrada repara la zona de juegos infantiles del colegio de Dehesas",
-    "link": "https://www.lanuevacronica.com/el-bierzo/ponferrada-repara-zona-juegos-infantiles-colegio-dehesas_209029_102.html",
-    "desc": "La actuación responde a una reivindicación del centro educativo y de la pedanía ante el deterioro de las instalaciones",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/70/51/7/photo-2026-12-23-12-02-27.jpeg",
-    "tipo": "noticia",
-    "pub": 1798282239,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "León contará con una nueva base contra incendios forestales en Cueto",
-    "link": "https://www.heraldodeleon.es/el-bierzo/leon-contara-nueva-base-incendios-forestales-cueto/20261226114344124301.html",
-    "desc": "La Junta destina 4,15 millones de euros a construir nueve instalaciones en siete provincias, entre ellas la ubicada en la provincia leonesa, mediante un sistema modular que permitirá ejecutar las…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/09/25/2025092516302117604.jpg",
-    "tipo": "noticia",
-    "pub": 1798281824,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "La Junta construirá nueve bases contra incendios forestales con una inversión de 4,15 millones de euros",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/20261226/junta-construira-bases-incendios-forestales-inversion-millones-euros/1003744507726_0.html",
-    "desc": "Las instalaciones, con un plazo de ejecución de cuatro meses, mejorarán las condiciones de trabajo de los equipos de extinción. Más información: Licitadas las obras para la pavimentación y mejora…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11323857.jpg?p=w:1706/h:960&h=PLvPDka7",
-    "tipo": "noticia",
-    "pub": 1798281060,
-    "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "Guateque y magia para la Navidad de Sariegos",
-    "link": "https://www.heraldodeleon.es/alfoz/sariegos/guateque-magia-navidad-sariegos/20261226112702124300.html",
-    "desc": "El Auditorio de Azadinos acoge el 28 de diciembre una de las citas del Festival Internacional Vive la Magia y el día 27, el tradicional guateque navideño regresa a Pobladura",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/26/2026122611225387153.jpg",
-    "tipo": "noticia",
-    "pub": 1798280822,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Dos heridos tras chocar un coche contra una vivienda en Zotes del Páramo",
-    "link": "https://www.lanuevacronica.com/actualidad/dos-heridos-chocar-coche-contra-vivienda-en-zotes-paramo_209027_102.html",
-    "desc": "Los dos ocupantes del turismo, de unos 45 años, necesitaron asistencia sanitaria tras el accidente registrado en la LE-413",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/70/49/0/carretera-le-413.jpeg",
-    "tipo": "noticia",
-    "pub": 1798280692,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "La niebla dificulta la circulación en 18 tramos de carreteras de Castilla y León",
-    "link": "https://www.elespanol.com/castilla-y-leon/sociedad/medio-ambiente/20261226/niebla-dificulta-circulacion-tramos-carreteras-castilla-leon/1003744507723_0.html",
-    "desc": "Once puntos están con nivel amarillo. Más información: La niebla condiciona la circulación en ocho tramos de carreteras en León, Salamanca, Zamora y Burgos",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/9143507.jpg?p=c:611:344:nowe:63:32/w:1706/h:960&h=Ba0AnFWL",
-    "tipo": "noticia",
-    "pub": 1798280377,
-    "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "La niebla complica la circulación en dos tramos de la N-6 en El Bierzo",
-    "link": "https://www.lanuevacronica.com/el-bierzo/niebla-complica-circulacion-en-dos-tramos-n-6-en-bierzo_209026_102.html",
-    "desc": "La DGT advierte de problemas de visibilidad en Ponferrada y Villafranca del Bierzo durante la mañana de este sábado",
-    "img": "https://www.lanuevacronica.com/uploads/s1/26/72/99/4/03max202401633666.jpeg",
-    "tipo": "noticia",
-    "pub": 1798280065,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Ponferrada repara la zona de juegos infantiles del colegio Las Alamedas de Dehesas",
-    "link": "https://www.heraldodeleon.es/el-bierzo/ponferrada-repara-zona-juegos-infantiles-colegio-alamedas-dehesas/20261226111047124298.html",
-    "desc": "La Brigada de Mantenimiento de Parques Infantiles acomete una renovación integral de las instalaciones tras las demandas del centro educativo y de la pedanía",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/26/2026122610594636217.jpg",
-    "tipo": "noticia",
-    "pub": 1798279847,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "La educación en León pierde terreno: la obtención del título de ESO cae al 74% y sitúa a la provincia entre las peores de España",
+    "titulo": "La educación en León pierde terreno: la obtención del título de ESO cae al 74%",
     "link": "https://www.heraldodeleon.es/leon/educacion-leon-pierde-terreno-obtencion-titulo-cae-74-situa-provincia-entre-peores-espana/20261226085624124212.html",
     "desc": "La provincia cae hasta el puesto 48 de los 52 territorios analizados y solo presenta mejores resultados que Segovia, Teruel, Melilla y Ceuta, tras perder 7,6 puntos en un curso",
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/24/2026122414524573270.jpg",
     "tipo": "noticia",
     "pub": 1798271784,
     "fuente": "Heraldo de León · León"
-  },
-  {
-    "titulo": "Clinvanjó",
-    "link": "https://www.lanuevacronica.com/opinion/clinvanjo_209021_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1798256700,
-    "fuente": "La Nueva Crónica",
-    "autor": "Marta Redondo",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/82/58/1/marfte-redondo-2.jpeg"
   },
   {
     "titulo": "Los mismos de siempre y alguno nuevo",
@@ -443,6 +536,17 @@
     "fuente": "La Nueva Crónica · Opinión",
     "autor": "Ángel Suárez Corrons",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/22/43/58/0/angel-suarez-2024.jpeg"
+  },
+  {
+    "titulo": "Clinvanjó",
+    "link": "https://www.lanuevacronica.com/opinion/clinvanjo_209021_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798256700,
+    "fuente": "La Nueva Crónica · Opinión",
+    "autor": "Marta Redondo",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/82/58/1/marfte-redondo-2.jpeg"
   },
   {
     "titulo": "Blanca Navidad",
@@ -467,8 +571,8 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/29/72/00/2/imagen-marina-diez.gif"
   },
   {
-    "titulo": "Doble reto demográfico para la ciudad de León",
-    "link": "https://www.lanuevacronica.com/opinion/el-editorial/doble-reto-demografico-ciudad-leon_209022_102.html",
+    "titulo": "La viñeta de Los Compadres Leoneses",
+    "link": "https://www.lanuevacronica.com/opinion/compadres-leoneses/vineta-compadres-leoneses_209023_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
@@ -476,8 +580,8 @@
     "fuente": "La Nueva Crónica · Opinión"
   },
   {
-    "titulo": "La viñeta de Los Compadres Leoneses",
-    "link": "https://www.lanuevacronica.com/opinion/compadres-leoneses/vineta-compadres-leoneses_209023_102.html",
+    "titulo": "Doble reto demográfico para la ciudad de León",
+    "link": "https://www.lanuevacronica.com/opinion/el-editorial/doble-reto-demografico-ciudad-leon_209022_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
@@ -521,7 +625,7 @@
     "fuente": "Heraldo de León · León"
   },
   {
-    "titulo": "Los 300 riders de León se van a la huelga en Navidad y dejan a la provincia sin reparto",
+    "titulo": "León se queda sin riders",
     "link": "https://www.heraldodeleon.es/leon/cerca-300-riders-leon-van-huelga-navidad-dejan-provincia-reparto-domicilio/20261225094718124252.html",
     "desc": "Los repartidores están llamados a secundar los paros este 25 de diciembre y el próximo 1 de enero para denunciar la precariedad laboral y reclamar mejoras salariales y condiciones de trabajo dignas",
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/25/2026122509465899253.jpg",
@@ -545,15 +649,6 @@
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/24/2026122420175360300.jpg",
     "tipo": "noticia",
     "pub": 1798140124,
-    "fuente": "Heraldo de León · León"
-  },
-  {
-    "titulo": "Multitudinaria 'Tardebuena' en León",
-    "link": "https://www.heraldodeleon.es/leon/leon-desborda-todas-previsiones-tardebuena-multitudinaria/20261224185520124214.html",
-    "desc": "La Plaza Mayor se ha convertido este 24 de diciembre en el epicentro de una celebración que ha llenado también la Plaza de Regla, el Barrio Húmedo y el Barrio Romántico, entre sesiones de DJ y…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/24/2026122418530222548.jpg",
-    "tipo": "noticia",
-    "pub": 1798134920,
     "fuente": "Heraldo de León · León"
   },
   {
@@ -777,56 +872,6 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/31/61/21/1/fernando-prada.jpeg"
   },
   {
-    "titulo": "Lunes sin sol",
-    "link": "https://www.lanuevacronica.com/opinion/lunes-sin-sol_208896_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797996000,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Enrique Reguero",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/41/57/4/enrique-reguerob.jpeg"
-  },
-  {
-    "titulo": "La última tropelía",
-    "link": "https://www.lanuevacronica.com/opinion/ultima-tropelia_208895_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797995400,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Eduardo Bajo A.",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/69/eduardo-bajob.jpeg"
-  },
-  {
-    "titulo": "La seguridad en las zonas de ocio",
-    "link": "https://www.lanuevacronica.com/opinion/el-editorial/seguridad-en-zonas-ocio_208902_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797994800,
-    "fuente": "La Nueva Crónica · Opinión"
-  },
-  {
-    "titulo": "La viñeta de Cantón",
-    "link": "https://www.lanuevacronica.com/opinion/la-vineta-de-canton/vineta-canton_208903_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797994800,
-    "fuente": "La Nueva Crónica · Opinión"
-  },
-  {
-    "titulo": "El heredero de M. Rajoy",
-    "link": "https://www.lanuevacronica.com/opinion/heredero-m-rajoy_208901_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797994800,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "La Negrilla"
-  },
-  {
     "titulo": "Dónde está Benavente, el municipio en el que ha caído el Tercer premio de la Lotería de Navidad 2026",
     "link": "https://www.20minutos.es/castilla-y-leon/zamora/donde-esta-benavente-municipio-tercer-premio-loteria-navidad-2026_7076740_0.html",
     "desc": "Este municipio zamorano ha celebrado por partida doble la Lotería de Navidad, vendiendo íntegro un tercer premio y una serie del segundo.",
@@ -834,50 +879,6 @@
     "tipo": "noticia",
     "pub": 1797949332,
     "fuente": "20minutos CyL"
-  },
-  {
-    "titulo": "Desde el catálogo del miedo",
-    "link": "https://www.lanuevacronica.com/opinion/catalogo-miedo_208833_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797912000,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Mar Iglesias",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/09/75/4/mar-iglesias03-08-23.jpeg"
-  },
-  {
-    "titulo": "Cuando el tiempo se detiene",
-    "link": "https://www.lanuevacronica.com/opinion/cuando-tiempo-se-detiene_208832_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797910800,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Cristina Vega",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/13/84/8/cristina-vega-2.jpeg"
-  },
-  {
-    "titulo": "El gordo y el flaco",
-    "link": "https://www.lanuevacronica.com/opinion/gordo-flaco_208831_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797909600,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Máximo Álvarez Rodríguez",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/59/4/maximob.jpeg"
-  },
-  {
-    "titulo": "Retazos navideños",
-    "link": "https://www.lanuevacronica.com/opinion/retazos-navidenos_208830_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797909000,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Maximino Cañón",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/24/26/86/4/imagen-maximino-canon-png.png"
   },
   {
     "titulo": "La Asociación Española Contra el Cáncer de León alerta de un error en sus participaciones de la Lotería de Navidad",
