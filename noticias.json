@@ -1,5 +1,81 @@
 [
   {
+    "titulo": "El leonés Raúl Álvarez desarrolla un innovador sistema de camuflaje militar basado en inteligencia artificial que Ucrania ya ha pedido",
+    "link": "https://www.heraldodeleon.es/leon/raul-alvarez-leones-que-impulsa-innovador-camuflaje-militar-basado-inteligencia-artificial-que-ucrania-ha-pedido/20261228082153124501.html",
+    "desc": "El fundador de la compañía española Kallisto AI ha desarrollado una tecnología capaz de dificultar la identificación de objetivos militares por parte de drones y satélites. Ucrania ya se ha…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/28/2026122808194873242.jpg",
+    "tipo": "noticia",
+    "pub": 1798442513,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "El grial de la eterna juventud se hizo viejo",
+    "link": "https://www.lanuevacronica.com/opinion/grial-eterna-juventud-se-hizo-viejo_209075_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798429500,
+    "fuente": "La Nueva Crónica",
+    "autor": "Jorge Brugos",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/50/81/4/jorge-brugos.jpeg"
+  },
+  {
+    "titulo": "Deseos",
+    "link": "https://www.lanuevacronica.com/opinion/deseos_209073_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798429500,
+    "fuente": "La Nueva Crónica",
+    "autor": "Pedro Sta. Brígida",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/22/92/98/7/pedro-santa-brigida.jpeg"
+  },
+  {
+    "titulo": "La Pola de Gordon no 'cierra' por vacaciones",
+    "link": "https://www.lanuevacronica.com/actualidad/pola-gordon-no-cierra-por-vacaciones_209059_102.html",
+    "desc": "La Oficina de Turismo atendió a 189 personas entre los meses de septiembre y noviembre, con visitantes procedentes de más de una veintena de países",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/72/02/6/vista-de-la-localidad-montanesa-de-la-pola-de-gordon-en-una-fotografia-de-archivo-e-nino.jpeg",
+    "tipo": "noticia",
+    "pub": 1798427700,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "León, ante una nueva oportunidad tecnológica",
+    "link": "https://www.lanuevacronica.com/opinion/el-editorial/leon-nueva-oportunidad-tecnologica_209076_102.html",
+    "desc": "El crecimiento de Scayle y su apuesta por la inteligencia artificial deben servir para fortalecer el tejido empresarial, generar empleo cualificado, atraer inversiones y favorecer la retención del…",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798426800,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La viñeta de Los Compadres Leoneses",
+    "link": "https://www.lanuevacronica.com/opinion/compadres-leoneses/vineta-compadres-leoneses_209074_102.html",
+    "desc": "",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/73/90/5/28-12-2026-los-compadres-leoneses.jpeg",
+    "tipo": "opinion",
+    "pub": 1798426800,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "León tramita cada año la retirada de 200 vehículos abandonados en la vía pública",
+    "link": "https://www.lanuevacronica.com/actualidad/leon-tramita-cada-ano-retirada-200-vehiculos-abandonados-en-via-publica_209068_102.html",
+    "desc": "El Ayuntamiento adjudica un contrato por el que prevé ingresar 114.000 euros en cuatro años a través de la empresa que los llevará al desguace y venderá las piezas reutilizables",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/72/89/1/coches-grua.jpeg",
+    "tipo": "noticia",
+    "pub": 1798426800,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Recta final de las obras de la estación para que el Museo del Ferrocarril abra en primavera",
+    "link": "https://www.lanuevacronica.com/actualidad/recta-final-obras-estacion-museo-ferrocarril-abra-en-primavera_209065_102.html",
+    "desc": "La rehabilitación del edificio supone una inversión de 450.000 euros por parte del Ayuntamiento y da paso a la musealización",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/72/84/7/obras-en-el-exterior-de-la-estacion-de-trenes-de-villadangos-del-paramo.jpeg",
+    "tipo": "noticia",
+    "pub": 1798426800,
+    "fuente": "La Nueva Crónica"
+  },
+  {
     "titulo": "Benites seguirá siendo el líder de la defensa del Ademar",
     "link": "https://www.lanuevacronica.com/deportes/benites-seguira-siendo-lider-defensa-ademar_209061_102.html",
     "desc": "El pivote brasileño da el 'sí' a la oferta de renovación del equipo ademarista, que se lleva el 'gato al agua' pese a la alta competencia y se asegura la continuidad más allá de 2027 de uno de sus…",
@@ -126,15 +202,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "El precio medio de las residencias privadas para mayores en León se sitúa en 1.832 euros al mes",
-    "link": "https://www.lanuevacronica.com/actualidad/precio-medio-residencias-privadas-mayores-se-situa-en-1832-euros-mes_209062_102.html",
-    "desc": "La cifra se sitúa por debajo de la que se registra en la comunidad (2.005 euros) y en el conjunto de España (2.153 euros)",
-    "img": "https://www.lanuevacronica.com/uploads/s1/29/59/60/0/sanidad-residencias.jpeg",
-    "tipo": "noticia",
-    "pub": 1798388365,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "San Isidro arranca la temporada con 4.037 visitantes y más de 10 kilómetros",
     "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/san-isidro-arranca-temporada-4037-visitantes-mas-10-kilometros-esquiables/20261227165640124415.html",
     "desc": "La estación invernal leonesa estrenó el calendario con diez pistas abiertas, siete remontes y espesores de nieve de hasta 50 centímetros | El sábado concentró la mayor afluencia, con 2.259 usuarios,…",
@@ -142,15 +209,6 @@
     "tipo": "noticia",
     "pub": 1798387000,
     "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Vuelta al ruedo y sin descanso el día 1 de enero",
-    "link": "https://www.lanuevacronica.com/deportes/vuelta-ruedo-sin-descanso-dia-1-enero_208966_102.html",
-    "desc": "La Deportiva regresa a los entrenamientos este lunes en el Anexo y no parará en año nuevo, con una sesión por la tarde",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/62/32/1/la-deportiva-empato-sin-goles-en-el-toralin-ante-el-athletic-b-tras-volver-a-jugar-con-diez-quinito-87.jpeg",
-    "tipo": "noticia",
-    "pub": 1798385745,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "Papá Noel lleva la ilusión navideña a los 15 pueblos de Murias de Paredes",
@@ -169,15 +227,6 @@
     "tipo": "noticia",
     "pub": 1798383382,
     "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "\"Si no viene con un ojo en la mano, el oftalmólogo no va a venir\": otra queja por las Urgencias del Hospital El Bierzo",
-    "link": "https://www.lanuevacronica.com/el-bierzo/si-no-viene-con-ojo-en-mano-oftalmologo-no-va-venir-otra-queja-por-urgencias-hospital-bierzo_208612_102.html",
-    "desc": "La mujer acudió derivada desde Bembibre por un problema ocular y asegura que le negaron la observación presencial, en una nueva reclamación que se suma a otras quejas recientes por la atención de…",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/58/49/0/fachadahospi-1-4-1000x563-4-1000x563-4-1000x563-4-1000x563-4-1000x563.jpeg",
-    "tipo": "noticia",
-    "pub": 1798378874,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "Servicios Sociales mantiene su liderazgo mientras Familia se divide en tres áreas",
@@ -225,15 +274,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Un joven de 25 años, herido tras ser atropellado por un coche en León",
-    "link": "https://www.lanuevacronica.com/actualidad/joven-25-anos-herido-ser-atropellado-por-coche-en-leon_209058_102.html",
-    "desc": "El accidente se ha producido en la avenida Antibióticos y ha movilizado a la Policía Local, la Policía Nacional y los servicios sanitarios",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/54/36/6/avenida-antibioticos-leon.jpeg",
-    "tipo": "noticia",
-    "pub": 1798374971,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "La llegada de Medicina y el retroceso en PISA marcan el año educativo en León",
     "link": "https://www.heraldodeleon.es/leon/llegada-medicina-retroceso-pisa-marcan-ano-educativo-leon/20261227133414124370.html",
     "desc": "La Universidad de León estrena el grado de Medicina y se beneficia de la gratuidad de la primera matrícula mientras los resultados del informe PISA reflejan un descenso del rendimiento educativo en…",
@@ -252,15 +292,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Un pequeño pueblo de León escribe su propia historia entre libros",
-    "link": "https://www.lanuevacronica.com/lnc-culturas/pequeno-pueblo-leon-escribe-su-propia-historia-entre-libros_209057_102.html",
-    "desc": "Calzadilla de los Hermanillos, con apenas un centenar de habitantes, estrena un club de lectura que reúne a vecinos y lectores llegados de otros puntos de la provincia",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/72/00/4/imagen-de-los-integrantes-del-club-de-lectura-la-cebadera.jpeg",
-    "tipo": "noticia",
-    "pub": 1798372588,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "El precio medio mensual de las residencias privadas de Castilla y León supera los 2.000 euros, 550 más que hace cinco años",
     "link": "https://www.elespanol.com/castilla-y-leon/region/20261227/precio-medio-mensual-residencias-privadas-castilla-leon-supera-euros-hace-anos/1003744508123_0.html",
     "desc": "Soria, Palencia y Segovia se sitúan entre las cinco provincias de España más baratas y lejos de los 2.757 euros del País Vasco Más información: Una plaza en una residencia de mayores privada sube un…",
@@ -268,15 +299,6 @@
     "tipo": "noticia",
     "pub": 1798372480,
     "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "La niebla complica la circulación en la A-6 y la N-6 a su paso por El Bierzo",
-    "link": "https://www.lanuevacronica.com/el-bierzo/niebla-complica-circulacion-en-a-6-n-6-su-paso-por-bierzo_209056_102.html",
-    "desc": "La DGT advierte de problemas de visibilidad en Ponferrada y Carracedelo, donde los bancos de niebla afectan a casi 30 kilómetros de carretera",
-    "img": "https://www.lanuevacronica.com/uploads/s1/21/96/24/4/niebla27-12-2019-1-1-1.jpeg",
-    "tipo": "noticia",
-    "pub": 1798372235,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "San Juan Evangelista recorre las calles de Ponferrada en un traslado desde la Encina",
@@ -306,13 +328,13 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Estos son los horarios y las calles cortadas por la San Silvestre de León 2026",
-    "link": "https://www.lanuevacronica.com/actualidad/estos-son-horarios-calles-cortadas-por-san-silvestre-leon-2026_209055_102.html",
-    "desc": "La prueba reunirá este domingo a 9.000 corredores y provocará restricciones al tráfico desde las 12:00 hasta aproximadamente las 18:30 horas",
-    "img": "https://www.lanuevacronica.com/uploads/s1/31/18/13/8/san-silvestre-leon-4.jpeg",
+    "titulo": "La lectura como punto de encuentro rural",
+    "link": "https://www.heraldodeleon.es/cultura/lectura-como-punto-encuentro-rural/20261227114148124360.html",
+    "desc": "Lino Miguélez pone en marcha el club de lectura 'La Cebadera' en Calzadilla de los Hermanillos, nutrido gracias al fondo literario del ILC, que cuenta con 121 clubes censados",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/27/2026122711130558181.jpg",
     "tipo": "noticia",
-    "pub": 1798369419,
-    "fuente": "La Nueva Crónica"
+    "pub": 1798368108,
+    "fuente": "Heraldo de León"
   },
   {
     "titulo": "El Centro de Supercomputación cierra un año de récord y afronta el traslado a su futura sede en 2027",
@@ -324,6 +346,15 @@
     "fuente": "El Español · CyL"
   },
   {
+    "titulo": "Scayle bate su récord de cálculo y prepara su traslado a la nueva sede",
+    "link": "https://www.heraldodeleon.es/leon/scayle-bate-record-historico-calculo-prepara-traslado-nueva-sede-2027/20261227113031124359.html",
+    "desc": "El Centro de Supercomputación amplía sus servicios de IA, bioinformática y comunicaciones cuánticas y refuerza su papel estratégico para la investigación y la innovación",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2024/11/28/2024112817270429185.jpg",
+    "tipo": "noticia",
+    "pub": 1798367431,
+    "fuente": "Heraldo de León"
+  },
+  {
     "titulo": "Un fallecido al colisionar un turismo y un camión de recogida de residuos en la N-122",
     "link": "https://www.elespanol.com/castilla-y-leon/region/valladolid/20261227/colision-turismo-camion-basura-n-122-obliga-cortar-carretera-trafico-traspinedo/1003744508096_0.html",
     "desc": "El suceso se ha producido a las 10:41 horas de la mañana de este domingo, 27 de diciembre. Más información: Un incendio en un camión moviliza a los servicios de emergencia en la A-6 con 15 llamadas…",
@@ -331,6 +362,15 @@
     "tipo": "noticia",
     "pub": 1798366763,
     "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "León se prepara para una San Silvestre de récord con 9.000 participantes",
+    "link": "https://www.heraldodeleon.es/deportes/mas-deporte/leon-prepara-san-silvestre-record-9000-corredores-tres-salidas/20261227093834124337.html",
+    "desc": "La prueba se celebra este domingo 27 de diciembre con recorridos de 2,5 y 7 kilómetros, salidas desde Ramón y Cajal y llegada en el aparcamiento del Palacio de los Deportes",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/12/28/2025122819073033153.jpg",
+    "tipo": "noticia",
+    "pub": 1798366054,
+    "fuente": "Heraldo de León"
   },
   {
     "titulo": "Castilla y León registra seis de las diez temperaturas más frías del país: estas son las zonas",
@@ -420,6 +460,17 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/27/34/92/4/imagen-javier-cuesta.jpeg"
   },
   {
+    "titulo": "La Navidad de… Feijóo y Sánchez",
+    "link": "https://www.lanuevacronica.com/opinion/navidad-de-feijoo-sanchez_209034_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798342800,
+    "fuente": "La Nueva Crónica · Opinión",
+    "autor": "Luis Grau Lobo",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/7/web-luis-gray.jpeg"
+  },
+  {
     "titulo": "Cuaderno de bitácora",
     "link": "https://www.lanuevacronica.com/opinion/cuaderno-bitacora_209050_102.html",
     "desc": "",
@@ -440,17 +491,6 @@
     "fuente": "La Nueva Crónica · Opinión",
     "autor": "Julio Cayón",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/80/1/julio-cayon-webb.jpeg"
-  },
-  {
-    "titulo": "La Navidad de… Feijóo y Sánchez",
-    "link": "https://www.lanuevacronica.com/opinion/navidad-de-feijoo-sanchez_209034_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1798342800,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Luis Grau Lobo",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/7/web-luis-gray.jpeg"
   },
   {
     "titulo": "Los robots asesinos",
@@ -563,17 +603,6 @@
     "fuente": "Heraldo de León · León"
   },
   {
-    "titulo": "Clinvanjó",
-    "link": "https://www.lanuevacronica.com/opinion/clinvanjo_209021_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1798256700,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Marta Redondo",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/82/58/1/marfte-redondo-2.jpeg"
-  },
-  {
     "titulo": "Los mismos de siempre y alguno nuevo",
     "link": "https://www.lanuevacronica.com/opinion/mismos-siempre-alguno-nuevo_209020_102.html",
     "desc": "",
@@ -583,6 +612,17 @@
     "fuente": "La Nueva Crónica · Opinión",
     "autor": "Ángel Suárez Corrons",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/22/43/58/0/angel-suarez-2024.jpeg"
+  },
+  {
+    "titulo": "Clinvanjó",
+    "link": "https://www.lanuevacronica.com/opinion/clinvanjo_209021_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798256700,
+    "fuente": "La Nueva Crónica · Opinión",
+    "autor": "Marta Redondo",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/82/58/1/marfte-redondo-2.jpeg"
   },
   {
     "titulo": "Blanca Navidad",
@@ -826,50 +866,6 @@
     "fuente": "El Español · CyL",
     "autor": "José Antonio Lobato",
     "autorImg": "https://s3.elespanol.com/k/imgp/cms/elespanol/10806892.png?h=WADchMmD"
-  },
-  {
-    "titulo": "Tapar agujeros",
-    "link": "https://www.lanuevacronica.com/opinion/tapar-agujeros_208900_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797998400,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Javier Fernández",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/26/77/60/5/editweb.jpeg"
-  },
-  {
-    "titulo": "Fin y principio",
-    "link": "https://www.lanuevacronica.com/opinion/fin-principio_208899_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797997800,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Juanmaría G. Campal",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/22/13/52/4/imagen-juan-maria-garcia-campal.jpeg"
-  },
-  {
-    "titulo": "El belén de Villaverde",
-    "link": "https://www.lanuevacronica.com/opinion/belen-villaverde_208898_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797997200,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Xuasús González",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/48/xuasusb.jpeg"
-  },
-  {
-    "titulo": "La magia de las doce uvas",
-    "link": "https://www.lanuevacronica.com/opinion/magia-doce-uvas_208897_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1797996600,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Fernando Prada Alonso",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/31/61/21/1/fernando-prada.jpeg"
   },
   {
     "titulo": "Dónde está Benavente, el municipio en el que ha caído el Tercer premio de la Lotería de Navidad 2026",
