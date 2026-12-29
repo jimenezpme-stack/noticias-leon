@@ -1,5 +1,41 @@
 [
   {
+    "titulo": "Buscan a un menor de 15 años desaparecido en León desde la madrugada del sábado",
+    "link": "https://www.lanuevacronica.com/actualidad/buscan-menor-15-anos-desaparecido-en-leon-madrugada-sabado_209129_102.html",
+    "desc": "La familia de Manuel Alejandro Alen Carmona solicita colaboración ciudadana para localizar al adolescente, del que no se tienen noticias desde las 1:30 horas",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/75/24/1/cartel-de-busqueda-de-manuel-alejandro-desaparecido-en-leon.jpeg",
+    "tipo": "noticia",
+    "pub": 1798487048,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Buscan en León a un menor de 15 años desaparecido desde el pasado sábado",
+    "link": "https://www.heraldodeleon.es/leon/buscan-leon-menor-15-anos-desaparecido-pasado-sabado/20261228202948124608.html",
+    "desc": "El cartel difundido por la familia en redes sociales sitúa la última constancia del joven el sábado a la 1:30 de la madrugada y pide avisar a la Policía o a los teléfonos de contacto habilitados",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/28/2026122820264065689.jpg",
+    "tipo": "noticia",
+    "pub": 1798486188,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Teatro, música y literatura hacen parada en San Feliz de Torío",
+    "link": "https://www.lanuevacronica.com/lnc-culturas/teatro-musica-literatura-hacen-parada-en-san-feliz-torio_209125_102.html",
+    "desc": "La 'Estación cultural' de La Casona acoge un programa repleto de actividades que continuará este martes de la mano de 'Princesos y caballeras' de Tricoteatro",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/74/92/9/la-funcion-princesos-y-caballeras-de-tricoteatro-tendra-lugar-hoy-l-n-c.jpeg",
+    "tipo": "noticia",
+    "pub": 1798484400,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Una cuesta de enero cada vez menos complicada para la Deportiva",
+    "link": "https://www.lanuevacronica.com/deportes/cuesta-enero-cada-vez-menos-complicada-deportiva_209126_102.html",
+    "desc": "En las tres temporadas en Primera Federación ha sumado 7 de 12 puntos en la 23/24, 6 de 9 en la 24/25 y 9 de 12 la temporada pasada siendo el inicio del gran cambio",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/14/04/3/la-ponferradina-dejo-atras-su-peor-momento-remontando-ante-el-extremadura-en-el-toralin-quinito-78.jpeg",
+    "tipo": "noticia",
+    "pub": 1798481155,
+    "fuente": "La Nueva Crónica"
+  },
+  {
     "titulo": "La Junta impulsa medidas para agilizar el cobro de los viticultores y evitar demoras que influyan en su rentabilidad",
     "link": "https://www.elespanol.com/castilla-y-leon/economia/el-campo/20261228/junta-impulsa-medidas-agilizar-cobro-viticultores-evitar-demoras-repercutan-rentabilidad/1003744509463_0.html",
     "desc": "Se quiere evitar que tengan que esperar hasta los primeros meses del año siguiente a la vendimia para percibir los complementos de calidad de la uva. Más información: Entrarán en vigor: la Junta…",
@@ -315,24 +351,6 @@
     "fuente": "El Español · CyL"
   },
   {
-    "titulo": "Peranzanes corre por una buena causa con una San Silvestre solidaria de 150 participantes",
-    "link": "https://www.lanuevacronica.com/el-bierzo/peranzanes-corre-por-buena-causa-con-san-silvestre-solidaria-150-participantes_209104_102.html",
-    "desc": "La prueba reunió a vecinos y visitantes y permitió recaudar 900 euros para la Asociación Española Contra el Cáncer",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/74/45/0/fornela-san-silvestre.jpeg",
-    "tipo": "noticia",
-    "pub": 1798461152,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "El premio al mejor roscón de León ya tiene dueño",
-    "link": "https://www.lanuevacronica.com/actualidad/premio-mejor-roscon-leon-ya-tiene-dueno_209106_102.html",
-    "desc": "El Flecha 1957 se ha impuesto a Panadería Rioseco y Pastelería Campazas en una final celebrada ante la atenta mirada de medio centenar de personas en el Mercado del Conde Luna",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/74/56/1/frame-28ganadoroscon.jpeg",
-    "tipo": "noticia",
-    "pub": 1798460814,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "Carlos Martínez carga contra Trump por el ataque a Cuba: \"Ninguna potencia tiene derecho a decidir por otros\"",
     "link": "https://www.elespanol.com/castilla-y-leon/region/20261228/carlos-martinez-carga-trump-ataque-cuba-ninguna-potencia-derecho-decidir/1003744508811_0.html",
     "desc": "El secretario general del PSOE de Castilla y León reivindica la diplomacia y el derecho internacional frente a la ofensiva militar estadounidense. Más información: IU Castilla y León condena el…",
@@ -340,15 +358,6 @@
     "tipo": "noticia",
     "pub": 1798460455,
     "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "La Navidad se escribe en La Casina con letra de niño... y de mayor",
-    "link": "https://www.lanuevacronica.com/lnc-culturas/navidad-se-escribe-en-casina-con-letra-nino-mayor_209105_102.html",
-    "desc": "El taller impartido la semana pasada por Nuria Juan terminó con la entrega de las postales hechas por niños y niñas de cinco años en adelante a los mayores de la residencia de La Virgen del Camino",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/74/47/2/frame-28residencia.jpeg",
-    "tipo": "noticia",
-    "pub": 1798460136,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "'Estela' gana el concurso para restaurar el histórico Puente del Castro de León",
@@ -385,15 +394,6 @@
     "tipo": "noticia",
     "pub": 1798458767,
     "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "La Bañeza destapa una trama de estafas usando una falsa relación sentimental",
-    "link": "https://www.heraldodeleon.es/comarcas/la-baneza/baneza-destapa-trama-estafas-internet-falsa-relacion-sentimental/20261228124247124557.html",
-    "desc": "La Guardia Civil detiene en Lugo a un hombre investigado por varios delitos de estafa y usurpación de identidad en siete provincias españolas",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/28/2026122812413428965.jpg",
-    "tipo": "noticia",
-    "pub": 1798458167,
-    "fuente": "Heraldo de León"
   },
   {
     "titulo": "Conciliamos atenderá a casi 3.600 niños en Castilla y León y aumentará su presupuesto un 47% en 2027",
@@ -524,17 +524,6 @@
     "fuente": "Heraldo de León · León"
   },
   {
-    "titulo": "El grial de la eterna juventud se hizo viejo",
-    "link": "https://www.lanuevacronica.com/opinion/grial-eterna-juventud-se-hizo-viejo_209075_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1798429500,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Jorge Brugos",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/50/81/4/jorge-brugos.jpeg"
-  },
-  {
     "titulo": "Deseos",
     "link": "https://www.lanuevacronica.com/opinion/deseos_209073_102.html",
     "desc": "",
@@ -544,6 +533,17 @@
     "fuente": "La Nueva Crónica · Opinión",
     "autor": "Pedro Sta. Brígida",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/22/92/98/7/pedro-santa-brigida.jpeg"
+  },
+  {
+    "titulo": "El grial de la eterna juventud se hizo viejo",
+    "link": "https://www.lanuevacronica.com/opinion/grial-eterna-juventud-se-hizo-viejo_209075_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798429500,
+    "fuente": "La Nueva Crónica · Opinión",
+    "autor": "Jorge Brugos",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/50/81/4/jorge-brugos.jpeg"
   },
   {
     "titulo": "El año termina con una extraña sensación",
@@ -557,8 +557,8 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/45/41/jose-miguel-giraldezb.jpeg"
   },
   {
-    "titulo": "León, ante una nueva oportunidad tecnológica",
-    "link": "https://www.lanuevacronica.com/opinion/el-editorial/leon-nueva-oportunidad-tecnologica_209076_102.html",
+    "titulo": "La viñeta de Los Compadres Leoneses: 'Entre broma y broma, la verdad asoma'",
+    "link": "https://www.lanuevacronica.com/opinion/compadres-leoneses/vineta-compadres-leoneses_209074_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
@@ -566,8 +566,8 @@
     "fuente": "La Nueva Crónica · Opinión"
   },
   {
-    "titulo": "La viñeta de Los Compadres Leoneses",
-    "link": "https://www.lanuevacronica.com/opinion/compadres-leoneses/vineta-compadres-leoneses_209074_102.html",
+    "titulo": "León, ante una nueva oportunidad tecnológica",
+    "link": "https://www.lanuevacronica.com/opinion/el-editorial/leon-nueva-oportunidad-tecnologica_209076_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
@@ -586,17 +586,6 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/44/fulgencio-web-1.jpeg"
   },
   {
-    "titulo": "El brindis",
-    "link": "https://www.lanuevacronica.com/opinion/brindis_209043_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1798343100,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Darío Prieto",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/11/22/35/dario-prieto.jpeg"
-  },
-  {
     "titulo": "Esperando a los ‘barbastros’",
     "link": "https://www.lanuevacronica.com/opinion/esperando-barbastros_209048_102.html",
     "desc": "",
@@ -606,6 +595,17 @@
     "fuente": "La Nueva Crónica · Opinión",
     "autor": "Javier Cuesta",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/27/34/92/4/imagen-javier-cuesta.jpeg"
+  },
+  {
+    "titulo": "El brindis",
+    "link": "https://www.lanuevacronica.com/opinion/brindis_209043_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798343100,
+    "fuente": "La Nueva Crónica · Opinión",
+    "autor": "Darío Prieto",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/11/22/35/dario-prieto.jpeg"
   },
   {
     "titulo": "La Navidad de… Feijóo y Sánchez",
@@ -652,8 +652,8 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/77/31/4/jose-luis-gavilanes-web.jpeg"
   },
   {
-    "titulo": "Feve debe pasar de las promesas a los hechos",
-    "link": "https://www.lanuevacronica.com/opinion/el-editorial/feve-debe-pasar-promesas-hechos_209046_102.html",
+    "titulo": "La viñeta de Los Compadres Leoneses: 'Éramos pocos y parió la abuela'",
+    "link": "https://www.lanuevacronica.com/opinion/compadres-leoneses/vineta-compadres-leoneses_209044_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
@@ -661,8 +661,8 @@
     "fuente": "La Nueva Crónica · Opinión"
   },
   {
-    "titulo": "La viñeta de Los Compadres Leoneses",
-    "link": "https://www.lanuevacronica.com/opinion/compadres-leoneses/vineta-compadres-leoneses_209044_102.html",
+    "titulo": "Feve debe pasar de las promesas a los hechos",
+    "link": "https://www.lanuevacronica.com/opinion/el-editorial/feve-debe-pasar-promesas-hechos_209046_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
@@ -688,17 +688,6 @@
     "fuente": "20minutos CyL"
   },
   {
-    "titulo": "Los mismos de siempre y alguno nuevo",
-    "link": "https://www.lanuevacronica.com/opinion/mismos-siempre-alguno-nuevo_209020_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1798256700,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Ángel Suárez Corrons",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/22/43/58/0/angel-suarez-2024.jpeg"
-  },
-  {
     "titulo": "Clinvanjó",
     "link": "https://www.lanuevacronica.com/opinion/clinvanjo_209021_102.html",
     "desc": "",
@@ -708,6 +697,17 @@
     "fuente": "La Nueva Crónica · Opinión",
     "autor": "Marta Redondo",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/82/58/1/marfte-redondo-2.jpeg"
+  },
+  {
+    "titulo": "Los mismos de siempre y alguno nuevo",
+    "link": "https://www.lanuevacronica.com/opinion/mismos-siempre-alguno-nuevo_209020_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798256700,
+    "fuente": "La Nueva Crónica · Opinión",
+    "autor": "Ángel Suárez Corrons",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/22/43/58/0/angel-suarez-2024.jpeg"
   },
   {
     "titulo": "Blanca Navidad",
