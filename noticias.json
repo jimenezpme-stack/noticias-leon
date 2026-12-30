@@ -5,7 +5,7 @@
     "desc": "Pese a que los empleados lo reconocieron este martes en el último robo y le dieron el alto en la entrada, logró sustraer unos estuches y escapar a la carrera por la plaza Julio Lazúrtegui y la…",
     "img": "https://www.lanuevacronica.com/uploads/s1/36/76/75/6/arenal.jpeg",
     "tipo": "noticia",
-    "pub": 1798581467,
+    "pub": 1798583395,
     "fuente": "La Nueva Crónica"
   },
   {
@@ -546,17 +546,6 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/30/87/11/9/raul-barrientos.jpeg"
   },
   {
-    "titulo": "Año Cero",
-    "link": "https://www.lanuevacronica.com/opinion/ano-cero_209132_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1798515600,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Máximo Álvarez Rodríguez",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/59/4/maximob.jpeg"
-  },
-  {
     "titulo": "Vecinos: no molesten a la fiesta",
     "link": "https://www.lanuevacronica.com/opinion/vecinos-no-molesten-fiesta_209138_102.html",
     "desc": "",
@@ -575,6 +564,17 @@
     "fuente": "La Nueva Crónica · Opinión",
     "autor": "Cristina Vega",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/13/84/8/cristina-vega-2.jpeg"
+  },
+  {
+    "titulo": "Año Cero",
+    "link": "https://www.lanuevacronica.com/opinion/ano-cero_209132_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798515600,
+    "fuente": "La Nueva Crónica · Opinión",
+    "autor": "Máximo Álvarez Rodríguez",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/59/4/maximob.jpeg"
   },
   {
     "titulo": "La Nochebuena se vino",
@@ -706,17 +706,6 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/44/fulgencio-web-1.jpeg"
   },
   {
-    "titulo": "El brindis",
-    "link": "https://www.lanuevacronica.com/opinion/brindis_209043_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1798343100,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Darío Prieto",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/11/22/35/dario-prieto.jpeg"
-  },
-  {
     "titulo": "Esperando a los ‘barbastros’",
     "link": "https://www.lanuevacronica.com/opinion/esperando-barbastros_209048_102.html",
     "desc": "",
@@ -726,6 +715,17 @@
     "fuente": "La Nueva Crónica · Opinión",
     "autor": "Javier Cuesta",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/27/34/92/4/imagen-javier-cuesta.jpeg"
+  },
+  {
+    "titulo": "El brindis",
+    "link": "https://www.lanuevacronica.com/opinion/brindis_209043_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798343100,
+    "fuente": "La Nueva Crónica · Opinión",
+    "autor": "Darío Prieto",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/11/22/35/dario-prieto.jpeg"
   },
   {
     "titulo": "La Navidad de… Feijóo y Sánchez",
