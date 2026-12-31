@@ -1,5 +1,106 @@
 [
   {
+    "titulo": "Un ejemplo para el medio rural",
+    "link": "https://www.lanuevacronica.com/opinion/el-editorial/ejemplo-medio-rural_209269_102.html",
+    "desc": "El proyecto impulsado por el Ayuntamiento de Murias de Paredes demuestra que es posible ofrecer soluciones adaptadas a las necesidades de los habitantes de los pueblos más pequeños y dispersos de la…",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798686000,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La viñeta de Los Compadres Leoneses: 'Cada cual es rey en su casa'",
+    "link": "https://www.lanuevacronica.com/opinion/compadres-leoneses/vineta-compadres-leoneses-cada-cual-es-rey-en-su-casa_209267_102.html",
+    "desc": "",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/77/59/7/31-12-2026-los-compadres-leoneses.jpeg",
+    "tipo": "opinion",
+    "pub": 1798686000,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Una tarde en Castrillo de las Piedras",
+    "link": "https://www.lanuevacronica.com/opinion/tarde-en-castrillo-piedras_209241_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798686000,
+    "fuente": "La Nueva Crónica",
+    "autor": "José Luis Puerto",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/98/98/1/03max201310242741.jpeg"
+  },
+  {
+    "titulo": "Las exposiciones más significativas del año 2026 en León",
+    "link": "https://www.lanuevacronica.com/lnc-culturas/propuestas-expositivas-ano-2026_209243_102.html",
+    "desc": "En recuerdo de las propuestas expositivas más significativas del año que termina",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/77/20/1/la-familia-en-la-playa-de-carlos-saura-santander-1954.jpeg",
+    "tipo": "noticia",
+    "pub": 1798686000,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Festival de magia, gala contra el angiosarcoma y ciclo de comedia, este fin (y comienzo) de año en León",
+    "link": "https://www.lanuevacronica.com/lnc-culturas/festival-magia-gala-contra-angiosarcoma-ciclo-comedia-este-fin-y-comienzo-ano-en-leon_209257_102.html",
+    "desc": "Todos los planes de los que disfrutar en la provincia desde este jueves 31 de diciembre hasta el domingo 3 de enero",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/77/50/6/todos-los-planes-de-los-que-disfrutar-en-leon-desde-este-jueves-31-de-diciembre-hasta-el-domingo-3-de-enero.jpeg",
+    "tipo": "noticia",
+    "pub": 1798686000,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Polo Nández: \"Es un orgullo llevar siempre a León por bandera\"",
+    "link": "https://www.lanuevacronica.com/lnc-culturas/polo-nandez-es-orgullo-llevar-siempre-leon-por-bandera_209254_102.html",
+    "desc": "El cantante será el primer leonés en participar en el Benidorm Fest, donde competirá junto a Sebastián Llosa con la canción 'A Golpes'",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/77/45/5/whatsapp-image-2026-12-23-at-12-26-00.jpeg",
+    "tipo": "noticia",
+    "pub": 1798686000,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Lo más leído en La Nueva Crónica en 2026: de una revisión de examen fallida a las preocupaciones de los leoneses",
+    "link": "https://www.lanuevacronica.com/actualidad/lo-mas-leido-en-la-nueva-cronica-en-2026-de-una-revision-de-examen-fallida-a-las-preocupaciones-de-los-leoneses_208990_102.html",
+    "desc": "A lo largo del año, en La Nueva Crónica se han publicado más de 20.000 artículos pero, ¿cuáles han sido los más leídos?",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/69/95/1/lo-mas-leido-2026-la-nueva-cronica.jpeg",
+    "tipo": "noticia",
+    "pub": 1798686000,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "El campo leonés estrena una nueva obligación digital con el Año Nuevo",
+    "link": "https://www.lanuevacronica.com/actualidad/campo-leones-estrena-nueva-obligacion-digital-con-ano-nuevo_209249_102.html",
+    "desc": "Los agricultores deberán registrar electrónicamente los tratamientos fitosanitarios desde el 1 de enero, pese a las peticiones del sector para aplazar la medida",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/77/37/2/el-campo-leones-estrena-una-nueva-obligacion-digital-con-el-ano-nuevo.jpeg",
+    "tipo": "noticia",
+    "pub": 1798686000,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "26 buenas noticias para León en 2026",
+    "link": "https://www.lanuevacronica.com/actualidad/26-buenas-noticias-leon-en-2026_209158_102.html",
+    "desc": "Más allá de proyectos pendientes y sucesos, el año que termina también ha dejado titulares de nuevas infraestructuras, estadísticas amables y desarrollo socioeconómico",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/75/68/0/buenasnoticias.jpeg",
+    "tipo": "noticia",
+    "pub": 1798686000,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Conjuro de una bruja de la montaña para estrenar el año",
+    "link": "https://www.lanuevacronica.com/lnc-culturas/conjuro-bruja-montana-estrenar-ano_209247_102.html",
+    "desc": "Un relato de la colaboradora de La Nueva Crónica para la última noche del año",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/77/33/8/el-cuadro-bruja-que-va-al-sabbath-1957-de-la-artista-remedios-varo.jpeg",
+    "tipo": "noticia",
+    "pub": 1798686000,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Las imágenes del año 2026 en León",
+    "link": "https://www.lanuevacronica.com/actualidad/imagenes-ano-2026-en-leon_209238_102.html",
+    "desc": "La Nueva Crónica reúne en un vídeo los acontecimientos más significativos de 2026 a través de las voces de los periodistas que cada día cuentan la actualidad de la provincia.",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/77/16/8/frame-resumen.jpeg",
+    "tipo": "noticia",
+    "pub": 1798686000,
+    "fuente": "La Nueva Crónica"
+  },
+  {
     "titulo": "Los trabajadores de Valsemana advierten de que la conservación del urogallo está \"seriamente comprometida\"",
     "link": "https://www.lanuevacronica.com/actualidad/trabajadores-valsemana-advierten-conservacion-urogallo-esta-seriamente-comprometida_209273_102.html",
     "desc": "Alertan de que la Junta da por finalizados los contratos de 12 profesionales",
@@ -36,15 +137,6 @@
     "fuente": "La Nueva Crónica"
   },
   {
-    "titulo": "Murias de Paredes cuida a quienes mantienen con vida los pueblos",
-    "link": "https://www.lanuevacronica.com/actualidad/cuidando-quienes-mantienen-con-vida-pueblos_209246_102.html",
-    "desc": "El Ayuntamiento de Murias de Paredes desarrolla un proyecto pionero para combatir la soledad y garantizar una atención cercana",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/77/23/2/una-red-de-apoyo-que-conecta-a-mayores-profesionales-y-vecinos-2.jpeg",
-    "tipo": "noticia",
-    "pub": 1798653783,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "El PSOE acusa a la UPL de San Andrés de gobernar a golpe de urgencias y sin planificación",
     "link": "https://www.heraldodeleon.es/alfoz/san-andres-rabanedo/psoe-acusa-upl-san-andres-gobernar-golpe-urgencias-planificacion/20261230190135124867.html",
     "desc": "Los socialistas critican que el último pleno ordinario del año se celebrase sin asuntos en el orden del día y con ocho expedientes tramitados por urgencia, y rechazan ser responsabilizados de la…",
@@ -63,15 +155,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Ni facturas ni convenio de bomberos en San Andrés del Rabanedo",
-    "link": "https://www.lanuevacronica.com/actualidad/ni-facturas-ni-convenio-bomberos-en-san-andres-rabanedo_209248_102.html",
-    "desc": "El último pleno del año deja en el aire el pago de más de un millón de euros a proveedores y la prórroga del acuerdo con León para la prestación del servicio de extinción de incendios",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/77/35/4/ultima-sesion-plenaria-del-ano-celebrada-en-san-andres-del-rabanedo.jpeg",
-    "tipo": "noticia",
-    "pub": 1798651847,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "La Cultural refuerza su juego interior con el fichaje del pívot Harold Santa Cruz",
     "link": "https://www.heraldodeleon.es/deportes/baloncesto/cultural-refuerza-juego-interior-fichaje-pivot-harold-santa-cruz/20261230181954124863.html",
     "desc": "El jugador madrileño, de 22 años y 2,04 metros, llega a León para disputar lo que resta de temporada tras destacar en el baloncesto universitario canadiense, donde promedió 22,3 puntos y 9,1 rebotes…",
@@ -79,24 +162,6 @@
     "tipo": "noticia",
     "pub": 1798651194,
     "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Dos altos ejecutivos de Armenia, en Ponferrada para negociar por la Deportiva",
-    "link": "https://www.lanuevacronica.com/deportes/dos-altos-ejecutivos-armenia-en-ponferrada-negociar-por-deportiva_209221_102.html",
-    "desc": "El expresidente de la Federación de Fútbol de Armenia y el exministro de Altas Tecnologías, también vinculado al deporte, se encuentran en la capital del Bierzo en estos días",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/76/91/3/armeniasdp.jpeg",
-    "tipo": "noticia",
-    "pub": 1798650613,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "El transporte de viajeros de León no descarta una huelga indefinida después de Reyes",
-    "link": "https://www.lanuevacronica.com/actualidad/transporte-viajeros-leon-no-descarta-huelga-indefinida-despues-reyes_209253_102.html",
-    "desc": "Los trabajadores cierran su novena jornada de paros sin avances en la negociación y denuncian jornadas de disponibilidad de hasta 15 horas por sueldos de 1.200 euros",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/77/43/7/un-instante-de-la-protesta-de-los-trabajadores-del-sector-de-transporte-de-viajeros-a-las-puertas-de-la-estacion-de-autobuses-de-leon.jpeg",
-    "tipo": "noticia",
-    "pub": 1798649978,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "Pavlenha regresa a la Sala H de Ponferrada el 2 de enero",
@@ -108,30 +173,12 @@
     "fuente": "El Bierzo Digital"
   },
   {
-    "titulo": "La Fundación Prada a Tope amplía hasta el 31 de enero el plazo para optar a los premios Palacio de Canedo",
-    "link": "https://www.lanuevacronica.com/el-bierzo/fundacion-prada-tope-amplia-hasta-31-enero-plazo-optar-premios-palacio-canedo_209252_102.html",
-    "desc": "La XVIII edición repartirá más de 35.500 euros entre proyectos de recuperación arquitectónica del medio rural e iniciativas vecinales para mejorar los pueblos",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/77/42/2/foto-familia-vale-4-1000x563.jpeg",
-    "tipo": "noticia",
-    "pub": 1798649198,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "Un coche estacionado arde en el aparcamiento del albergue de peregrinos de Ponferrada",
     "link": "https://www.lanuevacronica.com/el-bierzo/coche-estacionado-arde-en-aparcamiento-albergue-peregrinos-ponferrada_209251_102.html",
     "desc": "El incendio se declaró a las 17:09 horas de la tarde de este miércoles en la avenida del Castillo y no provocó heridos",
     "img": "https://www.lanuevacronica.com/uploads/s1/36/77/40/7/aparcamiento-del-albergue-de-peregrinos-en-ponferrada-4-1000x563.jpeg",
     "tipo": "noticia",
     "pub": 1798648936,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Fabián y La Banda del Norte regresan a León con su nuevo disco",
-    "link": "https://www.lanuevacronica.com/lnc-culturas/fabian-banda-norte-regresan-leon-con-su-nuevo-disco_209250_102.html",
-    "desc": "El músico y compositor leonés sube este sábado a las tablas del Espacio Vías el sonido de 'Estar fuera'",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/77/38/7/fabian-y-la-banda-del-norte-en-una-imagen-de-archivo-l-n-c.gif",
-    "tipo": "noticia",
-    "pub": 1798648602,
     "fuente": "La Nueva Crónica"
   },
   {
@@ -234,24 +281,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Un fallecido en Sahagún tras un choque frontal entre dos vehículos",
-    "link": "https://www.lanuevacronica.com/sucesos/dos-personas-quedan-atrapadas-choque-frontal-en-sahagun_209244_102.html",
-    "desc": "Una de ellas se encontraba inconsciente como consecuencia del impacto y la otra herida",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/43/11/5/ambulancia-4-1000x563-4-1000x563-4-1000x563-4-1000x563.jpeg",
-    "tipo": "noticia",
-    "pub": 1798642502,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Nuevo pulso por los pastos del Puerto de Pinos",
-    "link": "https://www.lanuevacronica.com/actualidad/nuevo-pulso-por-pastos-puerto-pinos_209245_102.html",
-    "desc": "Las juntas vecinales de Babia recurrirán la cesión de los pastos a los ganaderos de Mieres, que defienden la legalidad del convenio",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/77/21/7/en-la-fotografia-vista-del-puerto-leones-de-pinos-l-n-c.jpeg",
-    "tipo": "noticia",
-    "pub": 1798642500,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "Babia anuncia acciones penales contra Mieres por \"volver a hacer lo que los tribunales han prohibido\"",
     "link": "https://www.heraldodeleon.es/comarcas/babia-anuncia-acciones-penales-mieres/20261230154557124858.html",
     "desc": "Las Juntas Vecinales leonesas&nbsp;consideran \"absolutamente ilegal\"&nbsp;el convenio aprobado este miércoles por el Pleno de la localidad asturiana para la cesión del Puerto de Pinos a ganaderos…",
@@ -342,24 +371,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Una ventana al arte en pleno centro de León",
-    "link": "https://www.lanuevacronica.com/lnc-culturas/ventana-arte-en-pleno-centro-leon_209240_102.html",
-    "desc": "Pilar L. Duque, Cathy Thompson, Elena Campos y Cristina Ibáñez celebrarán los días 2 y 3 de enero un 'showroom' en la capital provincial",
-    "img": "https://www.lanuevacronica.com/uploads/s1/25/63/59/4/imagen-pilar-lo-pez-duque-ante-su-obra.jpeg",
-    "tipo": "noticia",
-    "pub": 1798636149,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "El cereal leonés cierra un mal año con los costes disparados y los precios estancados",
-    "link": "https://www.lanuevacronica.com/actualidad/cereal-leones-cierra-mal-ano-con-costes-disparados-precios-estancados_209239_102.html",
-    "desc": "La Lonja Agropecuaria de León despide 2026 sin variaciones en las cotizaciones agrícolas y con un balance negativo de la campaña cerealista",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/77/18/6/el-cereal-leones-cierra-un-mal-ano-con-los-costes-disparados-y-los-precios-estancados.jpeg",
-    "tipo": "noticia",
-    "pub": 1798635971,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "León celebrará el 3 de enero la VII Gala Benéfica Fabiola Andrés contra el angiosarcoma",
     "link": "https://www.heraldodeleon.es/sociedad/leon-celebrara-3-enero-vii-gala-benefica-fabiola-andres-angiosarcoma/20261230140543124838.html",
     "desc": "El Auditorio acogerá a las 20:00 horas un espectáculo musical y artístico con Nacho Campillo, Rudyblack y Los Chicos de Oro, entre otros participantes, para recaudar fondos destinados a la…",
@@ -394,6 +405,24 @@
     "tipo": "noticia",
     "pub": 1798634995,
     "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "La Junta niega el cierre del centro del Urogallo y habla de \"cambio de gestión\"",
+    "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/junta-niega-cierre-centro-urogallos-que-limita-cambio-modelo-gestion/20261230134828124833.html",
+    "desc": "El consejero confirma que el centro del lobo de Sanabria sí cerrará a las visitas durante Navidad, garantiza que todos los animales estarán atendidos y compromete un plan de dinamización&nbsp;",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/02/22/2026022214051274844.jpg",
+    "tipo": "noticia",
+    "pub": 1798634908,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "Astorga volverá a enviar los recibos de la tasa de residuos de viviendas de 2025",
+    "link": "https://www.heraldodeleon.es/comarcas/astorga/astorga-volvera-enviar-recibos-tasa-residuos-viviendas-2025/20261230134637124832.html",
+    "desc": "El Ayuntamiento remitirá por correo postal los nuevos documentos de pago con el código de identificación corregido para evitar incidencias bancarias | El plazo de pago voluntario se mantiene hasta…",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/10/2026121010155372188.jpg",
+    "tipo": "noticia",
+    "pub": 1798634797,
+    "fuente": "Heraldo de León"
   },
   {
     "titulo": "La Junta de Castilla y León asegura que entre agentes medioambientales y veterinarios garantizará la atención a los animales a su cargo",
@@ -746,17 +775,6 @@
     "autor": "José Antonio Turrado Fernández"
   },
   {
-    "titulo": "El grial de la eterna juventud se hizo viejo",
-    "link": "https://www.lanuevacronica.com/opinion/grial-eterna-juventud-se-hizo-viejo_209075_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1798429500,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Jorge Brugos",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/50/81/4/jorge-brugos.jpeg"
-  },
-  {
     "titulo": "Deseos",
     "link": "https://www.lanuevacronica.com/opinion/deseos_209073_102.html",
     "desc": "",
@@ -766,6 +784,17 @@
     "fuente": "La Nueva Crónica · Opinión",
     "autor": "Pedro Sta. Brígida",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/22/92/98/7/pedro-santa-brigida.jpeg"
+  },
+  {
+    "titulo": "El grial de la eterna juventud se hizo viejo",
+    "link": "https://www.lanuevacronica.com/opinion/grial-eterna-juventud-se-hizo-viejo_209075_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798429500,
+    "fuente": "La Nueva Crónica · Opinión",
+    "autor": "Jorge Brugos",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/50/81/4/jorge-brugos.jpeg"
   },
   {
     "titulo": "El año termina con una extraña sensación",
@@ -828,39 +857,6 @@
     "fuente": "La Nueva Crónica · Opinión",
     "autor": "Darío Prieto",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/11/22/35/dario-prieto.jpeg"
-  },
-  {
-    "titulo": "La Navidad de… Feijóo y Sánchez",
-    "link": "https://www.lanuevacronica.com/opinion/navidad-de-feijoo-sanchez_209034_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1798342800,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Luis Grau Lobo",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/7/web-luis-gray.jpeg"
-  },
-  {
-    "titulo": "Cuaderno de bitácora",
-    "link": "https://www.lanuevacronica.com/opinion/cuaderno-bitacora_209050_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1798342800,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Laly del Blanco Tejerina",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/84/41/3/imagen-159544846.jpeg"
-  },
-  {
-    "titulo": "Resaca sin ‘parné’",
-    "link": "https://www.lanuevacronica.com/opinion/resaca-sin-parne_209047_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1798342800,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Julio Cayón",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/80/1/julio-cayon-webb.jpeg"
   },
   {
     "titulo": "La zona más fría de España este sábado: los termómetros se desplomaron hasta los 6,3 grados bajo cero",
