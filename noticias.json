@@ -1,5 +1,149 @@
 [
   {
+    "titulo": "La viñeta de Los Compadres leoneses: 'Más vale tarde que nunca'",
+    "link": "https://www.lanuevacronica.com/opinion/compadres-leoneses/vineta-compadres-leoneses-mas-vale-tarde-nunca_209301_102.html",
+    "desc": "",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/78/07/8/01-01-2027-los-compadres-leoneses.jpeg",
+    "tipo": "opinion",
+    "pub": 1798836560,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Gabriel, primer bebé nacido en la provincia de León en 2027",
+    "link": "https://www.elbierzodigital.com/gabriel-primer-bebe-nacido-en-la-provincia-de-leon-en-2027/",
+    "desc": "Gabriel González Díez es el primer bebé nacido en la provincia de León en este recién estrenado año 2027. El pequeño llegó al mundo a las 11.32 horas de este 1 de enero en el Complejo Asistencial…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2027/01/gabriel-primer-bebe-nacido-en-la-provincia-de-leon-en-2027-el-bierzo-digital.jpg",
+    "tipo": "noticia",
+    "pub": 1798830856,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "Herido un joven tras salirse de la vía y chocar contra un muro en León",
+    "link": "https://www.lanuevacronica.com/sucesos/herido-joven-salirse-via-chocar-contra-muro-en-leon_209284_102.html",
+    "desc": "El conductor del vehículo quedó aturdido tras el accidente, ocurrido en la madrugada de este 1 de enero en la calle Riosol de la capital leonesa",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/77/89/0/coche-accidente-leon.jpeg",
+    "tipo": "noticia",
+    "pub": 1798827094,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "El año ya terminado sesgó 26 vidas en las carreteras, ocho más que el 2025",
+    "link": "https://www.lanuevacronica.com/sucesos/ano-ya-terminado-sesgo-26-vidas-en-carreteras-ocho-mas-2025_209293_102.html",
+    "desc": "León sigue encabezando la estadística de fallecidos de la comunidad, con una cifra que representa la segunda más alta de la última década",
+    "img": "https://www.lanuevacronica.com/uploads/s1/26/47/85/3/drogas-leon-trafico.jpeg",
+    "tipo": "noticia",
+    "pub": 1798826728,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Gabriel, el primer bebé nacido en el año 2027 en León",
+    "link": "https://www.lanuevacronica.com/actualidad/gabriel-primer-bebe-nacido-en-ano-2027-en-leon_209290_102.html",
+    "desc": "El pequeño ha nacido a las 11:32 horas de este 1 de enero en el Hospital de León y ha pesado 3,4 kilos",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/77/96/9/bebe-del-ano-primero-leon.jpeg",
+    "tipo": "noticia",
+    "pub": 1798825094,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La polémica sigue con el Centro de Cría del Urogallo en León: La plantilla critica las decisiones de la Junta",
+    "link": "https://www.lanuevacronica.com/actualidad/polemica-sigue-con-centro-cria-urogallo-en-leon-plantilla-dice-solo-ellos-estan-capacitados_209292_102.html",
+    "desc": "Representantes de los trabajadores insisten en que las medidas de la Consejería de Agricultura ponen en en peligro a sus 98 ejemplares",
+    "img": "https://www.lanuevacronica.com/uploads/s1/23/61/71/2/imagen-03max202210579622.jpeg",
+    "tipo": "noticia",
+    "pub": 1798824830,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Eva Valbuena denuncia la \"falta de transparencia\" y planificación en San Andrés",
+    "link": "https://www.heraldodeleon.es/alfoz/san-andres-rabanedo/eva-valbuena-denuncia-falta-transparencia-planificacion-upl-ultimo-pleno-ano/20270101182512124959.html",
+    "desc": "La concejala no adscrita votó en contra de varios expedientes por la falta de documentación y garantías, mientras que respaldó el reconocimiento a la compañía teatral Balterius",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/05/10/2026051012520576012.jpg",
+    "tipo": "noticia",
+    "pub": 1798824312,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "León suma 22 ayuntamientos que no colaboran con el Procurador del Común",
+    "link": "https://www.lanuevacronica.com/actualidad/leon-suma-22-ayuntamientos-no-colaboran-con-procurador-comun_209291_102.html",
+    "desc": "Otros 14 municipios y dos pedanías no contestaron a resoluciones y recomendaciones",
+    "img": "https://www.lanuevacronica.com/uploads/s1/15/12/80/procurador-del-comun-03012023-1.jpeg",
+    "tipo": "noticia",
+    "pub": 1798824097,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Gabriel, el primero en llegar en 2027",
+    "link": "https://www.heraldodeleon.es/leon/gabriel-primer-leones-llegar-2027/20270101181707124958.html",
+    "desc": "El bebé llegó al mundo en el Hospital de León a las 11.32 horas de este viernes y pesó 3.410 gramos&nbsp;",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2027/01/01/2027010118155780784.jpg",
+    "tipo": "noticia",
+    "pub": 1798823827,
+    "fuente": "Heraldo de León"
+  },
+  {
+    "titulo": "La Puerta del Perdón volvió a abrirse en Villafranca para dar comienzo al Año Jacobeo",
+    "link": "https://www.lanuevacronica.com/el-bierzo/puerta-perdon-volvio-abrirse-en-villafranca-dar-comienzo-ano-jacobeo_209280_102.html",
+    "desc": "La ceremonia recuperó el ritual de los tres golpes de martillo y permitió atravesar la entrada de la iglesia de Santiago, un privilegio reservado a los peregrinos que no pueden completar el Camino…",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/77/77/7/puerta-del-perdon.jpeg",
+    "tipo": "noticia",
+    "pub": 1798822567,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La caída de cascotes por el viento obliga a acordonar una acera en la avenida de España de Ponferrada",
+    "link": "https://www.lanuevacronica.com/sucesos/caida-cascotes-por-viento-obliga-acordonar-acera-en-avenida-espana-ponferrada_209289_102.html",
+    "desc": "Bomberos y Policía Nacional intervinieron ante el desprendimiento de fragmentos de un edificio, sin que se hayan registrado heridos",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/77/95/3/acordonan.jpeg",
+    "tipo": "noticia",
+    "pub": 1798820946,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Gabriel se hace esperar hasta casi el mediodía para convertirse en el primer leonés de 2027",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/leon/20270101/gabriel-hace-esperar-mediodia-convertirse-primer-leones/1003744513567_0.html",
+    "desc": "Hijo de Anaya Díez de Dios y Heraldo González Perandones, se convierte en el primer leonés de 2027. Más información: La primera castellana y leonesa de 2027 es segoviana: Alma nace a los 39 minutos…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11436219.jpg?p=c:1601:901:nowe:0:70/w:1706/h:960&h=_WZOEHPm",
+    "tipo": "noticia",
+    "pub": 1798820225,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "Ponferrada activa el Plan Territorial de Protección Civil en grado 0 por riesgo de lluvias",
+    "link": "https://www.elbierzodigital.com/ponferrada-activa-el-plan-territorial-de-proteccion-civil-en-grado-0-por-riesgo-de-lluvias/",
+    "desc": "El Ayuntamiento de Ponferrada ha activado el Plan Territorial de Protección Civil en grado 0 ante el riesgo meteorológico de lluvias en la comarca del Bierzo. La decisión se ha adoptado tras los…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2027/01/ponferrada-activa-el-plan-territorial-de-proteccion-civil-en-grado-0-por-riesgo-de-lluvias-el-bierzo-digital.jpg",
+    "tipo": "noticia",
+    "pub": 1798815654,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "Morala insiste en que Ponferrada no va a multar por la ZBE",
+    "link": "https://www.elbierzodigital.com/morala-insiste-en-que-ponferrada-no-va-a-multar-por-la-zbe/",
+    "desc": "El alcalde de Ponferrada, Marco Morala, insistió este viernes en que en Ponferrada no habrá multas por la Zona de Bajas Emisiones (ZBE) desde el 1 de enero a pesar del decreto emitido por el…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2027/01/morala-insiste-en-que-ponferrada-no-va-a-multar-por-la-zbe-el-bierzo-digital.jpeg",
+    "tipo": "noticia",
+    "pub": 1798812837,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "La primera castellana y leonesa de 2027 es segoviana: Alma nace a los 39 minutos de empezar el año",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/20270101/primera-castellana-leonesa-segoviana-alma-nace-minutos-empezar-ano/1003744513513_0.html",
+    "desc": "Segovia, Burgos, Zamora, Salamanca y León registran sus primeros partos del año mientras otros centros aguardan novedades. Más información: Burgos recibe a su primera bebé de 2027: Sara nace a las…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/6044375.jpg?p=w:1706/h:960&h=VX9hu48Z",
+    "tipo": "noticia",
+    "pub": 1798811711,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "Ponferrada activa el Plan de Protección Civil por riesgo de fuertes lluvias",
+    "link": "https://www.heraldodeleon.es/el-bierzo/ponferrada-activa-plan-proteccion-civil-riesgo-fuertes-lluvias/20270101145331124956.html",
+    "desc": "Se aplica, en principio, desde las 21 horas de de este viernes 1 de enero&nbsp;hasta las 15 horas del sábado &nbsp;",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/08/2026120813054955935.jpg",
+    "tipo": "noticia",
+    "pub": 1798811611,
+    "fuente": "Heraldo de León"
+  },
+  {
     "titulo": "Boñar se lleva un \"alegrón\": el extra de Navidad de la Once deja 600.000 euros",
     "link": "https://www.heraldodeleon.es/comarcas/bonar-lleva-alegron-extra-navidad-once-deja-600000-euros/20270101144749124955.html",
     "desc": "El cliente pidió al vendedor José Manuel Lario&nbsp;un número terminado en 7&nbsp;&nbsp; &nbsp;",
@@ -16,15 +160,6 @@
     "tipo": "noticia",
     "pub": 1798810237,
     "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "La caída de cascotes por el viento obliga a acordonar una acera en la avenida de España de Ponferrada",
-    "link": "https://www.lanuevacronica.com/sucesos/caida-cascotes-por-viento-obliga-acordonar-acera-en-avenida-espana-ponferrada_209289_102.html",
-    "desc": "Bomberos y Policía Nacional intervinieron ante el desprendimiento de fragmentos de un edificio, sin que se hayan registrado heridos",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/77/95/3/acordonan.jpeg",
-    "tipo": "noticia",
-    "pub": 1798809360,
-    "fuente": "La Nueva Crónica"
   },
   {
     "titulo": "La Junta aclara que no ha despedido a ningún trabajador de la Fundación Patrimonio Natural",
@@ -45,39 +180,12 @@
     "fuente": "La Nueva Crónica"
   },
   {
-    "titulo": "Herido un joven tras salirse de la vía y chocar contra un muro en León",
-    "link": "https://www.lanuevacronica.com/sucesos/herido-joven-salirse-via-chocar-contra-muro-en-leon_209284_102.html",
-    "desc": "El conductor del vehículo quedó aturdido tras el accidente, ocurrido en la madrugada de este 1 de enero en la calle Riosol de la capital leonesa",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/77/89/0/coche-accidente-leon.jpeg",
-    "tipo": "noticia",
-    "pub": 1798808106,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "De León a Hawái: una plata mundial de Ultraman a los 58 años",
-    "link": "https://www.lanuevacronica.com/deportes/leon-hawai-plata-mundial-ultraman-58-anos_208586_102.html",
-    "desc": "La doctora e investigadora leonesa María Margarita Tascón ha conseguido quedar en segunda posición en el campeonato celebrado en Kona",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/57/97/5/la-leonesa-maria-margarita-tascon-posa-con-la-bandera-de-espana-tras-completar-con-exito-campeonato-del-mundo-de-ultraman-celebrado-en-kona-el-29-de-noviembre.jpeg",
-    "tipo": "noticia",
-    "pub": 1798807840,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "Mirandés - Cultural: 'Año nuevo, viejas urgencias'",
     "link": "https://www.lanuevacronica.com/deportes/mirandes-cultural-ano-nuevo-viejas-urgencias_209272_102.html",
     "desc": "La Cultural, sin Maestre y con la duda de Pedro Benito, busca este sábado un golpe de timón ante un Mirandés que en sus cuatro últimos partidos en casa suma tres derrotas y un empate",
     "img": "https://www.lanuevacronica.com/uploads/s1/36/63/19/8/cultural-aviles-27.jpeg",
     "tipo": "noticia",
     "pub": 1798807553,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "La Puerta del Perdón volvió a abrirse en Villafranca para dar comienzo al Año Jacobeo",
-    "link": "https://www.lanuevacronica.com/el-bierzo/puerta-perdon-volvio-abrirse-en-villafranca-dar-comienzo-ano-jacobeo_209280_102.html",
-    "desc": "La ceremonia recuperó el ritual de los tres golpes de martillo y permitió atravesar la entrada de la iglesia de Santiago, un privilegio reservado a los peregrinos que no pueden completar el Camino…",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/77/77/7/puerta-del-perdon.jpeg",
-    "tipo": "noticia",
-    "pub": 1798807316,
     "fuente": "La Nueva Crónica"
   },
   {
@@ -162,15 +270,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "La San Prilvestriana abre el año uniendo tres pueblos",
-    "link": "https://www.lanuevacronica.com/deportes/san-prilvestriana-abre-ano-uniendo-tres-pueblos_209196_102.html",
-    "desc": "La VII edición de la competición se celebrará el 2 de enero en 17 y 3 km entre Destriana, Tabuyo del Monte y Priaranza",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/76/49/9/momento-en-el-que-el-ganador-de-la-edicion-pasada-cruzo-la-linea-de-meta-l-n-c.jpeg",
-    "tipo": "noticia",
-    "pub": 1798801175,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "Incibe ayuda a una vendedora de Wallapop a la que vaciaron la cuenta",
     "link": "https://www.heraldodeleon.es/leon/incibe-ayuda-vendedora-wallapop-que-vaciaron-cuenta/20270101115641124949.html",
     "desc": "La víctima, primeriza en la aplicación, contactó con el servicio ‘Tu ayuda en ciberseguridad’ tras ser engañada por una falsa compradora",
@@ -252,15 +351,6 @@
     "fuente": "El Español · CyL"
   },
   {
-    "titulo": "Marta García hace historia con su tercera victoria consecutiva en la San Silvestre Vallecana",
-    "link": "https://www.lanuevacronica.com/deportes/marta-garcia-hace-historia-con-su-tercera-victoria-consecutiva-en-san-silvestre-vallecana_209279_102.html",
-    "desc": "La atleta leonesa se convierte en la primera mujer que consigue encadenar tres triunfos en la prestigiosa carrera madrileña y despide 2026 agrandando su leyenda",
-    "img": "https://www.lanuevacronica.com/uploads/s1/31/89/58/3/marta-garcia-rebajo-su-propia-marca-de-los-3-000-metros-y-consigue-el-billete-para-el-mundial-ssvallecana.jpeg",
-    "tipo": "noticia",
-    "pub": 1798796897,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "La edad de jubilación llega hoy a los 67 años y pone fin a la reforma de Zapatero",
     "link": "https://www.heraldodeleon.es/economia/jubilacion-llega-hoy-67-anos-pone-fin-reforma-zapatero/20270101104746124940.html",
     "desc": "La sobrecotización de las nóminas para la ‘hucha’ de las pensiones sube del 0,9% al 1%&nbsp;",
@@ -273,55 +363,10 @@
     "titulo": "Un conductor herido en una noche con cuatro agresiones y dos peleas en León",
     "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/herido-accidente-vial-noche-cuatro-agresiones-dos-peleas-leon/20270101103632124939.html",
     "desc": "Los servicios de emergencias atendieron hasta 38 sucesos en la provincia, entre ellos 16 incidentes sanitarios",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/12/21/2025122123191919140.jpg",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2027/01/01/2027010118322075781.jpg",
     "tipo": "noticia",
     "pub": 1798796192,
     "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Una caída en un domicilio o un perro en la autovía: la larga Nochevieja del 112",
-    "link": "https://www.heraldodeleon.es/comarcas/provincia-leon/caida-domicilio-perro-carretera-intensa-nochevieja-112/20270101095125124938.html",
-    "desc": "El servicio de emergencias registró cerca de un millar de llamadas en toda la Comunidad",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/03/2026120310573494017.jpg",
-    "tipo": "noticia",
-    "pub": 1798793485,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "El año de la reina Urraca",
-    "link": "https://www.heraldodeleon.es/leon/ano-reina-urraca/20270101094141124937.html",
-    "desc": "UPL cierra 2026 con un homenaje a Urraca I de León en el 900 aniversario de su fallecimiento con&nbsp;publicaciones divulgativas en sus redes sociales a la primera mujer que fue titular de pleno…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2027/01/01/2027010109400117020.jpg",
-    "tipo": "noticia",
-    "pub": 1798792901,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "UPL exige responsabilidades a la Junta por la \"saturación\" del Hospital de León",
-    "link": "https://www.heraldodeleon.es/leon/upl-exige-responsabilidades-junta-saturacion-hospital-leon/20270101091644124935.html",
-    "desc": "Los leonesistas también reclaman explicaciones a los gerentes del Caule y de Atención Primaria&nbsp;",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/08/03/2026080317372453505.jpg",
-    "tipo": "noticia",
-    "pub": 1798791404,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "La cuesta de enero empieza con el 2027: así suben los precios para los leoneses (del gas o la telefonía a los peajes y la itv)",
-    "link": "https://www.heraldodeleon.es/leon/cuesta-enero-empieza-2027-asi-suben-precios-leoneses-luz-peajes/20270101090806124918.html",
-    "desc": "El 1 de enero de 2027 llega con nuevos incrementos en los peajes de la AP-66 y la AP-71, el taxi, los seguros, las telecomunicaciones, el gas y los alimentos | Movistar, Vodafone y Orange también…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/10/14/2025101408144777461.jpg",
-    "tipo": "noticia",
-    "pub": 1798790886,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Valladolid resiste al 'boom' del alquiler y contiene los precios en 2026: \"El propietario no pretende nunca subirlos\"",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/valladolid/20270101/valladolid-resiste-boom-alquiler-contiene-precios-propietario-no-pretende-nunca-subirlos/1003744511273_0.html",
-    "desc": "La Cámara de la Propiedad Urbana ha elaborado un estudio pormenorizado de la situación y apela al nuevo Gobierno para \"modificar las políticas que lastran\" al sector de cara a 2027. Más información…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11137177.jpg?p=c:3998:2250:nowe:0:696/w:1706/h:960&h=dxLDPzQq",
-    "tipo": "noticia",
-    "pub": 1798783200,
-    "fuente": "El Español · CyL"
   },
   {
     "titulo": "La apertura de la Puerta del Perdón inaugura el Año Jacobeo en Villafranca del Bierzo",
@@ -387,6 +432,15 @@
     "fuente": "El Bierzo Digital"
   },
   {
+    "titulo": "Pollán pide un 2027 con \"menos burocracia y más oportunidades\" en la Comunidad",
+    "link": "https://www.heraldodeleon.es/leon/pollan-pide-2027-menos-burocracia-mas-oportunidades-comunidad/20261231134310124916.html",
+    "desc": "El vicepresidente primero de la Junta destaca la aprobación de los Presupuestos de la Comunidad y despide el 2026 \"con el trabajo hecho\"",
+    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/12/31/2026123113423616666.jpg",
+    "tipo": "noticia",
+    "pub": 1798720990,
+    "fuente": "Heraldo de León · León"
+  },
+  {
     "titulo": "'In memorian...'",
     "link": "https://www.heraldodeleon.es/leon/in-memorian-leoneses-ilustres-fallecidos-2026/20261231131335124911.html",
     "desc": "León despide con sentido dolor a quienes han dicho adiós en este ejercicio | De Urbano González a Tomás Álvarez pasando por la científica Marta Shahbazi Alonso",
@@ -423,15 +477,6 @@
     "fuente": "eldiario.es · CyL"
   },
   {
-    "titulo": "O Barco estrea unha nova aula informatizada para os exames teóricos da DGT",
-    "link": "https://www.elbierzodigital.com/o-barco-estrea-unha-nova-aula-informatizada-para-os-exames-teoricos-da-dgt/",
-    "desc": "O alcalde do Barco de Valdeorras, Aurentino Alonso, acompañou este mércores ao subdelegado do Goberno en Ourense, Eladio Santos, na visita á nova aula informatizada de exames da Dirección Xeral de…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/o-barco-estrea-unha-nova-aula-informatizada-para-os-exames-teoricos-da-dgt-el-bierzo-digital.jpg",
-    "tipo": "noticia",
-    "pub": 1798710225,
-    "fuente": "El Bierzo Digital"
-  },
-  {
     "titulo": "Tres heridos en una colisión entre dos turismos en la rotonda de Michaisa",
     "link": "https://www.heraldodeleon.es/leon/tres-heridos-colision-entre-dos-turismos-rotonda-michaisa-leon-capital/20261231102749124889.html",
     "desc": "El accidente se produjo a las 23:28 horas en el cruce de la avenida Antibióticos con la avenida de Portugal. Dos de los afectados, un hombre y una mujer de unos 25 años, fueron trasladados en…",
@@ -439,24 +484,6 @@
     "tipo": "noticia",
     "pub": 1798709269,
     "fuente": "Heraldo de León · León"
-  },
-  {
-    "titulo": "Mañueco reivindica el crecimiento económico de Castilla y León y su posición de referencia en los servicios públicos",
-    "link": "https://www.elbierzodigital.com/mensaje-ano-nuevo-alfonso-fernandez-manueco/",
-    "desc": "El presidente de la Junta de Castilla y León, Alfonso Fernández Mañueco , ha reivindicado el dinamismo económico de la Comunidad y su posición entre las regiones de referencia en la prestación de…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/manueco-reivindica-el-crecimiento-economico-de-castilla-y-leon-y-su-posicion-de-referencia-en-los-servicios-publicos-el-bierzo-digital-2.jpg",
-    "tipo": "noticia",
-    "pub": 1798708839,
-    "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "La Guardia Civil investiga a once personas por los incendios de Castropodame y Veguellina",
-    "link": "https://www.elbierzodigital.com/la-guardia-civil-investiga-a-once-personas-por-los-incendios-de-castropodame-y-veguellina/",
-    "desc": "La Guardia Civil ha culminado dos investigaciones sobre los incendios forestales declarados el pasado verano en Castropodame y Veguellina , en el municipio de Villafranca del Bierzo, que se han…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/12/la-guardia-civil-investiga-a-once-personas-por-los-incendios-de-castropodame-y-veguellina-el-bierzo-digital.jpeg",
-    "tipo": "noticia",
-    "pub": 1798708011,
-    "fuente": "El Bierzo Digital"
   },
   {
     "titulo": "Un cupón para celebrar el cumpleaños de Casa Botines",
@@ -492,15 +519,6 @@
     "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/11/21/2026112109164474607.jpg",
     "tipo": "noticia",
     "pub": 1798704287,
-    "fuente": "Heraldo de León · León"
-  },
-  {
-    "titulo": "Los celadores de Urgencias del Hospital piden más refuerzos por la sobrecarga",
-    "link": "https://www.heraldodeleon.es/leon/celadores-urgencias-leon-piden-mas-refuerzos-sobrecarga-diaria/20261231083309124870.html",
-    "desc": "El colectivo reclama aumentar una de las plantillas más reducidas del hospital y pide que sus necesidades se incluyan en las demandas de mejora para toda la sanidad pública",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2025/12/27/2025122709555580248.jpg",
-    "tipo": "noticia",
-    "pub": 1798702389,
     "fuente": "Heraldo de León · León"
   },
   {
@@ -559,6 +577,17 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/77/vicente-barriob.jpeg"
   },
   {
+    "titulo": "Una tarde en Castrillo de las Piedras",
+    "link": "https://www.lanuevacronica.com/opinion/tarde-en-castrillo-piedras_209241_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798686000,
+    "fuente": "La Nueva Crónica · Opinión",
+    "autor": "José Luis Puerto",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/98/98/1/03max201310242741.jpeg"
+  },
+  {
     "titulo": "Un ejemplo para el medio rural",
     "link": "https://www.lanuevacronica.com/opinion/el-editorial/ejemplo-medio-rural_209269_102.html",
     "desc": "",
@@ -575,17 +604,6 @@
     "tipo": "opinion",
     "pub": 1798686000,
     "fuente": "La Nueva Crónica · Opinión"
-  },
-  {
-    "titulo": "Una tarde en Castrillo de las Piedras",
-    "link": "https://www.lanuevacronica.com/opinion/tarde-en-castrillo-piedras_209241_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1798686000,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "José Luis Puerto",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/98/98/1/03max201310242741.jpeg"
   },
   {
     "titulo": "PP y Vox sumen en el caos la gestión del lobo y los animales salvajes en Castilla y León",
@@ -708,8 +726,8 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/22/13/52/4/imagen-juan-maria-garcia-campal.jpeg"
   },
   {
-    "titulo": "La viñeta de Los Compadres Leoneses: 'Reunión de pastores, oveja muerta'",
-    "link": "https://www.lanuevacronica.com/opinion/compadres-leoneses/vineta-compadres-leoneses-reunion-pastores-oveja-muerta_209204_102.html",
+    "titulo": "Una provincia que vive de sus pensiones",
+    "link": "https://www.lanuevacronica.com/opinion/el-editorial/provincia-vive-de-sus-pensiones_209206_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
@@ -717,8 +735,8 @@
     "fuente": "La Nueva Crónica · Opinión"
   },
   {
-    "titulo": "Una provincia que vive de sus pensiones",
-    "link": "https://www.lanuevacronica.com/opinion/el-editorial/provincia-vive-de-sus-pensiones_209206_102.html",
+    "titulo": "La viñeta de Los Compadres Leoneses: 'Reunión de pastores, oveja muerta'",
+    "link": "https://www.lanuevacronica.com/opinion/compadres-leoneses/vineta-compadres-leoneses-reunion-pastores-oveja-muerta_209204_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
@@ -861,17 +879,6 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/50/81/4/jorge-brugos.jpeg"
   },
   {
-    "titulo": "El año termina con una extraña sensación",
-    "link": "https://www.lanuevacronica.com/opinion/ano-termina-con-extrana-sensacion_209077_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1798429200,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "José Miguel Giráldez",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/45/41/jose-miguel-giraldezb.jpeg"
-  },
-  {
     "titulo": "La zona más fría de España este sábado: los termómetros se desplomaron hasta los 6,3 grados bajo cero",
     "link": "https://www.20minutos.es/castilla-y-leon/zamora/zona-mas-fria-espana-termometros-desplomaron-bajo-cero-sabado_7077892_0.html",
     "desc": "La estación de Robleda-Cervantes ha registrado la temperatura mínima del país durante la madrugada de este sábado.",
@@ -933,14 +940,5 @@
     "tipo": "noticia",
     "pub": 1797707372,
     "fuente": "20minutos CyL"
-  },
-  {
-    "titulo": "Ponferrada invita a las parejas a darse \"un beso como un castillo\" para impulsar el turismo",
-    "link": "https://www.20minutos.es/castilla-y-leon/leon/ponferrada-invita-las-parejas-darse-un-beso-como-un-castillo-para-impulsar-turismo_7075461_0.html",
-    "desc": "El Ayuntamiento busca potenciar las escapadas románticas y dinamizar el turismo rural en la comarca del Bierzo con esta iniciativa.",
-    "img": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/18/6b2555dddc3ee9-92051110.jpeg",
-    "tipo": "noticia",
-    "pub": 1797609094,
-    "fuente": "20minutos León"
   }
 ]
