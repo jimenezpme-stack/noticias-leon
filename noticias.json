@@ -555,6 +555,17 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/33/07/37/3/secundino.jpeg"
   },
   {
+    "titulo": "Un pito",
+    "link": "https://www.lanuevacronica.com/opinion/pito_209270_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798687500,
+    "fuente": "La Nueva Crónica · Opinión",
+    "autor": "Vicente de Barrio",
+    "autorImg": "https://www.lanuevacronica.com/uploads/s1/77/vicente-barriob.jpeg"
+  },
+  {
     "titulo": "Un año de nadie",
     "link": "https://www.lanuevacronica.com/opinion/ano-nadie_209265_102.html",
     "desc": "",
@@ -566,15 +577,13 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/26/12/19/2/imagen-alvaro-alonso-copia.jpeg"
   },
   {
-    "titulo": "Un pito",
-    "link": "https://www.lanuevacronica.com/opinion/pito_209270_102.html",
+    "titulo": "La viñeta de Los Compadres Leoneses: 'Cada cual es rey en su casa'",
+    "link": "https://www.lanuevacronica.com/opinion/compadres-leoneses/vineta-compadres-leoneses-cada-cual-es-rey-en-su-casa_209267_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
-    "pub": 1798687500,
-    "fuente": "La Nueva Crónica · Opinión",
-    "autor": "Vicente de Barrio",
-    "autorImg": "https://www.lanuevacronica.com/uploads/s1/77/vicente-barriob.jpeg"
+    "pub": 1798686000,
+    "fuente": "La Nueva Crónica · Opinión"
   },
   {
     "titulo": "Una tarde en Castrillo de las Piedras",
@@ -590,15 +599,6 @@
   {
     "titulo": "Un ejemplo para el medio rural",
     "link": "https://www.lanuevacronica.com/opinion/el-editorial/ejemplo-medio-rural_209269_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1798686000,
-    "fuente": "La Nueva Crónica · Opinión"
-  },
-  {
-    "titulo": "La viñeta de Los Compadres Leoneses: 'Cada cual es rey en su casa'",
-    "link": "https://www.lanuevacronica.com/opinion/compadres-leoneses/vineta-compadres-leoneses-cada-cual-es-rey-en-su-casa_209267_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
@@ -726,8 +726,8 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/22/13/52/4/imagen-juan-maria-garcia-campal.jpeg"
   },
   {
-    "titulo": "Una provincia que vive de sus pensiones",
-    "link": "https://www.lanuevacronica.com/opinion/el-editorial/provincia-vive-de-sus-pensiones_209206_102.html",
+    "titulo": "La viñeta de Los Compadres Leoneses: 'Reunión de pastores, oveja muerta'",
+    "link": "https://www.lanuevacronica.com/opinion/compadres-leoneses/vineta-compadres-leoneses-reunion-pastores-oveja-muerta_209204_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
@@ -735,8 +735,8 @@
     "fuente": "La Nueva Crónica · Opinión"
   },
   {
-    "titulo": "La viñeta de Los Compadres Leoneses: 'Reunión de pastores, oveja muerta'",
-    "link": "https://www.lanuevacronica.com/opinion/compadres-leoneses/vineta-compadres-leoneses-reunion-pastores-oveja-muerta_209204_102.html",
+    "titulo": "Una provincia que vive de sus pensiones",
+    "link": "https://www.lanuevacronica.com/opinion/el-editorial/provincia-vive-de-sus-pensiones_209206_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
