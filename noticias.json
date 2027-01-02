@@ -1,12 +1,129 @@
 [
   {
-    "titulo": "Morón - Ponferrada: 'El Clínica Ponferrada quiere retomarlo desde donde lo dejó'",
-    "link": "https://www.lanuevacronica.com/deportes/moron-ponferrada-clinica-ponferrada-quiere-retomarlo-donde-dejo_209317_102.html",
-    "desc": "Los bercianos visitan a Morón este domingo (12:30 horas) buscando alargar su mejor momento tras cerrar el año con tres victorias seguidas y ante un rival directo",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/78/39/6/jordi-boix-lanzando-desde-la-linea-de-tres-en-la-victoria-de-ponferrada-ante-estudiantes-redblanquiazul.jpeg",
+    "titulo": "Triple aviso amarillo por nieve, lluvia y viento en la Montaña Leonesa este domingo",
+    "link": "https://www.lanuevacronica.com/actualidad/triple-aviso-amarillo-por-nieve-lluvia-viento-en-montana-leonesa-este-domingo_209332_102.html",
+    "desc": "La Aemet prevé acumulaciones de hasta cinco centímetros de nieve, precipitaciones de 40 litros por metro cuadrado y rachas de viento de 80 kilómetros por hora en la Cordillera Cantábrica",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/63/81/3/nieve-en-leon.jpeg",
     "tipo": "noticia",
-    "pub": 1798904824,
+    "pub": 1798917157,
     "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Estudiantes B - Cultural: 'Más madera para volver a ganar fuera'",
+    "link": "https://www.lanuevacronica.com/deportes/estudiantes-cultural-mas-madera-volver-ganar-fuera_209328_102.html",
+    "desc": "La Cultural, que recupera a sus tocados y estrena a Harold Santa Cruz, quiere volver a vencer a domicilio más de dos meses después cuando este domingo visite a un Estudiantes B en trayectoria…",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/65/03/8/cultural-tres-cantos-13.jpeg",
+    "tipo": "noticia",
+    "pub": 1798915636,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La Cofradía del Santo Cristo del Perdón de León recibe el lunes al Cartero Real",
+    "link": "https://www.lanuevacronica.com/actualidad/cofradia-santo-cristo-perdon-leon-recibe-lunes-cartero-real_209330_102.html",
+    "desc": "El encuentro tendrá lugar a las 18:00 horas en la Parroquia de San Francisco de la Vega, con música del Coro La Anunciata y una chocolatada para los asistentes.",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/76/67/0/el-cartero-real-visita-a-los-ninos-de-los-barrios-de-leon-1.jpeg",
+    "tipo": "noticia",
+    "pub": 1798914430,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "IU de San Andrés del Rabanedo denuncia la \"prepotencia\" del equipo de gobierno",
+    "link": "https://www.lanuevacronica.com/actualidad/iu-san-andres-rabanedo-denuncia-prepotencia-equipo-gobierno_209327_102.html",
+    "desc": "La formación critica la falta de diálogo de la UPL y asegura que en el último pleno del año se llevaron expedientes con informes entregados a última hora y sin garantías suficientes para su revisión",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/77/35/4/ultima-sesion-plenaria-del-ano-celebrada-en-san-andres-del-rabanedo.jpeg",
+    "tipo": "noticia",
+    "pub": 1798913622,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Estévez: \"Siento rabia, este equipo tiene que rendir mucho más\"",
+    "link": "https://www.lanuevacronica.com/deportes/estevez-siento-rabia-este-equipo-tiene-rendir-mucho-mas_209324_102.html",
+    "desc": "El técnico de la Cultural lanza el mensaje de que \"a nadie le quepa la menor duda de que la imagen y la competitividad van a cambiar\" y asegura que \"sigo teniendo fe en estos jugadores\"",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/78/95/5/delgadocultural2117.jpeg",
+    "tipo": "noticia",
+    "pub": 1798912924,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Cerca de 2.500 leoneses participan en las clases de refuerzo de la Junta",
+    "link": "https://www.lanuevacronica.com/actualidad/cerca-2500-leoneses-participan-en-clases-refuerzo-junta_209326_102.html",
+    "desc": "El programa cuenta con 189 docentes en la provincia y abre un nuevo plazo de inscripción hasta el día 22 para incorporar a estudiantes que necesiten apoyo educativo",
+    "img": "https://www.lanuevacronica.com/uploads/s1/25/34/68/3/institutos.jpeg",
+    "tipo": "noticia",
+    "pub": 1798912523,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La cabalgata de Reyes provocará cortes de tráfico en varias calles de San Andrés del Rabanedo",
+    "link": "https://www.lanuevacronica.com/actualidad/cabalgata-reyes-provocara-cortes-trafico-en-varias-calles-san-andres-rabanedo_209325_102.html",
+    "desc": "El desfile partirá este martes 5 de enero a las 17:00 horas de la Casa de Cultura de Pinilla y finalizará en el pabellón Camino de Santiago de Trobajo del Camino",
+    "img": "https://www.lanuevacronica.com/uploads/s1/31/22/22/0/san-andres-del-rabanedo-ya-se-prepara-para-recibir-a-los-reyes-magos.jpeg",
+    "tipo": "noticia",
+    "pub": 1798911395,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Nuevo año y la protesta de siempre: Feve sigue esperando",
+    "link": "https://www.lanuevacronica.com/actualidad/nuevo-ano-protesta-siempre-feve-sigue-esperando_209323_102.html",
+    "desc": "La Plataforma en Defensa de Feve prepara nuevas iniciativas, como una semana cultural y un concurso de relatos, para mantener viva la reivindicación de que los trenes regresen al centro de León",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/78/92/9/03prn202701763696.jpeg",
+    "tipo": "noticia",
+    "pub": 1798910715,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Mirandés 3 - Cultural 1: 'El año cambia, la Cultural no'",
+    "link": "https://www.lanuevacronica.com/deportes/mirandes-3-cultural-1-ano-cambia-cultural-no_209319_102.html",
+    "desc": "El equipo leonés paga su bochornosa actuación defensiva, con una alarmante falta de contundencia y múltiples errores en los tres goles encajados, con una dolorosa derrota",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/78/83/1/escobarcultural.jpeg",
+    "tipo": "noticia",
+    "pub": 1798908621,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Los biólogos se movilizan para defender el centro del urogallo de Valsemana",
+    "link": "https://www.lanuevacronica.com/actualidad/biologos-se-movilizan-defender-centro-urogallo-valsemana_209321_102.html",
+    "desc": "El Colegio Oficial de Biólogos de Castilla y León pide a la Junta garantizar la continuidad de las instalaciones y de sus 20 profesionales ante el riesgo para la especie",
+    "img": "https://www.lanuevacronica.com/uploads/s1/36/77/65/5/imagen-urogallo04122016-1-1-1-1-4-1000x563.jpeg",
+    "tipo": "noticia",
+    "pub": 1798908321,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "Los veterinarios reclaman \"garantías\" para la asistencia sanitaria en los centros de recuperación animal de la Junta",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/20270102/veterinarios-reclaman-garantias-asistencia-sanitaria-centros-recuperacion-animal-junta/1003744514021_0.html",
+    "desc": "El Consejo de Colegios reivindica que los ejemplares \"sigan recibiendo una atención veterinaria especializada\". Más información: Denuncian la externalización de los controles oficiales de…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11436455.jpg?p=c:3998:2251:nowe:0:0/w:1706/h:960&h=CFHYVpn1",
+    "tipo": "noticia",
+    "pub": 1798907451,
+    "fuente": "El Español · CyL"
+  },
+  {
+    "titulo": "La lluvia obliga a trasladar al lunes la llegada del Mago Chalupa a Ponferrada",
+    "link": "https://www.lanuevacronica.com/el-bierzo/lluvia-obliga-trasladar-lunes-llegada-mago-chalupa-ponferrada_209320_102.html",
+    "desc": "La recepción del alcalde y la posterior cabalgata hasta el Castillo de los Templarios se celebrarán el 4 de enero, a las 18:30 horas, manteniendo el horario y el recorrido previstos inicialmente",
+    "img": "https://www.lanuevacronica.com/uploads/s1/26/74/10/8/entrega-de-llaves-al-mago-chalupa.jpeg",
+    "tipo": "noticia",
+    "pub": 1798907314,
+    "fuente": "La Nueva Crónica"
+  },
+  {
+    "titulo": "La cabalgata del Mago Chalupa se retrasa al lunes por la lluvia",
+    "link": "https://www.elbierzodigital.com/la-cabalgata-del-mago-chalupa-se-retrasa-al-lunes-por-la-lluvia/",
+    "desc": "El Ayuntamiento de Ponferrada decidió este sábado aplazar la cabalgata del Mago Chalupa a la tarde del lunes debido a las previsiones de fuertes lluvias para el domingo, día inicialmente programado…",
+    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/01/entre-roscas-cartas-y-cabalgatas-la-magia-de-los-reyes-en-el-bierzo-el-bierzo-digital-1.png",
+    "tipo": "noticia",
+    "pub": 1798905925,
+    "fuente": "El Bierzo Digital"
+  },
+  {
+    "titulo": "Aviso naranja en el río Duero en la provincia de Soria: el caudal alcanza 43,7 metros cúbicos por segundo por las lluvias",
+    "link": "https://www.elespanol.com/castilla-y-leon/region/soria/20270102/aviso-naranja-rio-duero-provincia-soria-caudal-alcanza-metros-cubicos-segundo-lluvias/1003744514003_0.html",
+    "desc": "El río Arlanza se encuentra en nivel amarillo en Palacios de la Sierra (Burgos), con 68 metros cúbicos por segundo. Más información: En alerta por fuertes crecidas estos ríos de Castilla y León tras…",
+    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11436445.jpg?p=c:3982:2242:nowe:0:283/w:1706/h:960&h=1BSFTeEU",
+    "tipo": "noticia",
+    "pub": 1798905860,
+    "fuente": "El Español · CyL"
   },
   {
     "titulo": "Ponferradina - Arenas: 'Un propósito de año nuevo llamado victoria'",
@@ -15,15 +132,6 @@
     "img": "https://www.lanuevacronica.com/uploads/s1/36/61/39/1/la-deportiva-empato-sin-goles-en-el-toralin-ante-el-athletic-b-tras-volver-a-jugar-con-diez-quinito-38.jpeg",
     "tipo": "noticia",
     "pub": 1798904214,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "La Cultural ata a su capitán Rodri hasta 2029",
-    "link": "https://www.lanuevacronica.com/deportes/cultural-ata-su-capitan-rodri-hasta-2029_209306_102.html",
-    "desc": "El central leonés, que ya ha empezado a trabajar en el césped pero seguirá sin ficha tras el mercado invernal, renueva por dos años y se une a Delgado y Álvaro Domínguez con contrato a largo plazo",
-    "img": "https://www.lanuevacronica.com/uploads/s1/35/70/35/2/rodri-cultural.jpeg",
-    "tipo": "noticia",
-    "pub": 1798904210,
     "fuente": "La Nueva Crónica"
   },
   {
@@ -198,15 +306,6 @@
     "fuente": "Heraldo de León"
   },
   {
-    "titulo": "Más de 600 alumnos leoneses se acercan a la ciencia a través del cómic",
-    "link": "https://www.lanuevacronica.com/actualidad/mas-600-alumnos-leoneses-se-acercan-ciencia-traves-comic_209309_102.html",
-    "desc": "El proyecto Stem Scientific Comic ha llevado el trabajo de 36 investigadores de la ULE a diez centros educativos de la provincia y permitirá exponer los cómics creados por los alumnos en Expociencia…",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/78/20/9/2-la-anunciata-esther.jpeg",
-    "tipo": "noticia",
-    "pub": 1798887828,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "El personal 'apartado' de Valsemana reitera el severo \"peligro\" para el centro",
     "link": "https://www.heraldodeleon.es/comarcas/personal-especializado-apartado-valsemana-reivindica-junta-niega-despidos/20270102104355124970.html",
     "desc": "Los representantes de los trabajadores reivindican el \"éxito\" del centro de cría y critican los efectos del cambio de gestión para el futuro del urogallo mientras el Gobierno autonómico niega…",
@@ -234,15 +333,6 @@
     "fuente": "El Español · CyL"
   },
   {
-    "titulo": "Fabero amenaza con acudir a la Junta por la falta de bombonas de butano",
-    "link": "https://www.lanuevacronica.com/el-bierzo/fabero-amenaza-con-acudir-junta-por-falta-bombonas-butano_209308_102.html",
-    "desc": "El Ayuntamiento denuncia que el suministro lleva semanas siendo insuficiente tras el cambio de propiedad de la distribuidora y exige que se normalicen los repartos para evitar desabastecimientos",
-    "img": "https://www.lanuevacronica.com/uploads/s1/51/06/6/bombonas-kqh-940x250abc-home.jpeg",
-    "tipo": "noticia",
-    "pub": 1798887002,
-    "fuente": "La Nueva Crónica"
-  },
-  {
     "titulo": "PP y Vox comienzan 2027 con la ley de Concordia y otras tres normas pendientes",
     "link": "https://www.elbierzodigital.com/pp-y-vox-comienzan-2027-con-la-ley-de-concordia-y-otras-tres-normas-pendientes/",
     "desc": "PP y Vox afrontan el comienzo de 2027 con una amplia lista de compromisos pendientes y el propósito de impulsar cuatro nuevas leyes en Castilla y León , entre ellas la de Concordia , cuya aprobación…",
@@ -250,78 +340,6 @@
     "tipo": "noticia",
     "pub": 1798886904,
     "fuente": "El Bierzo Digital"
-  },
-  {
-    "titulo": "El Consejo de Enfermería urge a la Junta a incorporar hasta 6.000 nuevos profesionales",
-    "link": "https://www.heraldodeleon.es/castilla-y-leon/consejo-enfermeria-urge-junta-incorporar-6000-nuevos-profesionales/20270102114559124980.html",
-    "desc": "Enrique Ruiz pide que este año se conviertan en realidad las \"reivindicaciones históricas\"&nbsp;y que se priorice \"reforzar el personal y los recursos\"",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2026/05/08/2026050811033846713.jpg",
-    "tipo": "noticia",
-    "pub": 1798886759,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "IU Castilla y León acusa a PP y Vox de \"desproteger\" a las víctimas de violencia machista con el nuevo Bono Concilia",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/20270102/iu-castilla-leon-acusa-pp-vox-desproteger-victimas-violencia-machista-nuevo-bono-concilia/1003744513823_0.html",
-    "desc": "La formación exige a la Junta la rectificación de unas bases que \"podrían obligar a las víctimas a solicitar la firma de sus agresores para acceder a ayudas\". Más información: Ya es oficial: la…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11436362.jpg?p=c:3999:2251:nowe:0:293/w:1706/h:960&h=4YlVetI0",
-    "tipo": "noticia",
-    "pub": 1798886141,
-    "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "De Bach a Piazzolla a través de los Sonidos del Invierno en Cerezales",
-    "link": "https://www.heraldodeleon.es/cultura/bach-piazzolla-traves-sonidos-invierno-cerezales/20270102113454124978.html",
-    "desc": "El Dúo De la Varga &amp; Magín cierra este domingo&nbsp;(12:30 horas) el programa Sonidos de Invierno de la Fundación Cerezales Antonino y Cinia",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2027/01/02/2027010211335556948.jpg",
-    "tipo": "noticia",
-    "pub": 1798886094,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "Fabián nunca 'está fuera' en Navidad",
-    "link": "https://www.heraldodeleon.es/cultura/fabian-nunca-fuera-navidad/20270102112707124976.html",
-    "desc": "El músico leonés no falla a su tradición bolo navideño en casa y esta noche llenará el Espacio Vías para presentar 'Estar fuera' y compartir escenario con su Banda del Norte e invitados como Nadia…",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2027/01/02/2027010211244898565.jpg",
-    "tipo": "noticia",
-    "pub": 1798885627,
-    "fuente": "Heraldo de León"
-  },
-  {
-    "titulo": "El regalo del hijo de un valle de hierro y carbón",
-    "link": "https://www.lanuevacronica.com/lnc-culturas/regalo-hijo-valle-hierro-carbon_209304_102.html",
-    "desc": "El Valle de Sabero ha encontrado en uno de sus 'hijos' a quien contara con sus luces y sombras una de sus estapas más prósperas, de 1830 a 1993. Este sábado presenta el libro, fruto de muchos años…",
-    "img": "https://www.lanuevacronica.com/uploads/s1/36/78/15/6/imagen-un-valle-de-hierro-y-carbon-3.jpeg",
-    "tipo": "noticia",
-    "pub": 1798885621,
-    "fuente": "La Nueva Crónica"
-  },
-  {
-    "titulo": "Movilidad prevé elevar por encima del 60% la bonificación de los peajes de los usuarios recurrentes en Castilla y León",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/20270102/movilidad-preve-elevar-encima-bonificacion-peajes-usuarios-recurrentes-castilla-leon/1003744513815_0.html",
-    "desc": "La Consejería contempla lanzar más de una convocatoria para agilizar la tramitación de las subvenciones. Más información: La Junta bonificará al menos el 60% de los peajes y dará 900 euros para el…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11436358.jpg?p=c:3998:2251:nowe:0:0/w:1706/h:960&h=4T282B2u",
-    "tipo": "noticia",
-    "pub": 1798884796,
-    "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "El Consejo de Enfermería de Castilla y León advierte de la necesidad de incorporar 6.000 profesionales",
-    "link": "https://www.elespanol.com/castilla-y-leon/region/20270102/consejo-enfermeria-castilla-leon-advierte-necesidad-incorporar-profesionales/1003744513808_0.html",
-    "desc": "El presidente de la entidad colegial, Enrique Ruiz, pide que este año se conviertan en realidad las \"reivindicaciones históricas\". Más información: Denuncian que la bolsa de enfermería está…",
-    "img": "https://s3.elespanol.com/k/imgp/cms/elespanol/9990008.jpg?p=c:2930:1647:nowe:163:511/w:1706/h:960&h=3VJUB1D7",
-    "tipo": "noticia",
-    "pub": 1798884323,
-    "fuente": "El Español · CyL"
-  },
-  {
-    "titulo": "Lester & The Bangs y Times New Roman: doble cita con el rock leonés",
-    "link": "https://www.heraldodeleon.es/cultura/lester-the-bangs-times-new-roman-doble-cita-rock-leones/20270102110518124974.html",
-    "desc": "La sala El Gran Café arranca el año subiendo al escenario este lunes 4 de enero a dos generaciones de la escena local&nbsp;",
-    "img": "https://www.heraldodeleon.es/media/heraldodeleon/images/2027/01/02/2027010211010317450.jpg",
-    "tipo": "noticia",
-    "pub": 1798884318,
-    "fuente": "Heraldo de León"
   },
   {
     "titulo": "Jacinto Fernández Villalvilla y otras dos fiscales dejan Ponferrada para incorporarse a León",
@@ -375,7 +393,7 @@
     "img": null,
     "tipo": "opinion",
     "pub": 1798861800,
-    "fuente": "La Nueva Crónica",
+    "fuente": "La Nueva Crónica · Opinión",
     "autor": "Marina Diez",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/29/72/00/2/imagen-marina-diez.gif"
   },
@@ -386,7 +404,7 @@
     "img": null,
     "tipo": "opinion",
     "pub": 1798861200,
-    "fuente": "La Nueva Crónica",
+    "fuente": "La Nueva Crónica · Opinión",
     "autor": "Pedro Lechuga Mallo",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/54/81/0/pedro-lechuga-mallo2.jpeg"
   },
@@ -397,7 +415,7 @@
     "img": null,
     "tipo": "opinion",
     "pub": 1798860600,
-    "fuente": "La Nueva Crónica",
+    "fuente": "La Nueva Crónica · Opinión",
     "autor": "Marta Redondo",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/82/58/1/marfte-redondo-2.jpeg"
   },
@@ -408,7 +426,7 @@
     "img": null,
     "tipo": "opinion",
     "pub": 1798860000,
-    "fuente": "La Nueva Crónica",
+    "fuente": "La Nueva Crónica · Opinión",
     "autor": "Marta Muñiz Rueda",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/32/98/30/2/marta-muniz.gif"
   },
@@ -419,13 +437,13 @@
     "img": null,
     "tipo": "opinion",
     "pub": 1798859400,
-    "fuente": "La Nueva Crónica",
+    "fuente": "La Nueva Crónica · Opinión",
     "autor": "Ángel Suárez Corrons",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/22/43/58/0/angel-suarez-2024.jpeg"
   },
   {
-    "titulo": "La viñeta de Los Compadres leoneses: 'Año hortelano, más paja que grano'",
-    "link": "https://www.lanuevacronica.com/opinion/compadres-leoneses/vineta-compadres-leoneses-ano-hortelano-mas-paja-grano_209300_102.html",
+    "titulo": "No todo está perdido entre la juventud",
+    "link": "https://www.lanuevacronica.com/opinion/el-editorial/no-todo-esta-perdido-entre-juventud_209302_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
@@ -433,8 +451,8 @@
     "fuente": "La Nueva Crónica · Opinión"
   },
   {
-    "titulo": "No todo está perdido entre la juventud",
-    "link": "https://www.lanuevacronica.com/opinion/el-editorial/no-todo-esta-perdido-entre-juventud_209302_102.html",
+    "titulo": "La viñeta de Los Compadres leoneses: 'Año hortelano, más paja que grano'",
+    "link": "https://www.lanuevacronica.com/opinion/compadres-leoneses/vineta-compadres-leoneses-ano-hortelano-mas-paja-grano_209300_102.html",
     "desc": "",
     "img": null,
     "tipo": "opinion",
@@ -503,15 +521,6 @@
     "tipo": "noticia",
     "pub": 1798801001,
     "fuente": "Heraldo de León · León"
-  },
-  {
-    "titulo": "Los peajes de la AP-66 y la AP-71 suben desde hoy entre un 4,5% y un 5,6%",
-    "link": "https://www.elbierzodigital.com/los-peajes-de-la-ap-66-y-la-ap-71-suben-desde-hoy-entre-un-45-y-un-56/",
-    "desc": "Los peajes de las autopistas AP-66, entre León y Asturias, y AP-71, entre León y Astorga , así como los de otras vías de titularidad estatal en régimen de concesión administrativa, suben desde este…",
-    "img": "https://www.elbierzodigital.com/wp-content/uploads/2026/07/borrador-automatico-el-bierzo-digital-6.png",
-    "tipo": "noticia",
-    "pub": 1798799378,
-    "fuente": "El Bierzo Digital"
   },
   {
     "titulo": "El año de la reina Urraca",
@@ -650,15 +659,6 @@
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/77/vicente-barriob.jpeg"
   },
   {
-    "titulo": "Un ejemplo para el medio rural",
-    "link": "https://www.lanuevacronica.com/opinion/el-editorial/ejemplo-medio-rural_209269_102.html",
-    "desc": "",
-    "img": null,
-    "tipo": "opinion",
-    "pub": 1798686000,
-    "fuente": "La Nueva Crónica · Opinión"
-  },
-  {
     "titulo": "La viñeta de Los Compadres Leoneses: 'Cada cual es rey en su casa'",
     "link": "https://www.lanuevacronica.com/opinion/compadres-leoneses/vineta-compadres-leoneses-cada-cual-es-rey-en-su-casa_209267_102.html",
     "desc": "",
@@ -677,6 +677,15 @@
     "fuente": "La Nueva Crónica · Opinión",
     "autor": "José Luis Puerto",
     "autorImg": "https://www.lanuevacronica.com/uploads/s1/20/98/98/1/03max201310242741.jpeg"
+  },
+  {
+    "titulo": "Un ejemplo para el medio rural",
+    "link": "https://www.lanuevacronica.com/opinion/el-editorial/ejemplo-medio-rural_209269_102.html",
+    "desc": "",
+    "img": null,
+    "tipo": "opinion",
+    "pub": 1798686000,
+    "fuente": "La Nueva Crónica · Opinión"
   },
   {
     "titulo": "PP y Vox sumen en el caos la gestión del lobo y los animales salvajes en Castilla y León",
@@ -933,14 +942,5 @@
     "tipo": "noticia",
     "pub": 1797768025,
     "fuente": "20minutos León"
-  },
-  {
-    "titulo": "Invalidan 234 participaciones de Lotería de Navidad vendidas en un pueblo de Palencia: \"Nos hemos dado cuenta antes del sorteo\"",
-    "link": "https://www.20minutos.es/castilla-y-leon/palencia/invalidan-234-participaciones-loteria-navidad-vendidas-un-pueblo-palencia-nos-hemos-dado-cuenta-antes-sorteo_7075589_0.html",
-    "desc": "La Asociación de Familiares de Enfermos de Alzheimer de Guardo ha tenido que anular papeletas a partir del número 521 al no contar con el respaldo de un décimo.",
-    "img": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/18/6b25957c3d3390-18292601.jpeg",
-    "tipo": "noticia",
-    "pub": 1797707372,
-    "fuente": "20minutos CyL"
   }
 ]
